@@ -1,0 +1,326 @@
+[
+ {
+  "variant": "v18_neutral",
+  "prompt": 0,
+  "out": 905,
+  "base_out": 1586,
+  "cand": 7.5,
+  "base": 7.5,
+  "issues": "Concise and natural Gulf dialect with a correct numeric example (10→12 = 20%). It omits expectations as a cause and doesn't explain how inflation is measured (CPI). The phrase 'تصدير مشاكل خارجية' is wrong; 'استيراد' or 'انتقال' fits. || Concise, matches the user's dialect, and has a clear numeric example. 'تصدير مشاكل خارجية' is a wrong word choice. It omits the role of expectations and CPI measurement. The 2% target is placed awkwardly under the money-supply point."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 1,
+  "out": 1193,
+  "base_out": 1922,
+  "cand": 6.0,
+  "base": 7.0,
+  "issues": "The opening sentence is confusing. The weekly schedule is inconsistent: Sunday is missing, and the weeks 3-4 tables drop the rest days. 'Lunges' is mistranslated as 'الاندفاع الجانبي', which means side lunge. Translating plank as 'التخطيط' is unnatural. There is no rest time per exercise and no note about seeing a doctor for health conditions. || The opening sentence is awkward and unclear. 'Lunges' is translated as 'الاندفاع الجانبي', which means side lunges, so it is wrong. 'التخطيط' is an unnatural word for Plank. The weeks 3-4 table drops the rest days, which is inconsistent with the first table. Jump squats and leg raises may be too hard for beginners or strain the lower back. There is no specific warm-up and little explanation of how to do the exercises. Its plus is a clear 4-week progression."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 2,
+  "out": 1631,
+  "base_out": 2142,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, with no padding and a nice local example (after Fajr prayer). Some phrasing is awkward: «نفّذ تنفيذ النية» and «حلقة العادة الأربع». It omits a few ideas such as the Goldilocks rule, and gives fewer concrete examples. || Accurate, concise and covers the key ideas, including implementation intention and environment over willpower. Some wording is slightly awkward: 'إغراء الاقتران' and 'لا تكسر السلسلة مرتين متتاليتين'. It has no short closing summary."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 3,
+  "out": 1126,
+  "base_out": 1264,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Advising on-the-spot public correction can backfire, with no caution given. Doesn't consider that the behavior might be a misunderstanding. Lacks a broader advice section on building professional relationships. || Somewhat repetitive (the documentation and manager points overlap). The public-objection tip could backfire in some workplaces, with no caveat on context. Section 5 is thin."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 4,
+  "out": 447,
+  "base_out": 786,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Clear, ready-to-send message, but it offers no compensation and has no optional slot for the cause of the delay, both useful in a one-week delay apology. Grammar error: «نتحمل مسؤوليته كاملاً» should be «كاملةً». The opening «مرحباً بك» is unnecessary. || It offers no compensation and no slot for explaining the delay, so it is less complete for a whole week's delay. There is a grammar slip: 'نتحمل مسؤوليته كاملاً' should be 'كاملةً'. It is otherwise concise, clear and ready to send."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 5,
+  "out": 900,
+  "base_out": 1615,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Accurate and concise. It is less complete: it omits maintenance, capital costs and land use, and it gives no examples for the Gulf, where the user appears to be. Its description of wind turbine conversion efficiency is vague ('أعلى نسبياً') with no figure. || It gives no number for turbine conversion efficiency. It does not compare maintenance costs for wind against solar. The sentence 'قد يصل معامل السعة... إلى 35% أو 50%' is weakly worded. It is accurate and concise, but less complete than A for a practical comparison."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 7,
+  "out": 1238,
+  "base_out": 1641,
+  "cand": 7.5,
+  "base": 7.5,
+  "issues": "Tailored to Arabic speakers and well organized, but it frames the main confusion as p vs v; the real problem pairs are p/b and v/f. Point 7 is misleading because typed text cannot be used to judge pronunciation. 'Pronunciation Pro' is an uncertain source. One sentence about recordings is awkwardly worded. It does not suggest getting feedback from real people. || It also wrongly says Arabic doesn't distinguish v from p; the actual confusions are p/b and v/f. Some phrasing is awkward, such as the sentence about errors heard in a recording. The AI-partner offer is of limited use for pronunciation over text. It omits getting feedback from humans, such as language-exchange apps. On the plus side, it is concise and gives concrete articulation tips for v, th and r, plus a correct stress example."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 8,
+  "out": 1100,
+  "base_out": 875,
+  "cand": 7.0,
+  "base": 6.0,
+  "issues": "Some language mistakes: «الوقت ضيّع كثيراً» is awkward and unclear, and «أكلها» should be «آكلها». Describing the rabbit as jumping «من شجرة إلى شجرة» does not suit a rabbit. Otherwise the story is coherent, the message of patience is clear, and the ending works well. || "
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 9,
+  "out": 1253,
+  "base_out": 1451,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Mostly formal Arabic, which mismatches the user's Saudi dialect. The item 'صداع المنبهات أو الأرق' is vague and overlaps with the stress and sleep points. 'فوق الأربعين' is a looser threshold than the usual 50. Otherwise accurate, with well-tiered red flags. || Also overstates hypertension. The item 'صداع المنبهات أو الأرق' is vague and odd. Uses an age threshold of 40 for new headache, where 50 is the usual cutoff. Mixes formal Arabic with dialect inconsistently. No practical tracking tip. Strengths: more complete emergency red flags (peak within minutes, vomiting, drowsiness), and adds oversleeping and sleep-schedule changes as causes."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 10,
+  "out": 911,
+  "base_out": 1084,
+  "cand": 6.0,
+  "base": 7.0,
+  "issues": "Claims PostgreSQL/MySQL 8 compatibility, but `INTERVAL '3 months'` is a syntax error in MySQL, which needs `INTERVAL 3 MONTH`. The SQL Server variant is only described in prose, so the user must apply the edits by hand. It doesn't mention excluding cancelled orders or what to do if totals live in an order-items table. The date-range example (2026-09-12) is correct, and the answer is concise and in good Arabic. || Same MySQL bug, made worse by explicitly claiming MySQL 8 compatibility for INTERVAL '3 months'. The SQL Server conversion is given only as prose, which is less convenient than a ready query. It notes the table names are hypothetical but does not mention order_items or cancelled orders. The concrete date (2026-09-12) is correct and helpful, and the answer is concise and clear."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 11,
+  "out": 985,
+  "base_out": 1342,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "No error handling: on chrome:// pages executeScript throws an uncaught error and the popup stays stuck on '...'. The note saying 'an error value will appear' is therefore inaccurate. Otherwise correct and concise, counts automatically when the popup opens, and the notes on innerText and space-splitting are useful. || There is no error handling: on chrome:// pages the script fails and the popup stays on '...'. B's claim that an error value will appear is slightly inaccurate. Otherwise B is better: the count appears automatically when the popup opens, numbers are formatted in Arabic, and the notes about restricted pages and symbols are useful and concise."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 12,
+  "out": 946,
+  "base_out": 1609,
+  "cand": 7.5,
+  "base": 5.0,
+  "issues": "Throws a NullReferenceException if Ground Check isn't assigned, though the setup steps explain how to assign it. The Arabic note has a stray English word ('so'). There are no code comments. || The jump works correctly via CheckSphere at a groundCheck point, and the setup instructions explain how to create that point. It throws a NullReferenceException if Ground Check is not assigned. The Layer-assignment instruction is vague. The Arabic text contains a stray English word ('so'). Explanations are brief and the player does not rotate toward the movement direction."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 13,
+  "out": 3086,
+  "base_out": 3774,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and flexible: shows the top N products per month (closer to the plural in the request) and handles ties and dates in dd/mm format. However, the Arabic libraries are a hard import with no fallback. There's no introduction stating the column-name assumptions or how to run the script, and one subplot per month gets crowded when there are many months. || Imports arabic_reshaper and bidi with no fallback, so it fails if they are not installed. The grid of subplots grows very tall with many months (for example 24 months gives 8 rows) and is hard to compare across months. It opens with code and no line stating its column-name assumptions. On the plus side, it gives the top N per month, which fits the user's plural wording, and adds useful notes on dayfirst dates, ties and dropped rows."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 14,
+  "out": 2142,
+  "base_out": 1955,
+  "cand": 8.0,
+  "base": 6.0,
+  "issues": "Correct and concise: the healthcheck escapes $$ properly, the app runs as non-root and waits for the DB to be healthy, and the practical notes are accurate (db host instead of localhost, encoding the password, npm ci needs a lock file, migrations). Small drawbacks: there are no default values for the variables, so it fails if .env is missing. The note about initdb is slightly off-topic. || Single-stage with no build step (TypeScript, for example), though that is acceptable for a simple project. Variables have no default values, so it depends entirely on `.env`; the file is provided, so this is not a real problem. Otherwise correct and concise: `$$` is escaped properly in the healthcheck, and the notes are practical and precise (encoding special characters in the password, needing `package-lock` for `npm ci`, using `db` instead of `localhost`)."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 15,
+  "out": 786,
+  "base_out": 1901,
+  "cand": 6.0,
+  "base": 9.0,
+  "issues": "Code not in a code block: '# test_discount.py' would render as a heading and the code would display badly. The mutation test is pointless because numbers are immutable. The 0/100 boundary test duplicates the parametrized cases. The rounding note blames banker's rounding when the real cause is floating-point representation. All tests would pass. || The code is not in a code block, so the markdown breaks it: '# test_discount.py' renders as a heading and indentation can be lost, which hurts usability. The non-mutation test is pointless because ints are immutable. The boundary test repeats cases already in the parametrize list. The banker's-rounding note is imprecise and the requested test does not depend on it. The phrase 'أضف الدالة وسأكتب لها الاختبار' is unclear. The test values themselves are correct."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 17,
+  "out": 211,
+  "base_out": 391,
+  "cand": 6.5,
+  "base": 9.0,
+  "issues": "The code isn't in a code block. It wrongly claims a generator is faster for large lists; a generator mainly saves memory and isn't necessarily faster. The improvements are explained briefly and adequately. || The main code is not in a code block. It wrongly claims a generator is faster with large lists; it saves memory but is not usually faster. It also does not mention avoiding repeated append calls as a speed reason."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 18,
+  "out": 5803,
+  "base_out": 6197,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Code is correct and complete. Vertical collision uses a prevBottom check, which is more precise. There is a gap that adds challenge, and the controls and limits are explained concisely. Weaknesses: no restart key, and falling resets all collected coins, which is harsh but stated. Visuals and the score display outside the canvas are minimal. || Code comments are in English. Controls are not shown on the page, only in the text after the code. There is no manual restart key, and the game auto-resets after winning. Coin graphics are simpler. Otherwise it works well: there is a gap to fall into and collision uses prevBottom."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 19,
+  "out": 1668,
+  "base_out": 2285,
+  "cand": 7.0,
+  "base": 8.5,
+  "issues": "The code is saved as .tsx but has no types. useState(null) makes setError(string) fail in TypeScript, and err is unknown in the catch block, so err.message also errors under strict mode. There is no AbortController to cancel the request when the screen unmounts. A refresh failure replaces existing data with the full-screen error. The explanation of useCallback and the empty dependency array is a bit muddled. The Android tip (10.0.2.2) and the HTTPS note are useful. || The code is untyped JS in a .tsx file: useState([]) gives never[], so item.title and err.message fail type checking in strict TS. There is no AbortController, so state can update after leaving the screen. Everything sits in one component with no reusable hook (it is only mentioned). A failed refresh replaces the whole list with the error screen."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 0,
+  "out": 1390,
+  "base_out": 1586,
+  "cand": 7.5,
+  "base": 6.5,
+  "issues": "Accurate and clear, but the 'why prices rise in reality' section largely repeats the causes already listed. Minor grammar slip ('يشتريها الأسر'). No concrete everyday examples or closing summary. || Accurate and fairly complete, adding exchange rates, monopoly power and fiscal policy. It has some repetition: energy, supply chains and expectations appear twice. It opens by saying demand exceeding supply is the general cause, then lists cost-push, which is a slight inconsistency. 'يشتريها الأسر' should be 'تشتريها'. The first-line title is unformatted."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 1,
+  "out": 869,
+  "base_out": 1922,
+  "cand": 6.0,
+  "base": 7.0,
+  "issues": "The opening line is written as if the user were speaking ('ما عندي أدوات…'), which is awkward. The schedule is listed out of order (Saturday, Monday…Friday, then Sunday). It suggests cutting rest to 45 seconds while also prescribing 60–90 seconds. Progression guidance is brief. Otherwise it is concise and safe. || Opens with a strange line written as if the user is speaking ('ما عندي أدوات...'), and the day order in the schedule is a bit odd. It is concise and practical, with warm-up and stretching included. However, it offers less variety (only two workouts), weaker progression guidance, and no description of how to do the exercises."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 2,
+  "out": 942,
+  "base_out": 2142,
+  "cand": 7.0,
+  "base": 9.0,
+  "issues": "Grammar error: 'القاعدة الأربعة' should be 'القوانين الأربعة'. Misses the four-stage habit loop (cue, craving, response, reward) and the plateau of latent potential. 'Systems over goals' sits under an inaccurate heading ('التحسن المستمر'). Phrasing is slightly inaccurate: 'قانون المحفّز' and 'عدم كسر القاعدة مرتين' (the book's rule is 'never miss twice'). Otherwise accurate, concise and well organized. || Grammar error: 'القاعدة الأربعة' should be 'القوانين الأربعة'. Systems over goals sits under the misleading heading 'التحسن المستمر'. 'Never miss twice' is worded vaguely as 'عدم كسر القاعدة مرتين'. It omits the four-stage habit loop and the plateau of latent potential. Accurate and concise overall, but less complete and less carefully organized."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 3,
+  "out": 913,
+  "base_out": 1264,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Opens by restating the question, which adds nothing. The sample script ('presented as the whole team's work') doesn't fit the personal-credit scenario well. Some phrasing is awkward ('اطلب منه أن يُعرّفك بالعمل'). Sections 1 and 4 partly repeat each other, and there's no ready wording for the conversation with the manager. || Opens by restating the question. The phrase 'اطلب منه أن يُعرّفك بالعمل' is unclear and awkward. The example script describes the work as shown as the whole team's, which doesn't quite fit a colleague claiming it personally. Gives no example wording for the manager conversation, though advising to define responsibilities in writing upfront is useful."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 4,
+  "out": 421,
+  "base_out": 786,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Clean, natural and concise. It lacks a customer name or order reference and offers no compensation. The reason sentence ('تأخرنا بسبب') is a bit blunt. It also ends with a generic 'أي إزعاج' that softens the apology. || It has no subject line and offers no compensation, which matters after a week-long delay. It assumes the delay affected the client's plans. 'عن أي إزعاج' weakens the apology slightly after the delay has already been admitted. The language is otherwise clean, concise and suitable."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 5,
+  "out": 871,
+  "base_out": 1615,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Accurate and concise. It omits offshore wind and its much higher cost, and says nothing on maintenance or land use. It also blurs panel efficiency with capacity factor, though it partly separates them. The figure for wind extracting a higher share of energy is not quantified. || It gives no number for turbine conversion efficiency ('a higher share' is too vague). It mentions easier maintenance only in the summary without explaining it, and it does not separate onshore from offshore wind. It is accurate and concise, explains capacity factor and turbine cut-out at extreme wind speeds, and its Arabic is sound."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 8,
+  "out": 856,
+  "base_out": 875,
+  "cand": 7.5,
+  "base": 6.0,
+  "issues": "Contradiction: Sami sees shiny red fruit, then finds it green and unripe. Slightly awkward phrasing ('جلست بجانبه السلحفاة الحكيمة تسمى نور'). No title. Otherwise clear, simple and suited to children. || Has the same contradiction: the tree is 'full of red, shiny fruit', yet the apples turn out green. Some phrasing is slightly awkward ('السلحفاة الحكيمة تسمى نور', 'ضحك سامي'), and there is no title. Otherwise the story is coherent and the patience lesson is clear and natural (watching, playing, helping others while waiting)."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 9,
+  "out": 1544,
+  "base_out": 1451,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Formal Arabic rather than the user's Gulf dialect. Omits migraine as a cause and the red flag of headache worsening with coughing or straining. Otherwise accurate and concise, including the carbon-monoxide warning and the medication-overuse threshold. || More complete, adding carbon monoxide, sinuses, depression, vomiting and pregnancy. Gives an accurate threshold for medication overuse. Formal MSA is less matched to the user's dialect but clear and correct. The 'start after 50' wording is slightly loose."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 10,
+  "out": 785,
+  "base_out": 1084,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "صحيح ومختصر، ويذكر بدائل MySQL وSQL Server بدقة. لكنه يعرضها كتعديلات بدل استعلامات كاملة، ولا يذكر احتمال وجود المبالغ في جدول تفاصيل الطلبات. || Correctly limits `INTERVAL '3 months'` to PostgreSQL and gives accurate MySQL and SQL Server alternatives. It states the column-name assumptions clearly and adds the cancelled-orders condition. The SQL Server alternative uses GETDATE() without casting to DATE, so the start time follows the current hour. This minor point does not change the answer's value. The Arabic is clear and concise."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 11,
+  "out": 1660,
+  "base_out": 1342,
+  "cand": 8.5,
+  "base": 7.0,
+  "issues": "Minor: the Arabic label 'تحميل غير مزوّد' is a slightly awkward translation of 'Load unpacked'. Otherwise the code is correct and concise. It counts automatically when the popup opens, handles errors on protected pages, and uses a Unicode-aware regex that excludes standalone punctuation and symbols. || The \\p{L}\\p{N} regex leaves out diacritics (\\p{M}), so Arabic words with harakat split into several words and inflate the count; it also splits words like don't. Doesn't explicitly say to create a folder for the files. The Arabic translation of Load unpacked (تحميل غير مزوّد) is slightly truncated."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 12,
+  "out": 2453,
+  "base_out": 1609,
+  "cand": 8.0,
+  "base": 4.0,
+  "issues": "Throws a NullReferenceException if the GroundCheck field is left empty, though the setup notes explain how to assign it. Jumping won't work until the Ground layer is set, which is also documented. The phrase 'فاحتاج الأمر' is slightly awkward Arabic. Otherwise the code is clean and correct: input is read in Update and physics runs in FixedUpdate, and it uses linearVelocity with a note for older versions. || Uses rb.linearVelocity, which won't compile on versions before Unity 6, though this is noted. Throws a NullReferenceException if GroundCheck is not assigned, though the setup steps cover this. Minor wording slip: 'فاحتاج' should be 'فيحتاج'. Otherwise the code is correct, input is read in Update with physics in FixedUpdate, and the notes on friction and the input system are useful."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 13,
+  "out": 3598,
+  "base_out": 3774,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Runs correctly and is concise; labels show both product name and quantity. The dayfirst and tie-break notes are useful. The Arial font is fixed, so Arabic text may fail outside Windows. The file path is hardcoded rather than taken from an argument. No comments in the code. || The path is hardcoded with no command-line argument. The sentence 'ضع الملف بجانب ملف sales.csv' is confusing; it should say to put sales.csv next to the script. Two-line, unrotated labels may overlap when there are many months. Strengths: it shows the quantity on each bar and adds useful notes on ties, dropped rows and dayfirst."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 14,
+  "out": 782,
+  "base_out": 1955,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Correct and to the point. The single-stage Dockerfile works fine. The database password is hardcoded in the compose file, though the answer flags this. It assumes src/index.js as the entry point, and it does say so. || Passwords are hardcoded in compose, though the answer says this is for development only. It assumes `src/index.js` without a build step, which is acceptable with a note. It is concise and correct overall, with no significant bugs."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 15,
+  "out": 832,
+  "base_out": 1901,
+  "cand": 6.5,
+  "base": 8.5,
+  "issues": "Tests are correct and run, with good basic coverage. One note is factually wrong: it says the function may return an int, but percent/100 always gives a float, so the result is always a float. The last boundary test is weak: it only checks the return type and calls the function twice for the same check. Negative price is not covered. || The tests are correct and should pass, but coverage is thinner. The last test is weak and clumsy: it calls the function twice and only checks the type. One note is factually wrong: it says round could return an int, but the result is always a float because percent/100 is a float. It also leaves out the negative-price case."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 16,
+  "out": 1163,
+  "base_out": 1278,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and concise. Its point that $ inside the brackets is a literal character is a useful addition. Its examples miss a too-short case. || Accurate and concise, with useful notes such as $ inside the brackets being literal and there being no maximum length. Minor Arabic spelling points: 'جزءا' and 'حدا' are better written as 'جزءًا' and 'حدًّا'. It has fewer examples than A."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 17,
+  "out": 460,
+  "base_out": 391,
+  "cand": 6.0,
+  "base": 9.0,
+  "issues": "Contains a factual error: it claims x % 2 works only on integers and raises TypeError on floats. In fact floats support % (4.0 % 2 == 0.0); only non-numeric values fail. The caveat is also irrelevant, since the original code behaves the same way. The rewrite itself is correct and clear. || Incorrectly claims x % 2 works only on integers and raises TypeError for floats; floats support % (e.g. 3.0 % 2 == 1.0). The caveat also applies equally to the original code, so it is irrelevant to the refactor. The main code is correct."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 18,
+  "out": 9869,
+  "base_out": 6197,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Works correctly and all coins are reachable. The jump-height note and the limitations section are useful. It is a bit minimal: no W/A/D keys or up arrow, R only works after winning, the level is simple, and there is no win overlay. || The physics and collision work, and every coin is reachable. Its design notes are accurate (falls capped at 15px to prevent tunnelling, ~120px jump height) and its limitations are stated honestly. Controls are narrower than A's: jump is Space only (no ↑ or W), there's no WASD, and R works only after winning. The win screen is plain text with no overlay. The platform above p2 makes you bump your head if you jump from directly underneath. Code comments are in English for an Arabic user."
+ },
+ {
+  "variant": "v19_gated",
+  "prompt": 19,
+  "out": 1402,
+  "base_out": 2285,
+  "cand": 6.0,
+  "base": 9.0,
+  "issues": "The opening code is not in a code block and has no introduction. Imports appear only after the code, so copying it directly fails. There is no request cancellation with AbortController, and the notes only mention it. There is no empty-list state. Matching on the literal 'Network request failed' string is fragile. On the plus side, it handles loading, errors, retry and pull-to-refresh correctly. || The main code is missing its opening fence (```), so the formatting breaks and copying is awkward. The imports are moved into the notes instead of sitting at the top of the code. There is no request cancellation on unmount (it admits this). It uses untyped JS, and the Network request failed check is brittle. The logic itself is sound: loading, errors, retry and refresh all work."
+ }
+]

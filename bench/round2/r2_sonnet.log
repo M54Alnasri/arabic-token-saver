@@ -1,0 +1,11 @@
+v0_base          n= 12 avg_output=   2290
+v8_gentle        n= 12 avg_output=   1774
+v9_code          n= 12 avg_output=   1744
+v11_maxcode      n= 12 avg_output=   1567
+spent $2.58
+[sonnet] variant            tokens  q_cand  q_base   diff worse2+
+[sonnet] v11_maxcode        -31.6%    7.75    8.58  -0.83 1
+[sonnet] v8_gentle          -22.6%    7.92    8.75  -0.83 1
+[sonnet] v9_code            -23.9%    7.92    8.67  -0.75 2
+spent $4.40
+done

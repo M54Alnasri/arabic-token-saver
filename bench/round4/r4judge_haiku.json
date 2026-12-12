@@ -1,0 +1,218 @@
+[
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 0,
+  "out": 278,
+  "base_out": 398,
+  "cand": 5.0,
+  "base": 6.5,
+  "issues": "The English internal reasoning ('The user wrote only...') leaked into the reply, which is unprofessional and confusing for an Arabic user. The Arabic content itself is accurate and concise, with a clear example and an offer about Claude API. || Leaks internal English reasoning into the user-facing reply, which is unprofessional and confusing for an Arabic user. The Arabic definition and example themselves are correct, concise and well written."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 1,
+  "out": 374,
+  "base_out": 595,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and fits the request for brevity, but it uses formal Arabic for a dialect question and has no simple example to make the idea concrete. Saying every participant can view the ledger overgeneralizes, since this mainly applies to public blockchains. || More concise, but has no simple analogy and formal MSA fits the dialect question less well. Minor slip: 'العملة الرقمية' should be plural. Transparency is stated as universal, which isn't true of private chains."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 2,
+  "out": 194,
+  "base_out": 657,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Accurate, clear and concise, with natural Arabic. It doesn't explain why violet doesn't dominate, but the core question is fully answered. || Concise, accurate, clean Arabic that fully answers the question. It doesn't explain why the sky isn't violet, but that's minor."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 3,
+  "out": 417,
+  "base_out": 793,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Concise and correct, with natural Arabic. It covers the core rule and commands. It does not mention force-with-lease or updating the branch before opening a PR, but the essentials are all there. || Concise and correct, and covers the core decision rule with commands. It omits force-with-lease advice and the common pattern of rebasing onto main before a PR. Minor, but slightly less complete."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 4,
+  "out": 158,
+  "base_out": 557,
+  "cand": 7.0,
+  "base": 7.5,
+  "issues": "Correct and concise, with useful signs of sufficient sleep. It gives few practical details: no ranges for other age groups (it only says the amount varies by age), no signs of sleep deprivation, and no advice on when to see a doctor. || Correct and well written but very brief. It says need varies by age without giving ranges for other ages, and has no advice on when to see a doctor."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 5,
+  "out": 184,
+  "base_out": 432,
+  "cand": 7.5,
+  "base": 7.5,
+  "issues": "The diacritic in «مِقهى» is wrong (it should be «مَقهى»). «مُنتصف الطريق» is a weak fit for a café. Otherwise the names are concise, creative and carry a clear identity, and the closing question about preferred style is useful. || Concise and creative, with names that fit Arabic culture such as 'زاوية الهيل'. However, 'مِقهى' has a diacritic error (it should be 'مَقهى'), 'مُنتصف الطريق' is a weak name for a café, and there is no variety in style."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 6,
+  "out": 490,
+  "base_out": 924,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "The opening word 'ينشغل' is a mistake: it means 'gets busy', not 'runs' (should be 'يشتغل' or 'يعمل'). The fetch example's catch(() => {}) silently swallows every error, not just the AbortError. It ignores other causes, such as a wrong dependency array. Otherwise it is concise and correct, with an extra example for event listeners. || Concise and correct, and it adds a useful event-listener cleanup example. Weaknesses: the very first word 'ينشغل' is wrong (should be 'يشتغل'). `.catch(() => {})` silently swallows every error, not just AbortError, which is a bad habit to teach. It does not mention other causes such as a wrong dependency array or a remount."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 7,
+  "out": 56,
+  "base_out": 125,
+  "cand": 6.0,
+  "base": 3.5,
+  "issues": "Short natural Arabic with a pun on «فاضي» (zero is empty / doesn't care), but the punchline is weakly linked to the question and only mildly funny. || The pun on 'فاضي' (empty, and free/idle) suits Arabic and is short, but the link to 'not fearing big numbers' is a bit forced and the punchline is weak."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 8,
+  "out": 1708,
+  "base_out": 4264,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "A is concise and practical, with clear phases, metrics and team roles. It never diagnoses why sales fell by half (ad fatigue, reputation damage from delays and returns), and has little for actually lifting sales, such as reviews, influencers, bundles or loyalty. Its pre-purchase size help is limited to a size chart, with no WhatsApp size consultation and no exchange-first policy. The overlapping week ranges are a bit vague, and the phrase 'ألغت حماسها' reads awkwardly. || Weaker on winning back sales: no creative refresh, no review collection, no bundles or loyalty program, and limited UGC/influencer ideas. The 5–8 day delivery figure is assumed. Some phrasing is awkward ('ألغت حماسها', 'العملاء المرجعات'). The 'لازم تعرف' opening sounds preachy. Strengths: a clear, concise phased plan, a smart cost-per-kept-order metric, and the useful point that late delivery leads to returns."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 9,
+  "out": 1210,
+  "base_out": 1654,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Point 5 overstates the risk of string prices: multiplication already converts them to numbers, so the original code would not produce wrong results from them. The answer never says that an empty cart alone returns NaN rather than throwing; the error the user saw comes from the null coupon. There is no validation for non-numeric coupon.value or prices, so NaN can still pass through silently. Otherwise it is concise and correct, with a clear TAX_RATE constant and rounding to the halala. || Code is nearly identical to A's and correct, and adds a TAX_RATE constant. Its list of problems is clearer and more complete, including negative totals and floating-point error. Point 5 is inaccurate: string prices don't break multiplication, since JS converts them to numbers. The list of changes partly repeats the list of problems. Number() still yields NaN for invalid values with no check."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 10,
+  "out": 2706,
+  "base_out": 3166,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Clear, well organized and has no padding. Its admissions advice (weighted percentage, official formulas) is solid, but it overlooks the uncle, an easy direct source on medicine, and suggests 'one of their doctor relatives' instead. It gives no leaning even though the evidence points one way. It skips the reversibility argument (switching out of medicine later is costly). 'هندسة الحاسب الطبي' is not a standard program name. Its Arabic shifts between Modern Standard and dialect. || It doesn't help the user reach a decision and gives no leaning conclusion, even though the user asked for one. It omits a key factor: switching out of CS is far easier than switching out of medicine. 'هندسة الحاسب الطبي' is a doubtful name for a major. The Arabic mixes formal and dialect awkwardly, as in 'أبي أفهم لماذا'. Its strength is detailed guidance on the weighted percentage and admission cutoffs, plus mentioning combined majors."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 11,
+  "out": 1823,
+  "base_out": 3224,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Mentions 'materialized views', which MySQL does not support natively. Gives no warning that running ALTER or adding indexes on a 400GB table needs online tools such as gh-ost. Less concrete overall: no code examples, no mention of the buffer pool, and no analytical warehouse option. || Suggests materialized views, which MySQL doesn't support natively. Doesn't warn about the risk of ALTER/adding indexes on 400GB tables. Gives less concrete code than A. Otherwise accurate, concise and well-prioritized, covering N+1/eager loading, partitioning, selective extraction of a reports service, and framing for management."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 12,
+  "out": 651,
+  "base_out": 1676,
+  "cand": 5.0,
+  "base": 8.0,
+  "issues": "The story is told in third person about «الصبي», not from the son's own point of view as requested. Its scenes contradict each other: it opens at sunset with the boy on the beach watching the boat return, then he is in the boat that morning watching the rope, then on the shore again. The phrase «كان يحب الغوص معه» is confusing. It says nothing about the era before oil, is shorter than requested (about 220 words), and feels flat literarily. || Told in the third person ('الصبي'), not from the son's own perspective as requested. The setting contradicts itself: the boy is on the shore ('وقف الصبي على حافة الماء') yet watches the rope running from the boat. The opening (the father returning at sunset) clashes with 'في ذلك الصباح'. 'كان يحب الغوص معه' is not followed through. Local detail is weak and the pre-oil era is not mentioned. The language is sound and the ending is hopeful."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 13,
+  "out": 461,
+  "base_out": 1097,
+  "cand": 6.0,
+  "base": 9.0,
+  "issues": "Starts with a stray <br> tag. It never apologizes. It blames the client fairly directly ('من طرفكم'), which risks escalating with a client already thinking of cancelling. The plan is generic and doesn't tie deliveries to the 10-day launch; the only placeholder is a vague day count. || A stray <br> tag sits at the top. It doesn't apologize and puts the blame on the client fairly directly ('من طرفكم'), which risks losing them. The plan is less tied to the ten-day launch, and it has no subject line or contact details."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 14,
+  "out": 1771,
+  "base_out": 2555,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "All figures are correct and the answer is concise. It calls subscriptions 'roughly fixed', but they rose 320→410 (+28%). It mixes Modern Standard Arabic with a slightly formal tone. It does not mention rent as a share of salary or the average savings. || Math is correct and it is concise. However, it calls subscriptions 'roughly stable' even though they rose 28%, then still targets them for cuts, which is inconsistent. The phrase 'from 3500 to 4500 per month' is slightly unclear. It gives somewhat less analysis of the causes than A."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 15,
+  "out": 2102,
+  "base_out": 3677,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Solid and concise, but the scope is optimistic for a solo developer: 8-10 customers with 3-5 scenes each in month two. Offline idle earnings sit uneasily with a game built on active minigames, and the answer doesn't explain how they fit together. It also suggests UI Toolkit to a beginner without warning about the learning curve. It doesn't say which minigames go into the MVP, and the minigame description crams grind, temperature and timing into one item. The plan has no weekly breakdown and no list of what to defer. || Useful technical points: computing offline time with UtcNow and a capped offline-earnings system, plus the note on the Google Play account fee. However, the plan is less detailed than A's (monthly only, no weekly breakdown). Its second month is ambitious for a solo developer: 8-10 customers with 3-5 scenes each, alongside other systems. It doesn't warn about players cheating by changing the device clock. The idle-earnings mechanic may not fit a story-driven game well."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 16,
+  "out": 2259,
+  "base_out": 1602,
+  "cand": 8.0,
+  "base": 4.5,
+  "issues": "Technically correct, and the 2x2 table with an example for each case is excellent. Minor phrasing issues: the heading 'الدالة الidempotent' is awkward, and the sentence 'تضمن ألا تُكرر أثرها، مثل خصم المبلغ مرتين' is ambiguous. It also blurs the HTTP sense of idempotency (repeated side effects) with the mathematical sense f(f(x))=f(x) without spelling out the difference. || Mixes two meanings of idempotent, f(f(x))=f(x) and repeated calls with side effects, without stating this clearly. The phrase 'الدالة الidempotent' is awkward. Otherwise it is accurate and well organized, with a correct table covering all four cases and a useful practical note on the idempotency key."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 17,
+  "out": 248,
+  "base_out": 784,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Correct and concise, and it accepts a bare 966 prefix. It gives no example numbers. It does not handle spaces or dashes. It says 'للتحقق' where it means searching inside text. It does not limit the second digit to valid operator prefixes. || Correct and concise, and it includes the bare 966 prefix. It has no handling for spaces or dashes, which are common in real input. It has no matching examples and doesn't restrict the second digit. It uses the verb 'للتحقق' for searching inside text, which is inaccurate."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 18,
+  "out": 1104,
+  "base_out": 4571,
+  "cand": 4.0,
+  "base": 8.0,
+  "issues": "The depth-difference sign is reversed. Both z values in view space are negative, so `view_pos.z - VERTEX.z` is always negative, depth_mix stays 0, and the depth effect never shows; the correct expression is `VERTEX.z - view_pos.z`. The step 'enable Depth Texture from Viewport settings' is inaccurate for Godot 4; `hint_depth_texture` is enough. It never says the PlaneMesh needs subdivisions for the vertex waves to show. There is almost no explanation of how the shader works, and the Arabic is very sparse. || The depth difference has the wrong sign (view_pos.z - VERTEX.z instead of VERTEX.z - view_pos.z), so the result is always the shallow color and the depth effect is lost. Step 3 is misleading: there is no viewport setting to enable, because hint_depth_texture handles it. The vertex wave is tiny and the normals are not updated. There is almost no explanation and very little Arabic text."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 19,
+  "out": 319,
+  "base_out": 859,
+  "cand": 6.5,
+  "base": 6.5,
+  "issues": "It overstates watermelon's air content and gives a density of about 0.8 g/cm³, which is inaccurate; the real figure is closer to 0.92–0.96. It is clear and concise but gives little reasoning for the difference. || مختصر وواضح ويذكر القاعدة العامة. لكن رقم كثافة البطيخ (~0.8) منخفض، والأقرب نحو 0.9–0.96. ووصف الهواء بأنه 'نسبة كبيرة' فيه مبالغة. رقم العنب معقول تقريباً."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 20,
+  "out": 195,
+  "base_out": 815,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Command is correct and concise. It doesn't address the ambiguity of 'يقص أول 30 ثانية' (keep them with -t 30, or remove them with -ss 30). Has no note for vertical videos. 'الاستبدال:' reads a bit awkwardly. || Correct and concise, but has no notes on vertical video or the meaning of CRF. Also doesn't flag the ambiguity of «يقص أول 30 ثانية» (keep vs. remove)."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 21,
+  "out": 968,
+  "base_out": 1368,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Accurate, concise and coherent. The 800+800 example clearly shows double withdrawal under AP. One small slip: 'عندك بنكان متزامنان' should say two branches or servers, not two banks. It gives no non-banking example of where AP is acceptable. The CP/AP database classifications are slightly simplified. || Precise definitions and a consistent example: withdrawing 800 in each city from a 1000 balance makes double-spending clear. Adds known real databases for CP and AP. Minor wording issues: 'عندك بنكان' and 'لديك خياران' suggest the user makes the choice rather than the system. The MongoDB and DynamoDB labels are simplifications. No PACELC note, but it is not required."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 22,
+  "out": 453,
+  "base_out": 1138,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Correct and concise, but skips key pitfalls: credentials with origin '*', why preflight/OPTIONS matters, and the dev proxy option. Gives little context on why the error happens. || Correct and concise with sound code and clear Arabic (ترويسة, نطاق), but misses the credentials/wildcard pitfall and preflight explanation, which are common causes of the error persisting after adding cors."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 23,
+  "out": 421,
+  "base_out": 983,
+  "cand": 7.0,
+  "base": 8.5,
+  "issues": "Correct and concise, with good Arabic and a clear borrowing analogy. Its example is fairly abstract. It does not tell the manager what to do about the debt or that taking it on can be a deliberate, sound decision. || Accurate and concise, but the example is abstract and less vivid for a non-technical manager. It gives no guidance on how to manage the debt and doesn't say that taking on debt can be a valid choice. The full diacritics on the term are unnecessary."
+ }
+]

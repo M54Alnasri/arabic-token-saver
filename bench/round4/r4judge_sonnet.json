@@ -1,0 +1,209 @@
+[
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 0,
+  "out": 195,
+  "base_out": 329,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Accurate and concise. Code-formatting 'request'/'response' is unnecessary in a conceptual explanation, and leaving the English terms untranslated reads less naturally in Arabic. It doesn't acknowledge that the one-word query is ambiguous. || Code-formatted English terms (request/response/JSON) are slightly less friendly for a beginner; no analogy; doesn't offer follow-up directions for the ambiguous query."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 1,
+  "out": 212,
+  "base_out": 374,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Accurate and fits the request for brevity. It explains the hash link and why tampering is detectable. It has no analogy for a non-technical reader, and 'منه نسخ عند' reads a little awkwardly. || Concise and accurate, though it lacks a simple example to help a beginner. It mixes in English terms like hash and Bitcoin."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 3,
+  "out": 313,
+  "base_out": 379,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and concise, but it has no concrete workflow commands. It also suggests `git rebase main` without fetching first, which can rebase onto a stale local main. || Concise and accurate, explains the merge commit, and states the rebase rule precisely for pushed commits. It has no fetch or merge command examples and no default pick for an unsure user."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 4,
+  "out": 114,
+  "base_out": 146,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Accurate and concise, but it gives only figures. It offers no practical way for the user to judge whether their own sleep is enough. Age groups under 14 are not mentioned. || Accurate and concise, but missing a practical way for the user to tell whether they are getting enough sleep. That makes it slightly less useful than A."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 5,
+  "out": 153,
+  "base_out": 372,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Concise and well-chosen, with a brief reason for each name. It offers only five names, no clear recommendation, and no question about the café's type to tailor the options. || Concise, and every name has a fitting explanation, but there are fewer options, no recommendation, and no question about the type of café to narrow the suggestions."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 6,
+  "out": 523,
+  "base_out": 614,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Accurate and concise, and its dialect matches the user. It gives a useful extra cause: a component defined inside another component. It omits that requests which must not repeat (payment, creating a record) belong in an event handler, not useEffect. Its cleanup list is slightly vaguer than B's. || It doesn't warn about non-repeatable side effects like payments or record creation, which is an important practical point. 'disconnect' is library-specific (socket.io). Strengths: it notes the React 18 version, mentions a component defined inside another component, and uses a natural colloquial tone that fits the question."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 7,
+  "out": 78,
+  "base_out": 63,
+  "cand": 8.0,
+  "base": 6.0,
+  "issues": "Classic, well-known miser joke ('give' vs 'take'), so it may feel familiar. Otherwise the wordplay lands, the dialect is natural and it is concise. || A well-known joke that may feel familiar. Otherwise the wordplay works natively in Arabic, the punchline is clear and it fits Arab culture."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 8,
+  "out": 2525,
+  "base_out": 2699,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Strong, well-dated plan. The Ramadan, Eid and Chinese New Year timing is correct, and the stock urgency is sound. The 75%-of-peak and 20% ad-cost targets are somewhat arbitrary, though they are flagged as provisional. It misses the Saudi consumer right to cancel orders delivered late. Gender-neutral address. || A bit longer, and some lines are generic (e.g. the reasons it lists for a drop in conversion). The sales target of 75% of peak is a guess, though it is clearly labeled as provisional. Strengths: it adds a local backup supplier for delays, free sales channels (abandoned carts, reviews, early access), coupon compensation for late deliveries, a 70/20/10 budget split, and a measurable KPI table. Its dates are correct too."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 9,
+  "out": 1047,
+  "base_out": 1261,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Concise and accurate. It correctly diagnoses the empty-cart case: an empty array alone gives NaN, and the error comes from a null coupon or a null/undefined cart. The fix handles a null cart directly. Minor: it doesn't say outright that the posted code can never return a valid number, so the 'sometimes wrong' result must come from a different version. || Never flags that the user's report of 'sometimes wrong numbers' doesn't match the posted code. Otherwise accurate and complete: it explains the empty-cart error correctly, builds the null-cart guard into the fix, mentions a missing coupon.value, and suggests calculating in halalas (whole numbers)."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 10,
+  "out": 1892,
+  "base_out": 1923,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Weighted average (89.2) is correct. The 'above 92 for medicine' cutoff is presented as a fixed number when it is only an estimate. The weighted scoring table meets the request for structured thinking. The regret dimension and the long training path for medicine are not addressed directly. || The weighted score is also correct, and it gives a concrete reference for medicine admission (around 92). It separates the user's own wish from the family's and offers a weighted decision matrix, which fits the request for an organized approach. It also suggests testing both fields before deciding. The '92' threshold is an approximation that varies by university and year. The matrix is left empty for the user to fill, which is reasonable. It is slightly longer than A but not padded."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 11,
+  "out": 1791,
+  "base_out": 2013,
+  "cand": 8.5,
+  "base": 9.0,
+  "issues": "Advice is accurate and well ordered, and adds useful points B lacks: whereDate preventing index use, and partitioning not supporting foreign keys. Gaps: no timelines for the steps, no mention of innodb_buffer_pool_size, no warning that EXPLAIN ANALYZE actually runs the query, and no check of outdated PHP/Laravel/MySQL versions in a 6-year-old system. || The flat 'don't migrate' opener is less nuanced than A's 'not now', though B adds the conditions later. B gives no timelines to show management and does not mention upgrading old PHP, Laravel or MySQL versions. It is otherwise very practical, with the whereDate trap, the partitioning foreign-key limitation, APM examples and a concrete two-week proof plan."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 12,
+  "out": 942,
+  "base_out": 1171,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Strong story that meets every requirement: the son's point of view, a moment of fear, and a hopeful ending through debt relief and school. It has a small logic gap: the rope comes up empty with no explanation of how it came loose, even though his leg was caught on the rock. Terms like السيب, التبّاب, النوخذة and المطوّع are not explained, which a middle-school student would need. || Richer and more cohesive: the debt to the nokhada raises the stakes, the empty rope coming up makes the fear stronger, and the hope ending is shown through action (paying off the debt and going to the mutawwa to learn) rather than preached. It is tightly within the requested length. Weaknesses: it uses heritage terms (tabbab, sayb, nokhada, mutawwa) without explaining them, which may make it harder for middle-school students. The pre-oil period is not stated directly. Small detail: opening the oyster in the evening is less precise historically."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 13,
+  "out": 775,
+  "base_out": 823,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Clean, consistent formal Arabic. It gives a gentle apology and mentions the content delay in a measured way. It also states the project has been prioritised. Missing: no suggestion to attach any ready work or keep a record of when the content arrived. || Admits the communication failure twice (the apology and 'وكان علينا أن ننبهكم'), which is slightly repetitive. Otherwise more polished MSA, includes a client-name placeholder, says the project is now prioritized, advises leaving a buffer before launch, and smartly tells the user to drop the apology if they had already warned the client."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 14,
+  "out": 1470,
+  "base_out": 1483,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "All figures are correct (totals, monthly remainder, 933 average, 2180 saving). Insightful: shows restaurants were extra spending on top of home food, not a substitute, and allows for one-off purchases. A minor flaw: it assumes home food and fuel stay at November levels without flagging the risk. || All calculations are correct: totals, the change column, the 2390 savings and 2180 left over, and the weekly limits. It adds the valuable point that restaurant spending was extra rather than a substitute for home food. It also covers one-off shopping and deleting the card from delivery apps. Minor weaknesses: returning shopping exactly to September's level leaves no margin, and it does not use thousands separators in the numbers."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 15,
+  "out": 1885,
+  "base_out": 1799,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Planning two separate mini-games increases scope for a solo developer. There is no explicit list of what stays out of the MVP, and no early decision point to test fun before adding content. The formal Arabic register is clear but differs from the user's Gulf dialect. || Wording leans toward formal MSA, which reads a little stiff next to the user's dialect. It does not cover optional ads or how they behave offline. It does not offer a concrete next step. Strengths: a success criterion for each phase, Android-first reasoning, technical details like persistentDataPath and DOTween, and clear advice on cutting scope."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 16,
+  "out": 835,
+  "base_out": 1026,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Correct and concise, and it covers both meanings plus HTTP with the DELETE/404 note. It shows no impure example that is impure only because of external dependence (e.g. time), which makes the purity definition less clear. It also omits idempotency keys. || مختصرة ودقيقة، وتفرّق بوضوح بين المعنى الرياضي ومعنى الأنظمة. جدول HTTP مفيد ويوضح حالة DELETE مع 404. تعليقات الكود بالإنجليزية، وهذا لا يضر. لا توجد مشاكل جوهرية."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 17,
+  "out": 269,
+  "base_out": 469,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "The regex is correct and the answer is concise. Making the prefix optional also accepts a bare 512345678. That is a reasonable choice but isn't flagged. It never mentions Arabic-Indic digits (٠٥...), which matter for Arabic-speaking users. || Correct, and it accepts the bare 5XXXXXXXX form. It lacks A's notes on Arabic-Indic digits and on checking format only. The snippet uses `phone` without defining it, which is minor."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 18,
+  "out": 2091,
+  "base_out": 2715,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Clear and correct: depth handling, foam and vertex normals all work. It has no refraction, so the water looks flatter. Normal textures use mesh UVs, so ripples stretch when the plane is resized. Fixed transparency is fine but basic. || Simpler and correct, but has no refraction (plain alpha transparency). The waves and normal-map tiling use local VERTEX/UV, so tiling depends on the mesh size. Missing the note about rotating/scaling the node. Otherwise clear and accurate, with a useful note on when the foam appears."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 19,
+  "out": 382,
+  "base_out": 695,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and concise: density explanation, cause for each fruit and the buoyancy principle. Minor: the 'water displacement' idea is in the last paragraph without naming Archimedes, and it's slightly condensed. || Concise and correct. Minor wording slip: 'ماء مذاب فيه سكر' (water dissolved in sugar) should be 'ماء مذاب فيه السكر' or 'محلول سكري'. Has no practical example, which would add a bit of value."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 20,
+  "out": 290,
+  "base_out": 502,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "صحيح ومختصر، ويغطي التفسيرين لعبارة 'يقص'. ينقصه تنبيه للفيديو الطولي ولا يذكر استبدال اسم الملف. || Leads with 'remove the first 30 seconds', which is the less likely reading. The other reading is offered only as a one-line swap with no explanation of the flags. `-c:a copy` can fail when the audio codec isn't MP4-compatible."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 21,
+  "out": 970,
+  "base_out": 1334,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "The example is a bit awkward ('another person on the same account'). There is no note that the CP/AP classification of databases depends on configuration. || Very minor: it uses a second person on the same account to create the conflict, which is a bit contrived. The prose is less scannable than tables would be. Otherwise accurate, concise and natural Arabic, with a clear concrete conflict (800+800 from a 1000 balance)."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 22,
+  "out": 454,
+  "base_out": 676,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Correct and concise. It covers the credentials option, the OPTIONS preflight and the Network tab check. It doesn't warn that the origin must match exactly (http/https, localhost vs 127.0.0.1, port), which is a very common cause. The credentials setup is described in words with no code. || Very concise and correct. It defines what an origin is and mentions restarting the server, but it lacks a dedicated tip on origin mismatches such as localhost vs 127.0.0.1, which is very common. The credentials option is explained in words only, with no code. Overall slightly less complete than A."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 23,
+  "out": 681,
+  "base_out": 721,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Clear and concise, with a strong loan analogy that separates principal from interest and gives concrete numbers. It mixes the term explanation with the manager script, so the user must adapt the text before speaking. The 15–20% figure is presented without noting it is only illustrative. || Very good: the principal vs. interest split is clear, and the concrete example (a week becoming three) suits a manager. The 15–20% figure doesn't say it should be adjusted to the team's situation."
+ }
+]

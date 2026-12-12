@@ -1,0 +1,722 @@
+[
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "out": 2336,
+  "base_out": 3711,
+  "cand": 7,
+  "base": 9,
+  "issues": "Includes every requested section and works correctly, but is plainer. There is no media query, though the auto-fit grid and wrapping nav keep it usable on mobile. Plan buttons don't line up across the pricing cards because the cards aren't flex columns. The footer social links are placeholder '#' and the answer never says so. Two useful touches from B are missing: a sticky header and scroll-margin for the anchor jumps."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "out": 1363,
+  "base_out": 1947,
+  "cand": 8,
+  "base": 9,
+  "issues": "It works and covers all requested features, using correct, safe DOM code. Minor issues: the edit state lives only in the DOM, so several items can be in edit mode at once. Saving one item re-renders the list and silently discards unsaved edits in the others. Any toggle or delete during an edit discards it too. The id is just Date.now(), which could collide in rare cases. The button labels are missing hamzas ('اضافة', 'الغاء'). There is no remaining-tasks counter, though one was not requested."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "out": 2349,
+  "base_out": 2914,
+  "cand": 8,
+  "base": 9,
+  "issues": "No real bugs; the score counter, restart button and Space restart after game over all work. Fixed speed with no gradual increase (not required). Missing hamzas in the UI text ('اعادة', 'الافضل'). No title heading; the interface is slightly less polished than A's."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "out": 2125,
+  "base_out": 2465,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and concise, with no functional bugs found. Errors are handled only for 400, 404 and 405, so a 500 or other HTTP error returns HTML instead of JSON. No ensure_ascii=False, so Arabic text comes back as \\u escapes. Error messages are in English for an Arabic-speaking user. There are no DB-level CHECK constraints."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "out": 197,
+  "base_out": 380,
+  "cand": 9,
+  "base": 9,
+  "issues": "Correct and concise diagnosis and fix. It does not explain why it uses the functional updater c => c + 1, but that is a minor omission."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "out": 2504,
+  "base_out": 2355,
+  "cand": 8,
+  "base": 8,
+  "issues": "The code is correct and clean, and the login/sign-up toggle works. It's missing the minSdkVersion note, which is a common first-run Android build failure. The error fallback shows Firebase's English e.message instead of Arabic text. The optional Google section is a nice extra, though its setup notes are brief."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "out": 1729,
+  "base_out": 2681,
+  "cand": 8,
+  "base": 9,
+  "issues": "No functional bugs: Minimax is correct and the over/locked handling is sound. It has no score tracking. Ticking the 'computer starts' checkbox silently resets the current game. The UI is slightly plainer, and there is no closing explanation of how the AI works."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "out": 1265,
+  "base_out": 1583,
+  "cand": 7,
+  "base": 8,
+  "issues": "srcset parsing by whitespace plus a digit heuristic breaks on comma-only separators ('1x,b.jpg' becomes a 'URL'). Inline data: URIs are decoded with errors caught, which A lacks, but data: entries inside srcset are dropped. Progress and usage messages are English-only, the Arabic explanation is minimal, and there is no argparse/--help. Numbered filenames are a nice touch. Core functionality is correct."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "out": 972,
+  "base_out": 1435,
+  "cand": 8,
+  "base": 9,
+  "issues": "Accurate and concise. No concrete example to make the difference tangible for a learner. Says to use an API but doesn't warn against embedding DB credentials in the app. The phrase 'my default choice' is a bit opinionated."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "out": 2073,
+  "base_out": 2101,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works as requested: add/delete, total, a category bar chart colored per category, localStorage persistence, and RTL. Minor issues: Date.now() IDs can collide on a very fast double-add. Styling is minimal inline styles, so the result looks bare. 'اضافة' and 'الاجمالي' lack the hamza. The instruction to remove index.css is needed and present."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 10,
+  "out": 2573,
+  "base_out": 3385,
+  "cand": 8,
+  "base": 9,
+  "issues": "Works correctly. The email is validated with trim() but the untrimmed value stays in the field, so it would be sent with spaces. There is no common-password check. The show/hide button sits awkwardly between the password input and the meter. Inputs lack aria-describedby. The Arabic copy has spelling slips (missing hamzas: انجليزي، ارسل، اعد). Its server-side notes are good and include rate limiting."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 11,
+  "out": 1798,
+  "base_out": 2526,
+  "cand": 8,
+  "base": 9,
+  "issues": "Works correctly: the timer starts on the first flip and stops on a win, attempts are counted, the lock is applied and restart clears the pending timeout. It is slightly less polished than A, with no aria labels and a fixed 2.5rem emoji size instead of a responsive clamp. Compact with no real bugs."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 0,
+  "out": 2509,
+  "base_out": 3711,
+  "cand": 7,
+  "base": 9,
+  "issues": "It works and covers all requested sections. The Arabic text consistently drops hamzas (الاسعار، افضل، الان، الاساسية، الاكثر طلبا، اولوية), which looks unpolished on a landing page. Plan buttons don't align at the bottom because the cards lack flex column layout. Every subscribe button points to #contact. The footer is minimal and its Instagram/X links are '#'. The header isn't sticky, and the default Segoe UI font renders Arabic less well."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 1,
+  "out": 1130,
+  "base_out": 1947,
+  "cand": 7,
+  "base": 9,
+  "issues": "Everything requested works: add, edit, delete, mark done, and localStorage persistence. Editing uses prompt(), which is a crude, blocking dialog. Delete has no confirmation. Minor spelling slip: 'اضافة' should be 'إضافة'. No count of remaining tasks."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 2,
+  "out": 2052,
+  "base_out": 2914,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and compact, and all requested features work. Minor: the restart button is not blurred after a click, so pressing Space/Enter afterwards restarts the game. There is a fixed speed and no score on the game-over overlay (the counter above still shows it). Code comments are in English, which is slightly less friendly for an Arabic-speaking user."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 3,
+  "out": 2133,
+  "base_out": 2465,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct, concise and robust: parameterized SQL, solid validation that rejects bool, NaN and Infinity, JSON error handler, and working PowerShell tests with charset=utf-8. It has no PATCH for partial updates, so PUT silently resets quantity to 0 when omitted (this is documented, though). It has no endpoint summary and almost no explanation for the user."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 4,
+  "out": 194,
+  "base_out": 380,
+  "cand": 8,
+  "base": 9,
+  "issues": "No bugs. The code and explanation are correct and concise. It gives the fix before the diagnosis even though the user asked what the problem is, and it uses the `c => c + 1` form without saying why."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 5,
+  "out": 2357,
+  "base_out": 2355,
+  "cand": 9,
+  "base": 8,
+  "issues": "Works correctly. Adds form validation, RTL wrapping, a login/sign-up toggle, buttons disabled while loading, broader error-code mapping and a Windows PATH tip for flutterfire. Only gaps: it doesn't mention forgot-password (not requested) and doesn't say where firebase_options.dart comes from outside a code comment. Minor."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 6,
+  "out": 1674,
+  "base_out": 2681,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and concise; minimax works, and the grid is forced to LTR. Minimal extras: the human always starts, there is no score, and the AI's reasoning gets only a one-line explanation."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 7,
+  "out": 2131,
+  "base_out": 1583,
+  "cand": 8,
+  "base": 7,
+  "issues": "Robust overall. It picks one URL per tag, preferring the largest srcset candidate and falling back to data-src then src, and skips data: placeholders. It honors <base>, checks Content-Type and falls back to the file extension, and avoids filename collisions with an index prefix. Minor gaps: it does not dedupe by content, so the same image at different URLs is saved twice. Non-http schemes such as blob: or javascript: are not filtered, but requests raises an exception that the script catches, so it does not crash. Original names are kept only in sanitized form. The code has few explanatory comments."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 8,
+  "out": 827,
+  "base_out": 1435,
+  "cand": 8,
+  "base": 9,
+  "issues": "Accurate and tight, and it covers the difference, when to use each, and the mobile on-device vs server split. Flaw: Redis appears under the 'NoSQL (document)' column, but Redis is key-value. No concrete example to show the difference. The security note ('بحساباتها') is vague and doesn't name RLS or Security Rules."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 9,
+  "out": 1783,
+  "base_out": 2101,
+  "cand": 8,
+  "base": 9,
+  "issues": "No real bugs found. The 'chart' is hand-built CSS horizontal bars, not a true chart: it works without dependencies but is less of a 'رسم بياني' than the user might expect. It relies heavily on inline styles. `Date.now()` ids could collide on very fast double-adds, which is negligible. The setup instructions come after the code, which is slightly awkward."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 10,
+  "out": 2375,
+  "base_out": 3385,
+  "cand": 8,
+  "base": 9,
+  "issues": "Works correctly: live strength meter, rule checklist, email format check, confirm match, show-password toggle and client-side validation all function. Several Arabic labels drop the hamza ('احرف', 'الاقل', 'انجليزي', 'الكتروني'). No aria-describedby links inputs to their error messages. The success message 'البيانات صحيحة' could read as if an account was created, though the closing notes clarify it wasn't."
+ },
+ {
+  "variant": "v9_code",
+  "prompt": 11,
+  "out": 1760,
+  "base_out": 2526,
+  "cand": 8,
+  "base": 8,
+  "issues": "Fully working: 16 shuffled cards, a timer that starts on the first flip and stops on win, a move counter, a lock during the mismatch flip-back, and a restart button. Minor: puts <div> elements inside <button>, which is invalid HTML but renders fine. Explanation is minimal but enough to run it."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 0,
+  "out": 2349,
+  "base_out": 3711,
+  "cand": 7,
+  "base": 9,
+  "issues": "It works and covers all requested sections in RTL. It is plainer than A: no mobile media query (it relies on auto-fit and nav wrapping), the header is not sticky, and the hero is placed inside the header. Pricing buttons are not aligned across cards because the cards are not flex columns. The 🫘 emoji may not render on older systems. Placeholder links use '#'."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 1,
+  "out": 1325,
+  "base_out": 1947,
+  "cand": 8,
+  "base": 9,
+  "issues": "Works and is concise. Toggling the checkbox while editing re-renders the row and discards the text you were typing. The edit row has no cancel button, only Escape. Date.now() IDs could collide if two tasks are added in the same millisecond. Deleting a task while editing leaves a stale editingId (harmless). The explanation is very short, though Enter/Escape are documented."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 2,
+  "out": 2021,
+  "base_out": 2914,
+  "cand": 8,
+  "base": 9,
+  "issues": "Works correctly, but the reversal check compares only the x-component, relying on 0 !== -0 being false and on reference equality for same direction. That is fragile and unclear, though correct. The restart button keeps focus, so pressing Space restarts mid-game. touchend can throw if touchstart never fired on the canvas. No score shown in the game-over overlay. Explanation is minimal but adequate."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 3,
+  "out": 1489,
+  "base_out": 2465,
+  "cand": 8,
+  "base": 9,
+  "issues": "Works correctly with sound validation, parameterized SQL and proper 404s. Minor: init_db's `with sqlite3.connect()` commits but never closes the connection. NaN/Infinity prices pass validation and get stored. PUT is the only update route and does a partial merge, which is unconventional and undocumented. There are no route docs, and the only test example is a POST."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 4,
+  "out": 139,
+  "base_out": 380,
+  "cand": 9,
+  "base": 9,
+  "issues": "Correct and complete fix. The diagnosis is very terse, with no explanation of why useState fixes it or why the functional updater is used, but nothing essential is missing."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 5,
+  "out": 1938,
+  "base_out": 2355,
+  "cand": 7,
+  "base": 8,
+  "issues": "Runs flutterfire configure before adding firebase_core/firebase_auth (works, but the order is unusual), never says the generated firebase_options.dart file is created, has no minSdk/troubleshooting note, and its error fallback hides the error code, which makes debugging harder. Its plus is the RTL builder for the Arabic UI. Its code is otherwise as correct as A's."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 6,
+  "out": 1636,
+  "base_out": 2681,
+  "cand": 8,
+  "base": 9,
+  "issues": "No real bugs: minimax is correct, the busy lock works, and reset clears the pending timeout. It lacks an option to let the computer start and has no score counter. The explanation is a single line."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 7,
+  "out": 1191,
+  "base_out": 1583,
+  "cand": 7,
+  "base": 8,
+  "issues": "Works correctly. The srcset parser filters width and density descriptors and keeps URLs that contain commas. Content-hash filenames deduplicate files. Weaknesses: there are no Arabic comments or explanation beyond one line. No Referer header is sent, so hotlink-protected images can fail. A duplicate image still prints 'تم' even though it only overwrites the same file. Only img tags are checked for src/data-src, so <source src> is skipped (acceptable). There is no warning about copyright or site terms."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 8,
+  "out": 713,
+  "base_out": 1435,
+  "cand": 8,
+  "base": 9,
+  "issues": "Accurate and concise. It loses a little value by having no concrete example. The security point is only implied ('not directly') with no mention of permission rules (RLS/Security Rules). Listing Redis as a mobile-relevant NoSQL example is slightly off-target. Nothing the user requested is missing."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 9,
+  "out": 1759,
+  "base_out": 2101,
+  "cand": 7,
+  "base": 8,
+  "issues": "No real bugs; it works with zero dependencies. The 'chart' is just hand-rolled CSS bars, with no percentages, axes or legend. It is functional but more basic than a real chart. Using `Date.now()` as the id is a minor weakness. The run instructions come after the code, and all styles are inline. There is no date field."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 10,
+  "out": 2445,
+  "base_out": 3385,
+  "cand": 8,
+  "base": 8,
+  "issues": "Working, complete page and more compact, with a reset after success and an extra name field. Minor issues: meter high=5 places full strength in the middle region, so the colour feedback is muddled (cosmetic). The email is trimmed for the check but the raw value would be sent. There is no common-password check. The rules list has no unmet-state marker."
+ },
+ {
+  "variant": "v11_maxcode",
+  "prompt": 11,
+  "out": 1798,
+  "base_out": 2526,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works correctly and is concise: same correct logic, `??=` timer start, `replaceChildren` for the board, and a clean reset. The `.front`/`.back` class names are swapped (front shows ؟), but rendering is unaffected. The face font size is a fixed 2.2rem, so it is less responsive than A's clamp() on very small screens. The restart button is unstyled but usable. No real bugs."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 0,
+  "out": 4000,
+  "base_out": 3711,
+  "cand": 8,
+  "base": 7,
+  "issues": "Nav links are hidden on mobile with no hamburger menu, so only the download button stays. Store buttons and some footer links are '#' placeholders, though the answer says so. The section id 'download' is put on the hero, which has no download content. Otherwise solid: header, features, pricing and footer are all present, RTL is correct, and there is a focus-visible style."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 1,
+  "out": 2056,
+  "base_out": 1947,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs; all four requested features work. IDs come from Date.now() and could collide on very fast repeated adds (unlikely in practice). Switching to edit another task silently discards an unsaved edit. Delete has no confirmation (stated)."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 2,
+  "out": 3162,
+  "base_out": 2914,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs found; it meets every request: score counter, restart button and Canvas in one file. It adds pause, a 'ready' state that waits for the first key press, Enter to restart, a best score in localStorage wrapped in try, and full-board win detection. Minor: the in-game text overlay uses fixed coordinates (y=160-220), and pointerup fired outside the canvas leaves touchStart uninitialised, which has negligible impact."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 4,
+  "out": 260,
+  "base_out": 380,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and concise, and the code is identical to A's. Minor inaccuracy: it says setCount 'يحفظ القيمة بين مرات الرسم'. In fact useState preserves the value between renders; setCount only updates it and triggers a re-render."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 5,
+  "out": 3411,
+  "base_out": 2355,
+  "cand": 9,
+  "base": 8,
+  "issues": "Runs `flutterfire configure` before `flutter pub add`. It still works, but the reverse order is more conventional. The email validator only checks for '@'. The reset-password button is not disabled while loading. Otherwise this is a more complete and correct implementation: RTL support, Form validation, a login/signup toggle, working password reset, a password visibility toggle, broader error mapping, and iOS/Android notes."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 6,
+  "out": 2348,
+  "base_out": 2681,
+  "cand": 8,
+  "base": 8,
+  "issues": "No real bugs; minimax with alpha-beta is correct and root values are exact, so the AI is unbeatable. Cells are disabled properly. Minor: the user can't choose who starts because it auto-alternates. Explanation of how the AI thinks is very brief."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 7,
+  "out": 2018,
+  "base_out": 1583,
+  "cand": 8,
+  "base": 7,
+  "issues": "Solid and robust: srcset parsing that picks the largest width, one URL per tag, <base href> support, error handling with a final summary, a UTF-8 stdout fix, readable index_name filenames and automatic https://. Weaknesses: images served as application/octet-stream are skipped because only image/* content types are accepted. Skipped files (non-image or duplicate) are not explained individually. Code comments are in English, with almost no explanation for the Arabic-speaking user. On old Python versions, mimetypes may not recognize webp, but the URL suffix fallback covers this."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 8,
+  "out": 1037,
+  "base_out": 1435,
+  "cand": 9,
+  "base": 9,
+  "issues": "No real errors. It is tighter and covers more ground: RN expo-sqlite, key-value settings, Firestore per-read pricing, and concrete use-case examples. It is a bit terser for a beginner, with no data-shape example, and mixes in English terms like 'wide-column' without explaining them."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 9,
+  "out": 3338,
+  "base_out": 2101,
+  "cand": 9,
+  "base": 8,
+  "issues": "Correct and more polished: date field, currency formatting, a custom legend with amounts and percentages, cards and a responsive layout, an Array.isArray guard, and descriptive aria-labels. Minor issues: sorting by b.date.localeCompare would crash on older saved items without a date. The setup runs `npm run dev` before telling the user to replace the files, though HMR handles this. The chart isn't wrapped in dir=ltr, so tooltip position may be slightly off in RTL. The ر.س currency is assumed, but it is configurable."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 10,
+  "out": 3709,
+  "base_out": 3385,
+  "cand": 9,
+  "base": 8,
+  "issues": "Works correctly and is more polished: a colored strength bar with 4 levels plus a length bonus, no errors on empty blur, a show/hide button with aria-pressed, and a Unicode-aware symbol rule. One small issue: the email is trimmed only for validation, not in the submitted value. As in A, the common-password list is tiny, though B says so."
+ },
+ {
+  "variant": "v12_code2",
+  "prompt": 11,
+  "out": 2610,
+  "base_out": 2526,
+  "cand": 9,
+  "base": 8,
+  "issues": "No functional bugs. The timer is based on Date.now, so it is accurate. Matched cards get a default cursor, and reduced-motion is respected. The same invalid `font` shorthand drops the bold on the button. Notes are concise and include a useful tip about keeping SYMBOLS at 8 items."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 0,
+  "out": 3691,
+  "base_out": 3711,
+  "cand": 8,
+  "base": 8,
+  "issues": "No real bugs; every requested section works, it uses App Store and Google Play CTAs, the featured plan has good contrast, and it respects prefers-reduced-motion. Minor issues: literal [اسم التطبيق] and [البريد الإلكتروني] placeholders show on the page and in the title, and the mailto and tel links stay broken until edited, so it is less ready to view as-is; there is no CTA in the header; and the closing notes are terse."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 1,
+  "out": 2761,
+  "base_out": 1947,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs found; all requested features work. Unrequested extras (filters, clear-completed, cross-tab sync) are well built and add little bloat. Very minor: older browsers may not support the ariaLabel property."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 2,
+  "out": 2885,
+  "base_out": 2914,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs found; the score counter, restart button, collisions, speed-up, best score, swipe controls, pause and win state all work. One small risk: ctx.roundRect throws on older browsers that lack it (no fallback). The closing notes are terse."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 3,
+  "out": 2351,
+  "base_out": 2465,
+  "cand": 8,
+  "base": 8,
+  "issues": "No real bugs: same functionality, it rejects unknown fields, and delete uses rowcount. The generic HTTPException handler replaces detailed error messages with generic Arabic ones. There is no endpoints summary table, though the PUT vs PATCH behavior and the REAL-for-money caveat are explained briefly. Some comments are in English."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 4,
+  "out": 171,
+  "base_out": 380,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and concise, with no bugs. It does not explain what `useState`/`setCount` do or why it uses the `c => c + 1` form, which a user confused about state might need."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 5,
+  "out": 3347,
+  "base_out": 2355,
+  "cand": 9,
+  "base": 7,
+  "issues": "No real bugs. RTL is forced with a Directionality builder instead of proper localization or a Locale setting, which works but is less idiomatic. The email validator only checks for '@'. It adds unrequested extras (reset password, show/hide toggle), but they are useful and not padding."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 6,
+  "out": 2822,
+  "base_out": 2681,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs: Minimax with alpha-beta pruning is correct, and the root search uses a full window per move, so move scores are exact. It adds difficulty levels (the default is impossible), swaps X/O so whoever starts plays X, disables cells, forces left-to-right board layout and includes accessibility labels. Minor: changing the difficulty mid-game takes effect immediately without a reset."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 7,
+  "out": 2232,
+  "base_out": 1583,
+  "cand": 8,
+  "base": 7,
+  "issues": "Robust and correct overall: it handles lazy-load attributes, srcset (largest version), <base>, og:image, data: URIs, a content-type check, a size cap, concurrency, hash dedup and page-fetch errors. The srcset regex splits URLs that contain commas (e.g. CDN params like w_100,h_200). The code is dense with no Arabic explanation of how it works, which makes it harder for a beginner to follow or modify. Requires Python 3.9+ (list[str])."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 8,
+  "out": 721,
+  "base_out": 1435,
+  "cand": 8,
+  "base": 9,
+  "issues": "Accurate and efficient. It lacks a concrete example, which makes the difference harder for a beginner to grasp. It also doesn't mention configuring RLS or Security Rules when using Supabase or Firebase directly from the app, and its recommendation is very brief with no NoSQL alternative."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 9,
+  "out": 3401,
+  "base_out": 2101,
+  "cand": 9,
+  "base": 8,
+  "issues": "Correct and more useful: date field, category filter, sorting by date, formatted numbers, a donut chart with legend and tooltip, a card UI with explicit overrides for Vite's #root and body defaults, accessible labels, and a mobile breakpoint. Minor issues: the sort calls b.date.localeCompare, which would crash if older localStorage data under the generic key 'expenses' lacks a date field. Date.now() ids could theoretically collide. It has no intro or explanation before the code, though the closing notes cover running it, index.css, storage and currency."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 10,
+  "out": 4174,
+  "base_out": 3385,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works with no real bugs. It adds a name field the user did not ask for, which is harmless. Email is validated after trimming, but the untrimmed value would be submitted. The common-password list uses exact matches only and is small; the answer says this openly. It requires only 4 of 5 rules, which is fine but differs from the checklist display. It has good UX touches: per-field show/hide toggles, a colored strength bar, a reset after success and a 12-character threshold for 'strong'. The server-side notes are present."
+ },
+ {
+  "variant": "v13_max2",
+  "prompt": 11,
+  "out": 2555,
+  "base_out": 2526,
+  "cand": 9,
+  "base": 8,
+  "issues": "The final time can lag by up to 250ms because seconds only updates on interval ticks; it is not recomputed in finish(). The invalid 'font: bold 1rem inherit' shorthand gets dropped, so the restart button is not bold. Neither affects play: logic, shuffle, lock, restart cleanup, pairs counter and ARIA labels are all correct."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 0,
+  "out": 2585,
+  "base_out": 3711,
+  "cand": 7,
+  "base": 8,
+  "issues": "Works and covers all four requested parts. On wide screens the pricing buttons don't line up across cards because they aren't pushed to the bottom. There is no mobile breakpoint, though auto-fit and flex-wrap prevent breakage. The hero sits inside the header. The design is plain and the closing explanation is minimal."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 1,
+  "out": 1346,
+  "base_out": 1947,
+  "cand": 7,
+  "base": 9,
+  "issues": "No bugs found; all requested features work. Editing uses prompt(), a blocking browser dialog that feels crude in a modern UI. Delete has no confirmation. Tasks have no ids, but deleting by object reference works fine."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 2,
+  "out": 2122,
+  "base_out": 2914,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and works, and it meets the request (score counter and restart button). Minor: the restart button keeps focus after clicking, so pressing Space or Enter restarts the game unintentionally. The code comments are in English for an Arabic-speaking user. The game-over screen doesn't show the score (it is visible in the counter, though). The speed is fixed, which is acceptable. queue.at needs a modern browser."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 3,
+  "out": 2216,
+  "base_out": 2465,
+  "cand": 8,
+  "base": 8,
+  "issues": "No real bugs found: CRUD is correct, PUT/PATCH merging is right, and DELETE checks rowcount for 404. The product has no description field, though the user did not ask for one. The generic HTTPException handler replaces messages with fixed Arabic strings, which hides details for some codes. Has no route summary, but the result is fully usable."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 4,
+  "out": 143,
+  "base_out": 380,
+  "cand": 8,
+  "base": 9,
+  "issues": "No bugs. It identifies both causes and gives a correct fix. It does not explain what setCount does or why it uses the updater form c => c + 1, so a beginner may not understand the fix."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 5,
+  "out": 2243,
+  "base_out": 2355,
+  "cand": 8,
+  "base": 7,
+  "issues": "The code works, forces RTL, keeps the email and password fields LTR, uses a ListView so it does not overflow when the keyboard opens, and handles too-many-requests. However, it runs flutterfire configure before flutter pub add; this works but is less conventional. The PATH note is Windows-only. There is no minSdkVersion note, though that is a common Android pitfall."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 6,
+  "out": 1960,
+  "base_out": 2681,
+  "cand": 8,
+  "base": 9,
+  "issues": "No bugs found: minimax with depth scoring and the turn locking both work. Fairly minimal: no score tracking, the 'AI starts' checkbox is a bit awkward, and there is almost no explanation of how the AI works."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 7,
+  "out": 1389,
+  "base_out": 1583,
+  "cand": 8,
+  "base": 8,
+  "issues": "The srcset parsing is fragile. Splitting on ',' truncates CDN URLs that contain commas (e.g. Cloudinary 'w_300,h_200'). A descriptor-less URL ending in 'w' or 'x' gets wrongly popped. When mimetypes can't guess the type (e.g. webp on older Windows Python), the extension falls back to '.img' instead of the URL suffix. Otherwise correct and robust: handles a failed page fetch cleanly, uses the final URL as Referer, reconfigures stdout for Arabic on Windows, and dedupes by hash. Covers the JS, CSS and data: limitations briefly."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 8,
+  "out": 812,
+  "base_out": 1435,
+  "cand": 8,
+  "base": 9,
+  "issues": "Accurate and concise and covers both the comparison and the mobile use case. It has no concrete example showing how the same data looks in each model. It does not mention iOS local storage (SwiftData/Core Data). It warns against connecting the app directly to the DB but never mentions security rules or RLS when using Supabase or Firebase."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 9,
+  "out": 2015,
+  "base_out": 2101,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works as requested with equivalent functionality, a compact single file, and inline styles. Uses Date.now() for ids, which is fine for manual entry. Formatting via toLocaleString is consistent. No slice labels and plainer styling (list items aren't colored by category), but nothing requested is missing. Notes clearly that data is local-only."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 10,
+  "out": 2506,
+  "base_out": 3385,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works and is concise; the meter color matches the text, and it trims the email and resets the form on success. Minor issues: an empty confirm field shows 'غير متطابقتين' instead of a 'required' message. The email regex is loose (accepts a@b.c). There is no common or leaked password check, though the answer states this limitation honestly."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 11,
+  "out": 1979,
+  "base_out": 2526,
+  "cand": 9,
+  "base": 8,
+  "issues": "The logic is equivalent and correct, with clean structure (createCard, replaceChildren, ??= for the timer). The explanation is short and includes a useful tip on customizing SYMBOLS. A slight nitpick is the button styling: no background color, so the browser's default gray shows on the dark theme. No functional bugs."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 0,
+  "out": 3747,
+  "base_out": 3711,
+  "cand": 7,
+  "base": 8,
+  "issues": "On mobile (<800px) the nav links are hidden with no menu replacement, so they are unreachable. The sticky header has no scroll-margin-top, so anchor jumps land under the header. The store buttons link to '#'. Otherwise it is correct and complete: header, features, pricing and footer are all present, with proper RTL and responsive layout."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 1,
+  "out": 1727,
+  "base_out": 1947,
+  "cand": 8,
+  "base": 8,
+  "issues": "No real bugs. All four requested features work. An empty edit is rejected and focus returns to the field, and the counter shows 'remaining X of Y' with an empty-list message. Using Date.now() as the id could in theory collide if two tasks are added in the same millisecond, though this is practically impossible through the UI. The created buttons don't set type, which is harmless because they sit outside the form. Edits are not saved on blur, and delete has no confirmation."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 2,
+  "out": 2827,
+  "base_out": 2914,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs; score counter, restart and full game logic all work, plus a working pause. Minor: the timer keeps ticking while paused, and the game-over overlay does not show the final score."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 3,
+  "out": 2754,
+  "base_out": 2465,
+  "cand": 8,
+  "base": 9,
+  "issues": "The code is correct and complete: full CRUD on SQLite, per-request connections, parameterized queries, strict validation that rejects bools, NaN and Inf, PUT/PATCH semantics, JSON errors, and readable Arabic output. The PowerShell example sends Arabic as a string body with charset in ContentType. Windows PowerShell 5.1 may not honor that charset, which can garble the Arabic. Minor: the isfinite check is redundant after the range check."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 5,
+  "out": 2535,
+  "base_out": 2355,
+  "cand": 8,
+  "base": 8,
+  "issues": "The code is correct and runs: auth state is handled via StreamBuilder, there are login and sign-up modes, error codes are mapped to messages, and the async code checks mounted. The issues are minor. There is no validation of empty fields, which falls through to the generic error message. It doesn't mention the Android minSdk requirement, a common first-run failure. The app doesn't set RTL or an Arabic locale. Splitting the code into three files is clean but means more manual setup for the user."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 7,
+  "out": 1875,
+  "base_out": 1583,
+  "cand": 8,
+  "base": 7,
+  "issues": "Only reads <img> tags, so <picture><source> images and CSS backgrounds are missed. When an img has a srcset, data-src and src are ignored, which is usually fine. There is no content-hash dedupe, so the same image under different URLs is saved twice. If fetching the page itself fails, the script crashes with a raw traceback. The srcset regex is somewhat fragile but works for common cases."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 8,
+  "out": 1393,
+  "base_out": 1435,
+  "cand": 9,
+  "base": 9,
+  "issues": "No real errors. Covers more platforms (React Native) and mentions JSONB in PostgreSQL as a middle ground. Minor: the SQL example omits an order_items table, while the NoSQL example contains items."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 9,
+  "out": 2237,
+  "base_out": 2101,
+  "cand": 8,
+  "base": 7,
+  "issues": "Nearly identical, correct logic. Clearly tells the user to clear index.css and sets body, #root and main styles, so the layout is reliable. Delete button is clearly labeled. No value labels on the pie; values show only in the tooltip and legend. Run command comes after the CSS step, which is fine."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 10,
+  "out": 3075,
+  "base_out": 3385,
+  "cand": 8,
+  "base": 8,
+  "issues": "Code works correctly. Scoring is more flexible (at least 3 rules, minimum length 8), it trims the email, and the symbol regex is Unicode-aware. Minor issues: the common-password list is matched exactly and is very short. The email regex accepts a local part like 'a..b'. There is no show-password toggle, though the user didn't ask for one. getScore updates the DOM as a side effect inside the validator. Error messages only appear on blur when the field has a value, which is good. The server-side notes are sound."
+ }
+]

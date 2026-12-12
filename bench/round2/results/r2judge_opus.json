@@ -1,0 +1,218 @@
+[
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "out": 5295,
+  "base_out": 8579,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and covers all four requested sections. The visual is plainer: the hero is just a large ☕ emoji, which is hidden on mobile. There is no mobile menu once the nav links are hidden at 850px. Several CTA links point to '#'. The 'الأكثر طلبا' badge lacks nowrap. Small polish issues include '+50K' mixed into Arabic text and the missing hamza/tanween in 'مجانا' and 'شهريا'."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "out": 2447,
+  "base_out": 3727,
+  "cand": 8,
+  "base": 9,
+  "issues": "All requested features work: add, edit, delete, toggle done, and localStorage persistence. Edit mode is set directly on the DOM, so any re-render (e.g., toggling or deleting another item) silently discards an in-progress edit. Edit offers only Enter/Escape and a Save button, with no Cancel button. The 'clear done' button shows even when nothing is done. No empty-state message. Code is concise and correct otherwise."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "out": 2179,
+  "base_out": 4713,
+  "cand": 7,
+  "base": 9,
+  "issues": "Works and covers everything requested: score counter, restart button, high score and pause. Self-collision checks the whole body including the tail that is about to move, so the snake dies unfairly when it moves into the cell the tail is leaving. Only one direction change is buffered per tick, so fast key presses are lost. The restart button keeps focus after a click, so Space may interact with it. No touch support. Brief and clear explanation."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "out": 2130,
+  "base_out": 3635,
+  "cand": 8,
+  "base": 8,
+  "issues": "Concise and correct, with PowerShell test commands that suit the user's Windows environment and a properly whitelisted dynamic UPDATE. Validation accepts booleans for price and quantity because bool is a subclass of int. Same init_db()-only-under-__main__ gap. Error messages are in English for an Arabic user. There is no description field, which is acceptable for a 'simple' API."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "out": 286,
+  "base_out": 486,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real issues. It is correct and concise, it explains both causes (no re-render and the reset to 0), and it uses the functional update directly."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "out": 2701,
+  "base_out": 4354,
+  "cand": 7,
+  "base": 9,
+  "issues": "The MyApp code in main.dart references LoginPage and HomePage without importing them, so it fails to compile as written; imports are only mentioned in a later note. resetPassword has no try/catch, so an empty or invalid email throws an unhandled exception, and the user gets no success or error message. No form validation before submit. The iOS notes miss the Podfile platform version requirement."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "out": 2663,
+  "base_out": 3990,
+  "cand": 7,
+  "base": 8,
+  "issues": "Minimax is correct and unbeatable, and the code is clean and concise. Same race bug: starting a new game during the 300ms AI delay lets the old timeout play on the new board, and double-clicking 'الكمبيوتر يبدا' gives the AI two moves. Reusing the gameOver flag as a thinking lock is hacky. Human is always X with no difficulty levels, which is acceptable since the user asked for a smart AI. checkEnd calls render twice, which is redundant but harmless."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "out": 1477,
+  "base_out": 1827,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works correctly and includes srcset, lazy-loaded images, streaming downloads, a Session, and validation of non-image extensions (for example .php gets replaced using the Content-Type). It does not strip characters Windows forbids in filenames, such as ':', which is a minor issue for this Windows user. It saves the file when the Content-Type header is missing, which is lenient. Explanations are brief but sufficient."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "out": 1224,
+  "base_out": 1919,
+  "cand": 8,
+  "base": 9,
+  "issues": "Accurate and dense, with useful extras: JSONB, Firestore per-read pricing, eventual consistency, offline support. Recommends Realm for local storage, which is outdated since MongoDB deprecated Realm/Device Sync. Terse bullets with little explanation or examples, for a user who asked 'اشرح'. No offer to tailor advice to the user's app."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "out": 2235,
+  "base_out": 3295,
+  "cand": 7,
+  "base": 8,
+  "issues": "Works correctly: add/delete, pie chart by category, total, localStorage, RTL. Gaps: no date input (date set automatically from UTC toISOString, which can be off by a day near midnight); bare-minimum inline styling; no empty-list message; leaves Vite's default index.css untouched (body flex/center plus dark theme), so the layout and chart width may look off."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 10,
+  "out": 4374,
+  "base_out": 5740,
+  "cand": 7,
+  "base": 8,
+  "issues": "Works correctly overall. The strength label is inconsistent: a password that meets all 5 rules and one that also gets the length bonus both show 'قوية جدا', so the 12+ character bonus never changes the label. The plaintext password is logged to the console. The UI text drops hamzas throughout (انشاء، الالكتروني، الاقل، تاكيد), which looks unpolished to an Arabic user. The name and email fields have no placeholders."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 11,
+  "out": 2553,
+  "base_out": 4008,
+  "cand": 9,
+  "base": 8,
+  "issues": "Code is correct and complete: 16 cards with Fisher-Yates shuffle, a timer that stops on win, a move counter, a click lock, restart, and an inline win message. The front/back class names are swapped but used consistently, so behaviour is fine. Same edge case: the mismatch setTimeout (800ms) is not cancelled on restart. The .stats bar lacks flex-wrap, so it may crowd on narrow screens. The explanation is concise and the customisation notes are useful."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 0,
+  "out": 6658,
+  "base_out": 8579,
+  "cand": 8,
+  "base": 7,
+  "issues": "No real bugs. All four requested sections (header, features, pricing, footer) are present, RTL is correct, and the CSS-only hamburger menu works because the checkbox is a preceding sibling of .nav-links. The hero visual is a plain emoji in a circle, and the emoji icons look less polished. Notes are short and useful."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 1,
+  "out": 3093,
+  "base_out": 3727,
+  "cand": 8,
+  "base": 9,
+  "issues": "All requested features work, plus an Array.isArray guard and a confirm on clearing completed tasks. Minor UX gaps: the checkbox stays visible in edit mode, and toggling it re-renders and throws away the unsaved edit text. There is no cancel button (Escape only, though it is documented). Saving empty text keeps you in edit mode with no feedback. The 'clear completed' button is always visible even when nothing is completed. Explanation is concise but adequate."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 2,
+  "out": 3901,
+  "base_out": 4713,
+  "cand": 9,
+  "base": 8,
+  "issues": "Works correctly and is the more robust of the two. It reads e.code, so WASD works on any layout. It handles a full board with a win state, speeds up over time, and blocks input while paused or after game over. Minor points: code comments are in English for an Arabic user, the visuals are plainer (no eyes, square segments), and the best score is saved only at game over."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 3,
+  "out": 2086,
+  "base_out": 3635,
+  "cand": 8,
+  "base": 8,
+  "issues": "Correct and concise, with working CRUD, PUT/PATCH validation, parameterized queries and Windows-friendly Invoke-RestMethod examples. init_db() only runs under __main__, so `flask run` leaves the table missing. Unknown routes and methods return Flask's HTML errors instead of JSON. Few explanatory comments for a learner."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 4,
+  "out": 252,
+  "base_out": 486,
+  "cand": 9,
+  "base": 8,
+  "issues": "None significant; concise, correct, uses functional updater directly. Uses MSA rather than matching user's Gulf dialect (minor)."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 5,
+  "out": 3440,
+  "base_out": 4354,
+  "cand": 8,
+  "base": 8,
+  "issues": "Correct and concise, and RTL is applied app-wide. Gaps: no iOS setup notes (pod install, iOS deployment target), no 'user-disabled' error case, and the reset-password success message is shown through _showError (only a naming issue). Error messages show the raw error code."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 6,
+  "out": 3333,
+  "base_out": 3990,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct, unbeatable minimax with alpha-beta and depth scoring; lets you pick who starts and keeps score. Bug: pressing 'new game' while the CPU is thinking doesn't cancel the pending setTimeout, so a stale CPU move can land on the new board (or the CPU moves twice when CPU starts). Explanation is very brief and there are no difficulty levels, only an offer to add them."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 7,
+  "out": 1659,
+  "base_out": 1827,
+  "cand": 8,
+  "base": 8,
+  "issues": "Solid: argparse, streaming, handles a missing Content-Type, fixes non-image extensions, and catches page-fetch errors cleanly. Minor issues: re-runs create duplicate files (_1, _2) because unique_path never matches an existing copy; a failed stream leaves a partial file; skipping data: URIs is not applied to <source> srcset; an unusual MIME subtype gives an odd extension (e.g. .x-icon); naive srcset comma split. Explanation is brief but enough."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 8,
+  "out": 1059,
+  "base_out": 1919,
+  "cand": 9,
+  "base": 8,
+  "issues": "Accurate and well-targeted to mobile: it covers on-device SQLite/Room/Core Data and key-value stores, Firestore vs Supabase, and the jsonb tip. It is quite terse for a beginner, with no concrete data examples such as a JSON document or a users/orders table, so some terms (ACID, Eventual Consistency) go unexplained. It does not mention Flutter options."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 9,
+  "out": 2697,
+  "base_out": 3295,
+  "cand": 7,
+  "base": 8,
+  "issues": "Clear form-validation messages, memoized totals and a single concise file. It relies on inline styles and never sets a text color. With Vite's default index.css in dark mode, body text is light while the cards are white, so text and inputs become hard or impossible to read. The default Pie `label` shows raw unformatted values, which can be long decimals. It also doesn't mention the default index.css conflict."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 10,
+  "out": 5170,
+  "base_out": 5740,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs found. Tracking touched fields means errors appear only after blur, and the submit button enables only when every field is valid. Minor issues: the common-password list is very short and only catches exact matches. Strength mapping is coarse: 4 of 5 rules earns 'متوسطة', which is enough to submit. The success screen replaces the form with no way back."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 11,
+  "out": 3021,
+  "base_out": 4008,
+  "cand": 8,
+  "base": 7,
+  "issues": "Works and covers all requested features: 16 cards, a timer that starts on the first click, and a move counter. Bug: pressing restart during the 800ms mismatch delay leaves a pending timeout that crashes on the nulled firstCard/secondCard, or flips back a card the player just turned. Same issue with the pending win overlay timeout if restart is pressed right after winning. Explanation is short and adequate."
+ }
+]

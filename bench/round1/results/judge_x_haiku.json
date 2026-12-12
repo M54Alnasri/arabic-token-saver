@@ -1,0 +1,202 @@
+[
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "rep": 0,
+  "out": 1089,
+  "base_out": 907,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Lacks B's goal-vs-means summary (AI is the goal, ML is one way to reach it) and its mention that AI includes other approaches such as hand-written rule systems; the rule-based spam example is less concrete."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "rep": 0,
+  "out": 1482,
+  "base_out": 1390,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "Negotiating hours with the employer, cutting work hours during exam weeks, and an offer to build a personalized weekly schedule. The daily example also leaves 08:00-09:00 and 17:00-18:00 unexplained, and the Arabic omits some tanween/hamza (e.g. كتلا, أولا)."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "rep": 0,
+  "out": 680,
+  "base_out": 1003,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "Column name can't be passed as a CLI argument (the user must edit the code). Skipped rows aren't counted or reported. No guard for an empty file: fieldnames=None raises TypeError."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "rep": 0,
+  "out": 2206,
+  "base_out": 3283,
+  "cand": 7,
+  "base": 7,
+  "cand_missing": "Pressing F1–F12 appends text like 'F5' to the expression and causes an error. '%' between numbers gives wrong results (50%5 becomes 50/1005). Typing '.' after an operator replaces the operator. Repeated decimal points like 5.5.5 are not blocked. No feature summary or note on how it calculates."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "rep": 0,
+  "out": 557,
+  "base_out": 647,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "Weaker opening hook and less inviting tone. No call to share photos with a branded hashtag. No offer to tailor the post to the café's details."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "rep": 0,
+  "out": 751,
+  "base_out": 1113,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No minimal example reproducing the error. Omits the common .sort()/in-place methods returning None case. Doesn't suggest print(type(x), x) for debugging. Uses formal Arabic rather than the user's dialect."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "rep": 0,
+  "out": 399,
+  "base_out": 712,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No clear recommendation for users who are unsure of their goal; omits Node.js/backend scope for JavaScript and the point that concepts transfer between languages"
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "rep": 0,
+  "out": 614,
+  "base_out": 569,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Assumes a male manager ('أستاذ') with no neutral option. Leaves out the formal opener 'تحية طيبة وبعد' and a phone number in the signature."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "rep": 0,
+  "out": 1099,
+  "base_out": 1847,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No safety warning to stop using the laptop immediately if the battery is swollen; no malware scan step; no normal temperature range to compare against."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "rep": 0,
+  "out": 1225,
+  "base_out": 1520,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No gift combos that make full use of the 300 SAR budget, and no question about which platform he plays on (PC, PS, or Xbox). The wording of 'قفازات أو مرفق قيمنق لطيف' is unclear."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 0,
+  "rep": 0,
+  "out": 560,
+  "base_out": 907,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Lacks the explicit 'every ML is AI but not vice versa' summary; otherwise covers the same core content (definitions, expert systems, deep learning, spam example) more concisely."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 1,
+  "rep": 0,
+  "out": 710,
+  "base_out": 1390,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No inventory of available time (work, commitments, sleep); no sample schedule; no suggestion to cut work hours during exam weeks; less tailored to combining work and study"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 2,
+  "rep": 0,
+  "out": 386,
+  "base_out": 1003,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "The file path and column name are hardcoded with no command-line arguments. A missing price column raises an uncaught KeyError instead of a clear message. It does not handle thousands separators like 1,250, does not report how many rows were skipped, and gives no usage notes."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 3,
+  "rep": 0,
+  "out": 1425,
+  "base_out": 3283,
+  "cand": 6,
+  "base": 8,
+  "cand_missing": "'%' does JS modulo, not percent; no float rounding (0.1+0.2 shows 0.30000000000000004); no keyboard support; no guard against repeated operators or decimals, which just shows 'خطأ'; typing after 'خطأ' appends to it; misleading comment about symbol replacement; no usage note (save as .html)"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 4,
+  "rep": 0,
+  "out": 310,
+  "base_out": 647,
+  "cand": 5,
+  "base": 8,
+  "cand_missing": "Starts with a garbled, meaningless preamble ('برمجة وسيط...'). Has no placeholder for the café name, a weak opening hook, no opening offer, no call to share or tag, and no offer to tailor the post."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 5,
+  "rep": 0,
+  "out": 479,
+  "base_out": 1113,
+  "cand": 7,
+  "base": 9,
+  "cand_missing": "Does not cover in-place methods like list.sort() returning None, has no minimal example that reproduces the error, and gives no debugging steps (reading the traceback, using print(type(x)))."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 6,
+  "rep": 0,
+  "out": 215,
+  "base_out": 712,
+  "cand": 6,
+  "base": 8,
+  "cand_missing": "Doesn't mention that JavaScript runs right in the browser with instant visible results, and its 'doesn't need a browser' point wrongly implies the browser is a drawback. No clear advice for someone unsure of their goal, and no mention that concepts carry over to other languages."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 7,
+  "rep": 0,
+  "out": 373,
+  "base_out": 569,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Subject line has no 'الموضوع:' label; no offer to fill in the details for the user"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 8,
+  "rep": 0,
+  "out": 527,
+  "base_out": 1847,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "لا يذكر مجالات الحرارة الطبيعية ولا أدوات مراقبتها (HWMonitor)، ولا متى يجب مراجعة فني، ولا تحذير البطارية المنتفخة، ولا نصائح الألعاب (تحديد FPS)"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 9,
+  "rep": 0,
+  "out": 1069,
+  "base_out": 1520,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No combo bundles that use the full 300 SAR budget. It doesn't offer to narrow choices by platform and games. Game Pass has no price. Some items are bare bullets with no explanation of why they suit him. There is a 'لللابتوب' typo."
+ }
+]

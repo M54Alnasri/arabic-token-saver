@@ -1,0 +1,164 @@
+[
+ {
+  "variant": "v18_neutral",
+  "prompt": 0,
+  "out": 1294,
+  "base_out": 1082,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and well organized. It adds useful points on the cost of raising interest rates (slower growth, unemployment) and on deflation. It lacks concrete real-world examples and uses formal standard Arabic, which is a little distant from the user's dialect. || Slightly more formal than the user's dialect and uses fewer real-world examples. Otherwise it is more complete and precise: a numeric 5% example, demand-pull and cost-push named, the cost of rate hikes, hyperinflation from monetizing deficits, and the harm of deflation."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 1,
+  "out": 1064,
+  "base_out": 1080,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Solid, clear plan in good Arabic. It offers no easier versions for absolute beginners, such as wall push-ups or low-impact jacks. It has no health or medical caveat. The warm-up is brief. There is no stated session duration or overview. || No easier alternatives for jumping jacks or the knee push-up for very beginners, and no doctor-consultation note for people with injuries. It is otherwise well organized, and the English exercise names help clarify."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 2,
+  "out": 1137,
+  "base_out": 1321,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Accurate and tight. Strong 'supporting ideas' section (Goldilocks rule, embracing boredom, repetition over time) that B lacks. Omits the book title and author, and gives no closing takeaway. Some practical tools (habit tracking, accountability partner) are compressed into one table row. || It combines the laws with how to apply them neatly and adds extra ideas (Goldilocks, boredom, repetition over duration). The title is missing and the author isn't named. Breaking bad habits gets only one line, and the accountability partner isn't covered. The Arabic is sound."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 3,
+  "out": 985,
+  "base_out": 852,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Clear, practical and well ordered, with a useful extra point on preventing the problem by documenting ideas and setting responsibilities upfront. The prose paragraphs are slightly less skimmable, and the mix of formal and colloquial Arabic is a little uneven. || More complete: it adds prevention steps and warns against generalized accusations like 'you always steal my work'. Its suggested wording for the manager is more effective. It is slightly denser and has no bullet points, but it has no real errors."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 4,
+  "out": 524,
+  "base_out": 530,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Clear and grammatically correct, with a properly accented «خصماً» and a firm delivery date. It does not mention steps taken to prevent the delay from happening again. The singular «عزيزي» address is slightly less formal than some businesses prefer. || 'سبب التأخير هو' reads slightly blunt. The singular address may be too informal for some businesses. Strong empathy (acknowledges the broken promise), and 'في موعد أقصاه' gives a clear delivery commitment."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 5,
+  "out": 1426,
+  "base_out": 1248,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Figures match IRENA estimates: onshore wind is a little cheaper than solar, and the installation costs are right. It has no note that the numbers are approximate and vary by year, and it leaves out the effect of heat and dust on panels. The opening briefly mixes the cost comparison with the efficiency comparison. || Figures are approximate and may vary by year and source. It is slightly longer, but the extra content is useful. The global per-kWh cost is accurate, it adds per-kW installation costs, and it rightly notes that conversion efficiency does not settle the comparison."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 6,
+  "out": 1943,
+  "base_out": 1202,
+  "cand": 8.0,
+  "base": 6.5,
+  "issues": "Day 3 is overloaded for young children: Rahmi Koç, Miniatürk, the Eyüp cable car and a mall in one day. There are no lunch or rest breaks, and nothing on December weather. Otherwise accurate and practical: correct closure days, weather and age alternatives, and the Isfanbul note for winter. || The clear table may display poorly in some interfaces. The day-3 evening at Forum Istanbul adds an extra trip after a long day. Otherwise it is very complete and accurate: the kids' day is grouped sensibly by area (Rahmi Koç, Miniaturk, Pierre Loti), closure days are noted, alternatives are given by weather, age and season, and the Arabic is natural."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 7,
+  "out": 1199,
+  "base_out": 939,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Small wording slip: 'الإنجليز يضغطون' should refer to the English language, not the English people. The daily routine split is a bit arbitrary. || Slightly longer, but the extra content is useful: a concrete stress example (PHOtograph/phoTOgraphy), a clear explanation of minimal pairs, and a structured daily routine. bit/bet/bat is also placed under the short/long heading, which is a minor inaccuracy."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 8,
+  "out": 998,
+  "base_out": 1036,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Mixes narration into dialogue lines (e.g. «صاح زيزو» inside the dash line), which reads awkwardly. Has no diacritics at all, which would help young readers. Otherwise a sound story with a clear lesson. || Teaches the value better: repeated digging over several days shows impatience, the tortoise gives explicit advice on coping with waiting, and the ending applies the lesson to every situation ('كلما أراد زيزو شيئاً بسرعة'). The line 'أطيب جزرة لأنني انتظرتها' is lovely. On the other hand, the dialogue is awkwardly punctuated ('— أين الجزرة؟ صاح زيزو، لقد انتظرت كثيراً!'), which may confuse a reader reading aloud. It has no diacritics on words a young child may need. 'بكل قوته' is a minor clash with the gentle tone of patience."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 9,
+  "out": 1186,
+  "base_out": 1345,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Some advice is over-triaged. A new headache after age 50, pregnancy, and headache that wakes you from sleep are all sent to the emergency room, when an urgent appointment would usually do. It omits sinus causes and raised intracranial pressure. There are almost no practical prevention tips. The formal Arabic is fine, but it is less close to the user's Gulf dialect. || More clinically precise: thunderclap headache peaking within a minute, the 10-15 days a month overuse threshold, and fuller red flags. It also usefully suggests measuring blood pressure and keeping a two-week log. It over-triages a new headache after 50 to the emergency room when an urgent appointment would usually do. It has no brief note that this doesn't replace a doctor's visit, and its formal Arabic is slightly less natural for this user."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 10,
+  "out": 617,
+  "base_out": 644,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and concise. It assumes the schema but says so clearly. A minor gap is that it doesn't mention ties at fifth place. || Nearly identical to A and also correct. It puts the code first, then the assumptions, and shows the WHERE clause explicitly for each database. Like A, it does not handle ties at fifth place."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 11,
+  "out": 2047,
+  "base_out": 1372,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Works correctly. Splitting on whitespace and keeping tokens that contain a letter or digit counts Arabic with diacritics and hyphenated words correctly. Minor: no guard if document.body is null. The Chrome UI steps use English labels only. The UTF-8 encoding note is useful. || Whitespace splitting with a letter/digit filter handles diacritics and punctuation better. It has no null check on document.body, but the try/catch covers that. The install steps leave button names in English only, which is slightly less friendly for an Arabic user. The extra notes are concise and useful: UTF-8, iframes, and reopening the popup after the page changes."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 12,
+  "out": 1592,
+  "base_out": 1940,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and concise code with useful notes on 3D, the input system, the camera and the ground. Weaknesses: code comments are in English, and setup is in brief bullets rather than ordered steps. || No major bugs; it works correctly. Minor issues: code comments are in English instead of Arabic, and the code has no explanatory comments for an Arabic-speaking beginner."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 13,
+  "out": 2521,
+  "base_out": 1614,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Makes arabic-reshaper and python-bidi required dependencies even for non-Arabic data. The revenue tip is self-contradictory: setting QTY_COL to 'revenue' at the top would raise a KeyError at the to_numeric call. The grouped bars include zero bars for products outside a month's top N. || Hard dependency on `arabic_reshaper` and `python-bidi` (both listed in the install command). The legend sits inside the plot and may overlap the bars. The Period index works but is less explicit than a string. Otherwise correct, with Arabic RTL labels handled properly, a precisely placed revenue tip, and useful notes on silently dropped rows and cp1256 encoding."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 14,
+  "out": 1733,
+  "base_out": 1341,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Few real issues. The password lives in .env instead of the compose file, and it adds a restart policy plus useful notes on URL-encoding the password, exposing the database port and deleting the volume. Minor points: the Dockerfile comment is in English, and there is no npm install fallback when package-lock.json is missing. || More complete and production-ready: it uses a `.env` file, adds `restart`, and explains port exposure, URL-encoding of the password, and `down -v`. If `.env` is missing, the password is empty and Postgres fails to start, with no warning about this. The Dockerfile comment is in English, and it's slightly longer."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 16,
+  "out": 988,
+  "base_out": 836,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Accurate and concise. It correctly notes that \\d matches Unicode digits in both Python and .NET. However, it has no example of a rejected password that lacks a digit, and it doesn't show how to require lowercase letters or symbols. The tone is a bit more formal than the user's Gulf dialect. || Accurate overall and correctly names Python and .NET for \\d. No example of a password missing a digit, and no tip on how to require lowercase letters or symbols. The note that there is no maximum length is useful."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 18,
+  "out": 5564,
+  "base_out": 5476,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Code works with sound physics and collisions, and every coin and platform is reachable. The visuals are very basic: the character is a plain rectangle and the platforms have no detail. It also offers no follow-up suggestions. Otherwise it is concise and clear. || It works correctly and is concise. The visuals are plainer: no grass top, no eyes, and coins have no outline. Code comments are in English rather than Arabic. It is otherwise equivalent and clearly states the game's limits."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 19,
+  "out": 1713,
+  "base_out": 1812,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "If a pull-to-refresh fails while data is already shown, the error is set but never displayed. The style comment in the code is in English, not Arabic. There is no TanStack Query example, only a mention. Useful extra tips are included (cleartext HTTP, auth token, nested `json.data`). || The code is correct and typed, and the notes are more practical: cleartext HTTP, tokens, responses nested inside a data field, and centering the empty-list component. It uses TypeScript without the user asking, which is a small barrier for a JS beginner. The error message is generic and drops the HTTP status. The Authorization example puts backticks inside inline code, which breaks the markdown rendering. A refresh failure while data is shown is silently hidden."
+ }
+]

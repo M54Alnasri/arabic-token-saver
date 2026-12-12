@@ -1,0 +1,641 @@
+[
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 0,
+  "out": 683,
+  "base_out": 561,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and well organized. The sections on API types and related concepts may be more than a vague one-word question needs. The example uses a real domain (api.weather.com) with a made-up path, where an example.com address would be safer. Calling WebSocket an 'API type' is loose. The closing clarifying question is good. || Accurate and well organized. Adds useful types (REST, GraphQL, WebSocket) and concepts (endpoint, API key, rate limit) without much padding, though some is more than an ambiguous query needs. The example uses a real-looking domain (api.weather.com) with a made-up path. The closing clarification is more generic and does not reference the user's project."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 1,
+  "out": 397,
+  "base_out": 413,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No real issues. It is concise, consistently Saudi dialect, and fits the 'باختصار' request. It briefly explains hashing, and its ledger analogy is short but clear. || Concise and accurate: it explains the hash link and why changing an old block breaks the chain. It has no everyday example to make the idea concrete for a complete beginner."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 2,
+  "out": 530,
+  "base_out": 688,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Accurate and concise, and it adds the 1/λ⁴ detail. It mixes formal Arabic with dialect headings, which reads slightly unevenly. || Concise and accurate, and it explains the λ⁴ relationship; the switch between Modern Standard Arabic and colloquial Arabic is slightly uneven."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 3,
+  "out": 612,
+  "base_out": 721,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Concise and accurate. It covers hash rewriting, rebase -i, the golden rule and --force-with-lease. It doesn't explain how to resolve conflicts during a rebase. || Doesn't show how to resolve conflicts during a rebase (rebase --continue). Otherwise accurate and concise, and it mentions changed hashes and --force-with-lease."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 4,
+  "out": 522,
+  "base_out": 610,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, and it usefully lists other causes of fatigue (iron, thyroid). It never states the bottom line for adults (7–9 hours), and the table has no units. || Accurate and concise, and it lists more medical causes of persistent tiredness (iron deficiency, thyroid). It doesn't state the adult answer outright, so the reader has to find it in the table. Age groups are labeled only with numbers, which is slightly less clear."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 5,
+  "out": 280,
+  "base_out": 522,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Concise and well-chosen names, each with a useful explanation of the vibe it suits. Clean Arabic. It could have offered a few more options, but it asks a fitting follow-up question. || Fewer options, but each name is clear, well explained and natural Arabic. Minor: no grouping by style, though the closing follow-up question covers this."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 6,
+  "out": 614,
+  "base_out": 984,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Correct and complete with concise cleanup examples. Minor gap: it doesn't say how to fix unstable object or function dependencies (useMemo/useCallback). || Concise and correct, with all the essentials plus code showing how to remove StrictMode. It doesn't suggest a fix (useMemo/useCallback) for the unstable-dependency case."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 7,
+  "out": 67,
+  "base_out": 145,
+  "cand": 6.5,
+  "base": 6.5,
+  "issues": "Short and coherent, with a punchline that fits the stingy character. The Gulf dialect is natural. It is only mildly funny. || The joke is coherent and fits the stingy theme, but the punchline is weaker and less surprising. It is concise and uses natural dialect."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 8,
+  "out": 4352,
+  "base_out": 4188,
+  "cand": 8.5,
+  "base": 7.0,
+  "issues": "Assumes the user is female without any cue. Some targets are vague (e.g. 'a noticeable rise' in conversion). The diagnostic step depends on data the user may not be able to read easily. Its timeline (mid-December to mid-March) correctly covers Ramadan and Eid, and it is concise and practical. || The KPI table has no current baselines, and the ROAS target is generic. The tracking message 'وصل للسعودية' assumes a Saudi shipping route. Apart from that, it is strong: the timeline covers Ramadan and Eid, there is a clear diagnostic step, the budget reallocation stays within 4000, and the sizing and delivery fixes are concrete."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 9,
+  "out": 1327,
+  "base_out": 1419,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Correct and concise, but there are no usage examples. Assuming the fixed-discount type is named 'fixed' means fixed coupons with any other type name are silently ignored, although it does state this assumption. || Clear diagnosis and a slightly more defensive fix (item?.price; unknown coupon types ignored, with the assumption stated). Point 7 is factually wrong: in the original code price*qty always coerces strings to numbers, so string concatenation cannot occur. No example tests are included. Ignoring unknown coupon types could silently drop a discount if the user's type name differs from 'fixed'."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 10,
+  "out": 2476,
+  "base_out": 3803,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "The weighted-average calculation (89.2) is correct, and the tip that 5 extra Tahsili points add about 2 to the weighted average is useful. It is clear and concise. It is less structured than requested, with no decision-making tool such as a matrix. The comparison table generalizes a bit (medicine 'almost guaranteed'). || It has no tool for weighing priorities, such as a decision matrix, and its structure is less explicit about separating the concerns. It also flatly says 'medicine is not your choice, it is your parents' choice', which is somewhat presumptive. Its strengths are a correct 89.2% calculation, a practical tip on retaking the Tahsili with an accurate estimate of its effect, a useful comparison table of the two paths, and an extra test (reading about biology for a week). It is concise and its dialect is natural."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 11,
+  "out": 2156,
+  "base_out": 2297,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Clear and concise, with sound advice. However, it omits a very common cause of slowness in Laravel: aggregating data in PHP collections instead of in MySQL. The diagnosis step also does not separate time spent in the database from time spent in PHP. Partitioning is recommended without its caveats, such as foreign keys not being supported with MySQL partitioning. || Equally sound and slightly tighter. It adds EXPLAIN ANALYZE, the modular-monolith rule that modules don't touch each other's tables, Shopify/GitHub as evidence for management, and a Strangler Fig path if splitting is ever needed. It never says outright to move aggregation from PHP into SQL, though summary tables partly cover this. It omits pagination. The 'under one second' claim for summary tables is stated a bit confidently."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 12,
+  "out": 2060,
+  "base_out": 1033,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Nothing in the text explicitly places the story before oil. The narrator counting to 100 is a long time for a breath-hold dive. The ending lacks a strong closing image. || Strong cultural detail (nokhada, saib, stone, the diving songs), but the fear is resolved simply by the men pulling the rope. Finding the pearl right after the scare feels a bit convenient, and the closing hope is slightly less vivid. The language is sound and the length is right."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 13,
+  "out": 968,
+  "base_out": 1291,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Formal and consistent MSA. The draft makes risky promises: the full team dedicated to this project, daily updates and edits within 24 hours. It offers no practical ways to speed things up, such as phased delivery or a single approver on the client side. It apologizes generally for 'any worry caused by the delay', which partly takes on blame for the delay itself. || Polished, consistent formal Arabic with a sound structure. However, \"خصصنا فريق العمل لمشروعكم بالكامل\" and daily updates may overpromise, especially for a freelancer. It lacks a fallback plan such as phased delivery of the launch-critical items if time runs short. The note about moving the content-delay paragraph to a call is useful, but the answer is slightly less actionable overall than A."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 14,
+  "out": 1570,
+  "base_out": 2153,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "All figures check out (totals 9,820/11,170/12,210, 96% of the increase from restaurants and shopping, target 9,800). The comparison table has an awkward row: rent and food share one row with empty cells. The plan cuts restaurants but does not raise the home-food budget, which is less realistic. || All numbers are correct, and it is more concise while covering everything needed. It adds useful practical tips (delivery apps, saved bank cards). Minor issues: an awkward table row ('الإيجار والأكل ثابتة تقريباً' with empty cells), and the plan does not address the food/restaurants trade-off."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 15,
+  "out": 2770,
+  "base_out": 4128,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Tight, practical, and in a natural dialect that matches the user's message. The plan is realistic and has checkpoints. Weaknesses: the Google Play closed-testing requirement is vague (it gives no tester count or duration), it omits Restore Purchases, and the remark about local receipt validation needs more explanation. || Spelling errors: 'يأثر/تأثر' instead of 'يؤثر/تؤثر'. Ties each minigame to one drink, so they are less reusable. The claim that Yarn 'supports Arabic' is loose. Omits Restore Purchases and the exact Google Play tester count. Strengths: dialect suits the user, a strong architecture tip, economy balancing, and early playtest checkpoints."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 16,
+  "out": 1231,
+  "base_out": 1496,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and concise. It clearly covers all four combinations with suitable JS and HTTP examples and explains why each property matters. A GET row or a summary table would have been a nice addition. || Concise and well organized around the four cases, with HTTP examples and practical use cases. It could note that a GET or DELETE may return a different response on repeat calls even though the server state stays the same."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 17,
+  "out": 485,
+  "base_out": 856,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Concise and correct. The main regex is accurate, and the stricter operator-prefix variant [0345-9] is correctly written. Stripping spaces and dashes before matching is a practical solution. Minor gap: no Python example and no tip on storing numbers in one standard format. || Concise, and the main regex is correct. It sensibly suggests stripping spaces and dashes before matching. Its 'more precise' version (5[0345-9]) leaves out 51 and 52 even though 051 is a real prefix in use (e.g., Salam). That version can wrongly reject valid numbers, and calling it more precise is misleading."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 18,
+  "out": 3699,
+  "base_out": 4362,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "No refraction effect. Wave displacement does not update normals. Correctly reconstructs depth for Godot 4.3+ and gives the right NDC fix for Compatibility and older versions. Clean, concise Arabic. || It has no refraction or screen-texture distortion, so the water looks flatter, and there is no 2D option. Fresnel is simply added to the color. On the plus side, the code is correct, it sets ALPHA for transparency, and it helpfully notes the NDC difference for versions before 4.3 and for Compatibility."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 19,
+  "out": 634,
+  "base_out": 862,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Correct and concise, and the colloquial tone matches the user's dialect. The physics is slightly imprecise: a floating watermelon displaces water equal to its own weight, not more; only full submersion would push out more. It also says grapes sink 'no matter how small' they are, which needlessly implies size matters. || Concise, and its dialect matches the user's. One sentence is imprecise: a floating object displaces water equal to its own weight, not more. Calling the density rule 'Archimedes' principle' is loose. The sugar version of the experiment is stated too confidently, since it needs a very large amount of sugar."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 20,
+  "out": 477,
+  "base_out": 799,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No real issues. The commands are correct, it addresses both readings of 'cut' (keep the first 30s or drop them), and it is concise. It omits a note about vertical videos. || Correct and concise, and covers both meanings. Leaves out the vertical-video note and the explanation of the preset and audio options, but neither is essential."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 21,
+  "out": 1510,
+  "base_out": 1588,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, with clear Arabic. It states up front that P is not optional and that C and A can coexist when there is no partition. Its only weakness is that the CP case does not say whether the Riyadh branch also rejects the withdrawal. || Slightly more precise: it defines consistency as reading the latest write and notes C+A are possible without a partition. The table of real systems is good. It has no everyday CP example like flight booking, and the 'زوجته لديها صلاحية' detail is a minor aside."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 22,
+  "out": 807,
+  "base_out": 1137,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Correct and tight. It misses the frontend side of credentials (fetch credentials:'include' / axios withCredentials). The proxy is only mentioned, with no config. The manual version omits Access-Control-Allow-Credentials even though credentials were discussed above. || Doesn't explain why the error happens. Omits the frontend side of credentials (fetch credentials:'include' / axios withCredentials). Mentions the proxy option but gives no config example. Otherwise correct, concise and well written, and its array syntax for multiple origins is simpler than A's callback."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 23,
+  "out": 621,
+  "base_out": 875,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Accurate and well structured. Uses clear Standard Arabic and the loan analogy fits a manager. It's a bit dry: there's no everyday example beyond the loan. || Concise, accurate and in consistent formal Arabic. It covers costs, when the debt is acceptable, when it becomes dangerous, and a recommendation for management. It has no vivid real-world example beyond the loan, and the 'interest' list is brief."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 0,
+  "out": 697,
+  "base_out": 561,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Clear and accurate, with a useful analogy, example and key concepts. It is a bit longer than a bare 'API؟' needs. It assumes a general explanation and only briefly offers Claude API help without asking what the user meant. || A fuller explanation with a clear analogy, an example, and useful core concepts (endpoint, methods, key, rate limit). Offering help with the Claude API fits. It is slightly long for a one-word question and does not explicitly ask what the user meant."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 1,
+  "out": 541,
+  "base_out": 413,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Accurate and well organized, with a useful point about network consensus. It is a bit long for a request asking for a brief answer. It also uses formal Arabic while the user wrote in Saudi dialect. || Accurate and more precise: it explains the hash link and majority consensus. It is a bit long for a request for a short answer, and its formal Arabic doesn't match the user's dialect."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 2,
+  "out": 678,
+  "base_out": 688,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, and it adds the inverse-fourth-power law and why molecular size matters. Formal Arabic while the user wrote in dialect. No real errors. || Accurate, concise and well organized, and it states the inverse fourth-power law. It uses Modern Standard Arabic instead of the user's dialect, which is a minor point."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 3,
+  "out": 760,
+  "base_out": 721,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Uses `git rebase main` without first fetching or updating, so the branch may rebase onto a stale local main. Never explains how to resolve conflicts or continue the rebase. Otherwise accurate and concise. Its strengths are the `--force-with-lease` advice and the squash-merge note. || Very minor. The closing squash-merge note is slightly opinionated but useful. It doesn't show the `--continue` step during conflict resolution. Otherwise accurate, complete and concise, with natural Arabic."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 4,
+  "out": 691,
+  "base_out": 610,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No real issues. The table is accurate and attributed to AASM/NSF. It adds the health risks of short sleep and specific warning signs (snoring, frequent waking). The opening clause is slightly terse but fine. || Same age overlap at 18. Credits the whole table to both bodies, though the 65+ range comes from the National Sleep Foundation. Otherwise slightly better: it names its sources, states the health risks of short sleep, and lists more specific signs (snoring, frequent waking) that call for seeing a doctor."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 5,
+  "out": 420,
+  "base_out": 522,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Some names lack explanations. The 'Bunn' transliteration is odd (Bun would be more natural). The final note on trademark registration and domain availability is useful and brief. || Several names have no explanation (رشفة، مجلس، هيل، Qahwa Lab). Otherwise concise and creative, with a richer variety of names and practical advice on trademark registration and domain availability."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 6,
+  "out": 1036,
+  "base_out": 984,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and complete. It covers StrictMode, cleanup for fetch, listeners and intervals, other causes, and the POST caveat. The Arabic is clear Modern Standard Arabic, a bit formal for the user's casual Gulf-dialect question. No real flaws. || Accurate and a bit more complete: it adds a resize listener example, a note on POST requests and a TanStack Query/SWR suggestion. It uses formal Arabic instead of the user's dialect, and the extra examples make it slightly longer."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 7,
+  "out": 104,
+  "base_out": 145,
+  "cand": 7.5,
+  "base": 7.5,
+  "issues": "Clear, correct MSA and a coherent punchline (he slowed down because of the sign, so he was late), but the joke is mild and fairly predictable. || A familiar joke, but coherent and clearly told in correct Standard Arabic. No real problems."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 8,
+  "out": 4805,
+  "base_out": 4188,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Uses formal Arabic rather than the user's Saudi dialect. Counts 1,200 SAR of stock as part of the marketing budget, which blurs things when the user said 'no budget increase'. Ordering Ramadan stock only in early January is somewhat late for a slow supplier. Has no short list of actions for this week. Its timeline (Ramadan ~8 Feb, Eid ~10 Mar inside the plan) is correct and well structured, and confirming the size before ordering from the supplier is a smart idea. || Stronger and more rigorous. It opens with a diagnosis of the sales drop (traffic, conversion, returning customers), confirms size with the customer before ordering from the supplier, and recommends micro-influencers with tracking codes. Its budget table sums to 4000 each month and funds the local stock. It also covers the period through Eid and sets a clear ROAS threshold. Weaknesses: it says to order Ramadan stock in early January, which is risky with a slow overseas supplier when Ramadan starts 8 February. Its tone is a bit more formal than the user's dialect, and it is slightly longer."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 9,
+  "out": 1355,
+  "base_out": 1419,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Code is correct and the notes on discount/tax order and rounding are useful. However, it never tells the user that an empty array [] with the original code returns NaN, not an error; its explanation that the error comes from null/undefined is a guess. No usage examples. || Diagnosis and fix are correct and concise, with useful notes on discount-vs-tax order and per-line rounding on invoices. It has no usage examples. The code comment is in English. The explanation of the empty-cart error is speculative but reasonable."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 10,
+  "out": 3035,
+  "base_out": 3803,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Correct weighted score (89.2), clear and concise in standard Arabic. It is honest that medicine offers more job security, and its table comparing the cost of regret is useful. However, it gives no hands-on tool for reaching a final decision, such as a weighted decision matrix. It also doesn't match the user's dialect and skips the point that AI is changing medicine too. || Clear MSA and more balanced. Shows the weighted calculation (89.2), draws the admission implications (including retaking التحصيلي), and fairly credits medicine's job security. The regret-reversibility table and the advice to check CS's math-heavy curriculum are insightful. No scoring matrix, so it is less of a hands-on decision tool. The formal register is less personal than the user's dialect."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 11,
+  "out": 2646,
+  "base_out": 2297,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Formal MSA instead of the user's Gulf dialect. Omits pagination and archiving old data. No offer to analyze a sample slow query. The Shopify/Basecamp argument is useful but adds little technically. || Very clear MSA, though less close to the user's dialect. Gives the same core diagnosis with slightly more depth: EXPLAIN ANALYZE, event-driven summary tables, ETL/CDC to ClickHouse, and a proof of concept on the slowest report. Management advice is stronger. Committing to 'under 3 seconds in 4-6 weeks' risks over-promising."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 12,
+  "out": 2242,
+  "base_out": 1033,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "The historical details are accurate: the nose clip (fatam), the stone tied to the diver's foot, the rope-puller on deck, and the pearl going to the captain and the merchant. The ending is touching and logical. Minor flaws: 'واحدة بعد أخرى' is feminine but refers to masculine 'المحار', and the fear scene resolves too quickly. || دقيقة تاريخيًا وتربوية (الفطام، حجر الغوص، السيب، النوخذة، ذهاب اللؤلؤة للتاجر)، والنهاية أمل واقعي متقن. لكن قول الأم «انتبه له يا سالم» يربك القارئ: هل سالم هو الأب أم الراوي؟ ولحظة الخوف أقصر وأقل حدة، وفيها لا مبالاة نحوية بسيطة («المحار… واحدة بعد أخرى»)."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 13,
+  "out": 1094,
+  "base_out": 1291,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Solid, balanced email: it states the content delay without blame and admits the communication lapse. Weaknesses: risky promises such as 'خصصنا الفريق بالكامل' and daily updates. No practical measures to speed things up within the 10 days, such as a single approver or prioritising launch-critical items. Short notes. || It commits the user to things they may not be able to deliver: 'خصصنا الفريق بالكامل' (we've assigned the whole team) and daily updates. It also lacks a fallback plan, such as phased delivery, if the 10 days aren't enough. Its formal language and preview-attachment tip are good."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 14,
+  "out": 1677,
+  "base_out": 2153,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "All figures are correct and the plan is solid and concise. The problem analysis lists the item increases as text rather than a comparison table across all categories. The 'target' column shows only three items while its total (9,720) is the full budget, which is slightly confusing. The writing is formal Arabic, while the user wrote in Gulf dialect. || All calculations are correct and concise. The plan table leaves out some items (rent, food, fuel), so it gives a less complete budget picture than A. The '~2,490' figure is exact, so the tilde is unnecessary. Odd spelling 'ثبّتّ'. Mixes formal Arabic with dialect. Adds useful tips on delivery apps and reviewing past purchases."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 15,
+  "out": 5382,
+  "base_out": 4128,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "The scope is ambitious for a solo developer: 5 regular customers with stories, 3 mini-games, and final art squeezed into a single week (week 8). Launch in week 12 leaves almost no margin after the 14-day closed test. Minor grammar slip: 'تتكون الوجه' should be 'يتكون الوجه'. Otherwise focused and practical: culturally fitting mini-games, a correct ScriptableObject snippet with the right note about save data, and an early warning about RTLTMPro. || The morning ingredient-buying phase adds scope that isn't needed for the MVP. Building systems and writing five stories together in weeks 5–6 is tight. Small grammar slip: «تتكون الوجه» should be «يتكون الوجه». Overall more practical: local-flavoured mini-games, saveVersion, portrait orientation, the runtime ScriptableObject warning, a code snippet, and a timeline that fits Google Play's testing requirement."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 16,
+  "out": 1589,
+  "base_out": 1496,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Formal Arabic where the user wrote in Gulf dialect (minor). The opening translation of idempotent is a bit clumsy. Otherwise accurate and well organized: the 2x2 matrix shows the concepts are independent, and it notes that DELETE stays idempotent even when later calls return 404. || Clearly separates the mathematical and the systems meaning of idempotent. The four-case table is clean, and it covers the DELETE/404 nuance and the extra HTTP methods. Its formal standard Arabic is a bit less close to the user's dialect. Neither answer notes that pure functions are trivially idempotent in the systems sense, since they change no state. Slightly longer, but the content is useful."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 17,
+  "out": 640,
+  "base_out": 856,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "The regex and examples are correct and concise. The final note is wrong and confusing: it calls 5[0-9] a narrowing of 5\\d, but the two are identical, so it adds no value and may mislead. It offers no version that accepts spaces or dashes, only a tip to strip them first. || Core regex is correct, concise and practical; the tip to strip spaces before checking and the local-only variant are good. The last note is wrong and confusing: `5[0-9]` is identical to `5\\d`, so it narrows nothing to operator prefixes (it should be something like `5[0345689]`). It uses `\\d`, which matches Arabic-Indic digits in Python/.NET, and does not mention this."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 18,
+  "out": 5901,
+  "base_out": 4362,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Technically careful. Depth calculation is correct, it stops objects above the water from being refracted, and its Compatibility renderer conversion note is right. There is no fresnel effect. The wording 'ملفاً من نوع NoiseTexture2D' is slightly unidiomatic, and the setup steps are less detailed than B's. || Code comments are in English. The 2D shader samples UV rather than SCREEN_UV for the offset, which is a minor issue. Otherwise it is more correct: the depth texture uses filter_nearest, there is a guard against refracting objects above the water, and it gives an accurate fix for the Compatibility renderer. The notes about screen-space limitations are also clear."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 19,
+  "out": 694,
+  "base_out": 862,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and concise. The phrase «ماء مذاب فيه كثير من السكر» is slightly awkward. It gives no density figure for grapes and never says outright that a grape's overall density ends up above water. || Accurate and concise, with a natural Arabic flow. The sugar percentage, the sugar-water version of the experiment and the tree-trunk-versus-pebble analogy all help understanding. One minor point: saying the grape will float in salt water without qualification is a little absolute."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 20,
+  "out": 775,
+  "base_out": 799,
+  "cand": 9.0,
+  "base": 8.5,
+  "issues": "Both commands are correct and cover both meanings of 'يقص'. It doesn't explain -t or -ss, but it adds the useful note that re-encoding is required and makes the cut frame-accurate. Concise. || Same correct commands, also covering both interpretations. The explanation is shorter and more direct. It adds useful information: re-encoding is required because the resolution changes, -c copy can't be used, and the cut is frame-accurate. The code blocks are labeled powershell, which suits the Windows environment. It doesn't say -ss before -i is faster, but that's a minor omission. The Arabic is sound."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 21,
+  "out": 1525,
+  "base_out": 1588,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and precise: it ties the trade-off to network partitions from the start and notes that C and A can coexist when the network is healthy. The table is useful and the PACELC note is correct. It lacks a concluding decision rule, though the explanation covers the gap. The Arabic is sound. || In the example only the Jeddah branch makes the choice, though the Riyadh branch faces the same dilemma. Uses some untranslated English terms (feeds, reconciliation). Otherwise more precise: it frames the theorem around partitions, notes that C and A can coexist when the network is healthy, and explains the reason behind PACELC."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 22,
+  "out": 756,
+  "base_out": 1137,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Concise and correct, with useful debugging hints (middleware order, exact origin match, the 404/500 check in the Network tab). It lacks the manual non-library fix and the dev-proxy alternative. The note that a bare cors() 'doesn't work with credentials' is slightly loose. || Code comments are in English in an Arabic answer. It gives no manual header option or dev proxy alternative, but it covers the essentials concisely and gives a good debugging tip about the Network tab and 404/500 errors."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 23,
+  "out": 969,
+  "base_out": 875,
+  "cand": 9.0,
+  "base": 7.0,
+  "issues": "Slightly long, but there is no real padding. The translation is accurate and natural. The office-wiring analogy fits a manager well, the Arabic is clean and consistent, and the practical advice is useful, including the question the manager can put to the team. || Slightly longer. The alternative translations add little. Otherwise the formal Arabic is clean and consistent, the office-wiring analogy is clear, and it gives concrete manager actions (the question to ask the team, how to read refactoring requests)."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 0,
+  "out": 774,
+  "base_out": 561,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Somewhat long for a two-word question; the API types and terms sections go beyond what was asked. Otherwise accurate, with a clear analogy and natural Arabic. || Correct and well organised, with a helpful waiter analogy, an HTTP example, the main API types and key terms. Slightly longer than a one-word question strictly needs, but the extra content is useful rather than filler."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 1,
+  "out": 383,
+  "base_out": 413,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Accurate, explaining the hash and chain linkage well, but formal Arabic doesn't match the user's dialect and it has no simple analogy for a beginner. || More technically accurate: it explains the hash and how an edit breaks the chain. The concrete Bitcoin example and adding 'غالباً' to transparency are precise touches. It switches between MSA and dialect, which reads a bit less natural. It also lacks an everyday analogy that would make the idea easier for a beginner."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 2,
+  "out": 668,
+  "base_out": 688,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate, complete and concise. It uses formal Arabic, while the user wrote in dialect, which is a minor mismatch at most. || Concise and more precise: it gives the inverse fourth-power law and notes that molecules are much smaller than the wavelength. Its MSA is slightly more formal than the user's colloquial tone. It shares the same oversimplified claim about upper-atmosphere absorption of violet."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 3,
+  "out": 579,
+  "base_out": 721,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Concise and accurate, with practical tips like --force-with-lease and pull.rebase. It never explains what rebase and merge actually do, and it doesn't say how to handle conflicts during a rebase. || Accurate and practical. It adds --force-with-lease and the pull.rebase config, both valuable. It does not explain how to resolve conflicts during a rebase (rebase --continue/--abort). It has no brief definition of what each command does up front."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 4,
+  "out": 592,
+  "base_out": 610,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and well sourced, with useful signs of too little sleep and of good sleep quality. It never states the direct answer for an adult (7–9 hours) outside the table. || Accurate table, attributed to the AASM and the National Sleep Foundation, though the figures mix the two organisations' ranges. It usefully adds signs of insufficient sleep and stresses sleep quality. It does not directly highlight the answer for an adult reader."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 5,
+  "out": 455,
+  "base_out": 522,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Concise, well-categorized names, each with a short useful note, and it asks a good follow-up. The English options (Roast & Rest, Kahwa Lab) may not suit every audience. It offers no Arabic transliteration for the English names. || Two English names may not suit every audience. Otherwise concise, varied, and every name is explained."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 6,
+  "out": 1213,
+  "base_out": 984,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Formal register despite the user's Gulf-dialect question; omits the common cause of a missing dependency array (effect runs after every render). Otherwise accurate and thorough, with a useful module-level run-once guard and a TanStack Query/SWR tip. || Correct and more complete: it adds a listener cleanup example, a module-level flag for code that must run once, and TanStack Query/SWR. It misses the cause where the dependency array is missing entirely. It is a bit longer, and its formal Arabic is less matched to the user's casual register."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 7,
+  "out": 73,
+  "base_out": 145,
+  "cand": 6.5,
+  "base": 6.5,
+  "issues": "Short, clear and natural joke whose punchline fits the stingy character. Nothing important is missing. || Short and fits the stingy theme, but the punchline is weak and a little illogical: someone asking the time isn't hinting at buying the watch, so the humor doesn't land well."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 8,
+  "out": 4319,
+  "base_out": 4188,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "The plan starts in January and leaves out the rest of December, even though today is Dec 12. The language is formal MSA rather than the user's Gulf dialect. Ad budget shifting is sound (3000/5000/3000, total within budget). Ramadan and Eid dates are correct. Its diagnostics-first approach and Eid coverage are good, though it has slightly fewer concrete this-week actions. || It skips the rest of December and starts the plan in January, though it does tell the user to start with the supplier this week. March ad spend is only loosely specified (one pre-Eid push plus about 3000), and it leaves the user to work out that the total stays at the same budget. It is mostly formal Arabic with a little dialect. On the plus side, it covers Ramadan and Eid correctly, starts with a data-based diagnosis of why sales fell, moves January ad savings into Ramadan without raising the total, and notes that stock financing is separate from the ad budget."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 9,
+  "out": 1306,
+  "base_out": 1419,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Diagnosis is correct and complete, and the code is sound. It speculates without evidence that 'cart is usually null when empty'. It ignores any coupon type other than 'fixed', which departs from the original else-branch, though it states this assumption. It gives no usage examples. || Diagnosis is accurate and more thorough: it notes the mutation of the coupon object and clamps negative values. Gaps: it assumes the fixed type is named 'fixed', so existing coupons with another name would be silently ignored (though it flags this). It guesses without evidence that an empty cart is usually null, and gives no test examples."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 10,
+  "out": 2704,
+  "base_out": 3803,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Accurate and well organized: it computes the weighted score correctly (89.2) and covers AI realistically. It gives no decision tool such as a weighted matrix, though the user explicitly asked for structured thinking. Some wording is awkward ('قبل القبول بأسابيع'). The formal Arabic is a little distant from the user's dialect. || It writes in formal Arabic rather than the user's dialect, which is a minor point. It is slightly less interactive: no weighted decision matrix and no offer of further help. Otherwise it is accurate and well organized. It shows the weighted-score calculation explicitly, covers the health-track and preparatory-year reality, and adds practical steps like talking to a computer science student and treating the uncle as a neutral party."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 11,
+  "out": 2878,
+  "base_out": 2297,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Uses formal Arabic, which reads more distant than the user's Gulf dialect. No pagination or chunk()/lazy() advice. No ready-made proposal to take to management. Otherwise accurate and well prioritised, with useful tools like pt-query-digest and EXPLAIN ANALYZE. || It uses formal MSA instead of matching the user's dialect, and it is slightly longer. Otherwise it is more technically precise: it names pt-query-digest and EXPLAIN ANALYZE, gives a concrete composite index example and explains the TEXT/JSON column cost. Its advice for persuading management is stronger: show one quick before/after win and point out that the team lacks DevOps skills. The claim that 'one index may turn 20s into under 1s' is hedged appropriately."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 12,
+  "out": 2149,
+  "base_out": 1033,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Authentic heritage vocabulary (فطام، سيب، نوخذة) and an accurate rope-signal detail, though middle-school students may need these terms glossed. Small ambiguity over who placed the pearl in Salem's hand. The ending's hope is somewhat vague ('شيئاً جميلاً لم أره بعد'). || Rich in authentic period detail (الفطام، السيب، النوخذة، the stone weight, the rope as the diver's signal), and the tension built through counting and the still rope is very effective. The nokhada opening the oysters in the evening is historically accurate. The «بحر الكتب» image and the stars-as-pearls ending are elegant. A few terms (السيب، النوخذة) may need a gloss for middle-school students but are clear from context. Minor quibble: the uncle's hands described as «يديه تقبضان» read a little awkwardly."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 13,
+  "out": 969,
+  "base_out": 1291,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Strong, balanced reply in clean Modern Standard Arabic. It states the content delay without blame and owns the communication gap. Its plan is thinner than B's: it lacks a fallback such as delivering launch-critical items first, and it sets no turnaround commitment for the client's feedback. It also omits the advice to call the client first. A minor point is that the revision milestone ('within two days of your feedback') is vague compared to dated steps. || Consistent formal language and more concise. It lacks practical steps to speed things up, such as phasing the delivery or naming one approver from the client's side. It has no subject line. The 'within two days of your feedback' item is a less clear date. Its tip about attaching a draft is excellent."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 14,
+  "out": 1998,
+  "base_out": 2153,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Says restaurants and shopping caused 97% of the increase; the correct figure is about 96% (2,300 of 2,390). The plan table omits the rent row even though its total includes rent. The claim that some groceries are wasted is speculation. Otherwise the numbers are correct, the analysis is clear, the plan is realistic and the language is good. || Says 97% when the real share is 96.2% (2,300 of 2,390), a small rounding slip. The rent-and-food row in the table has empty cells. The plan never states the final savings figure (2,180) directly. Strengths: useful practical tips (delete saved cards, turn off sale notifications) and a sensible caveat about possible one-off expenses."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 15,
+  "out": 4669,
+  "base_out": 4128,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Mostly accurate and well targeted. The 'المعتاد' mechanic and the advice to use only non-consumable purchases are good. It correctly says ads need internet and defers them, and it times Closed Testing so a launch is possible within 12 weeks. The MVP scope (6 mini-games and 5 story customers) is ambitious for a solo developer. It says little about atmosphere and only briefly covers monetization. Small Arabic typos (e.g. 'ميني قيم وحد'). || MVP scope is ambitious for a beginner solo developer: 6 mini-games, 5 customers, about 15 upgrades. Typo 'ميني قيم وحد'. Gulf dialect fits the user but is a bit less polished. Otherwise sharper: the 'المعتاد' (regular order) mechanic, non-consumable purchases, the note that ads need internet, a timeline consistent with Google Play's testing requirement, and a clear cut list if behind schedule."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 16,
+  "out": 1377,
+  "base_out": 1496,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate, well organized and concise. The 2x2 table summarizes the four cases clearly. The style is formal Modern Standard Arabic rather than the user's Gulf dialect, which is not a real problem. There are no technical errors. The only quibble is that `SET` in the table has no explanation. || Very clear. It explicitly separates the mathematical and practical senses, and its 2x2 table covers all four cases neatly. Minor issues: 'SET' in the table is vague, the counter example has no initial value, and its formal Arabic is slightly less close to the user's dialect."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 17,
+  "out": 653,
+  "base_out": 856,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Main regex is correct and concise. Stripping spaces and dashes before testing is more robust than a lenient regex. The stricter version leaves out 51 and 52, which could reject numbers if those prefixes come into use, but the answer notes this trade-off. No breakdown of the pattern parts and no Python example. || Correct and concise, with a useful stricter variant (5[03-9]). Stripping spaces and dashes before matching is a cleaner approach than a separate regex. The stricter variant may need updating if prefixes 51/52 are assigned later; the answer does flag this flexibility trade-off. It gives no Python example and only briefly explains the regex parts."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 18,
+  "out": 5728,
+  "base_out": 4362,
+  "cand": 8.5,
+  "base": 7.0,
+  "issues": "The claim that writing ALPHA is 'necessary' is inaccurate. Godot 4 already moves materials that read the screen texture to the transparent pass, though writing it is harmless. It explains less than B for beginners, and the 2D version needs an extra noise texture. Otherwise the code is technically precise: an analytic normal for the waves, a refraction check that avoids sampling objects in front of the water, and a correct note on adapting depth for Compatibility. || Code comments are in English. The 2D version doesn't fully explain how to set up the noise. Otherwise it is more technically accurate: correct linear depth, analytic normals, a refraction artifact fix, and a correct Compatibility depth note."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 20,
+  "out": 496,
+  "base_out": 799,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Correct and concise, and it covers both meanings of 'قص'. It doesn't mention vertical videos, where you'd want scale=720:-2. It also doesn't say that -ss before -i makes the cut faster, and it leaves -preset unexplained. || Correct and concise, and it also covers both meanings of the request. The note on why -c copy won't work is useful. Its weakness is that it puts the more likely meaning first without stating the ambiguity outright. The powershell label is harmless."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 21,
+  "out": 1414,
+  "base_out": 1588,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and concise, and it usefully separates the C in CAP from the C in ACID. It gives only one AP example from daily life. The CP option shows only the Jeddah node refusing, without saying whether the Riyadh side stays available. Calling MongoDB CP by default is debatable. || Also presents banks as typically CP, which is debatable. The MongoDB classification is a similar simplification. Has fewer everyday examples than A. It is otherwise more precise: it defines consistency as 'latest write', names eventual consistency, and distinguishes CAP's C from ACID's C."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 22,
+  "out": 852,
+  "base_out": 1137,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Correct and concise. Its manual middleware omits Access-Control-Allow-Credentials, even though the main example enables credentials. It doesn't explain why the error happens. Code comments are in English. || It does not explain why the error happens (different origins), the manual version has no credentials header, and it lacks a dev proxy option. Otherwise it is concise and correct, uses the simpler array for multiple origins, and adds useful notes on Nginx and on cors() defaults in production."
+ },
+ {
+  "variant": "v21_nothink",
+  "prompt": 23,
+  "out": 869,
+  "base_out": 875,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Correct and natural translation. The office-wiring analogy is clear, the management points are useful, and the Arabic is consistent. Minor: it offers no concrete guidance on how much time to set aside for paying the debt down. || Very minor: no specific practical suggestion for how much time to reserve for paying down the debt. Otherwise clear, consistent formal Arabic, with a single well-developed analogy and a strong summary sentence."
+ }
+]

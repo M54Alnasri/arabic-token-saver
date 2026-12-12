@@ -1,0 +1,434 @@
+[
+ {
+  "variant": "v22_minimal",
+  "prompt": 0,
+  "out": 524,
+  "base_out": 323,
+  "cand": 7.5,
+  "base": 7.5,
+  "issues": "Somewhat long for a one-word question. Lists WebSocket alongside API styles, which is loosely accurate. Uses many untranslated English terms (request, response, query) where Arabic equivalents would read more naturally. Accurate overall, with a useful concrete example and a good clarifying offer at the end. || Useful detail: a request/response example and a mention of REST, GraphQL and WebSocket. However, it mixes untranslated English terms (request, response, query) into the Arabic, and adds some padding that a one-word question may not have needed."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 1,
+  "out": 201,
+  "base_out": 460,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Accurate and concise, which suits 'باختصار'. It uses formal Arabic rather than the user's Gulf dialect. It gives no simple analogy to help a non-technical reader. || Concise and accurate, which fits the request for brevity. It uses formal Arabic instead of the user's dialect, has no simple analogy for a beginner, and writes Bitcoin in Latin letters."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 2,
+  "out": 425,
+  "base_out": 491,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Accurate and concise. The formal Arabic is slightly stiff next to the user's dialect question (ليش). Minor spelling issue: missing tanween in 'بعيدا'. || The facts are accurate and it is concise, but it is in Modern Standard Arabic while the user wrote in dialect. There is a minor spelling slip: 'بعيدا' should be 'بعيداً'. Otherwise it is nearly identical to A."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 3,
+  "out": 365,
+  "base_out": 457,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Clear, accurate and concise. The `git merge feature-branch` example does not say you must first switch to main (`git checkout main`). It also omits the team-conventions note and squash. || Accurate and concise. `git merge feature-branch` lacks context: you must be on main first. It omits squash merges and the team-convention advice. Some tanween is missing (خاصا/خطيا), which is acceptable but less polished."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 4,
+  "out": 142,
+  "base_out": 282,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, and the practical self-check is useful. It leaves out children (6–13), which matters if the user asks about a child. || The information is correct, concise and directly answers an adult user. It leaves out children, which is minor because the user is probably an adult. A few words lack diacritics (نشيطا، كاف), which is acceptable."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 5,
+  "out": 62,
+  "base_out": 413,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Good, culturally fitting names (ركوة، هيل، دلة) in a concise format that suits a short request. The names have no explanations, so the user has little to go on when choosing. It doesn't ask about the café's style to refine the suggestions. || Very concise with a clear top pick and good Arabic choices. It gives no rationale or fit guidance, and 'سمرة' is a bit ambiguous."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 6,
+  "out": 599,
+  "base_out": 769,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Correct and concise, but uses MSA while the user wrote in Gulf dialect. `throw err` inside `.catch` causes an unhandled promise rejection. It does not warn against the useRef-flag workaround. Minor missing tanween (غالبا). || Accurate and concise, and it adds useful extras: the dependency fix, a diagnostic test that disables StrictMode temporarily, the Next.js config, and cleanup equivalents for listeners and subscriptions. Rethrowing inside catch (throw err) causes an unhandled promise rejection, which is a minor flaw. It is written in formal Arabic rather than the user's dialect, which does not hurt clarity."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 7,
+  "out": 82,
+  "base_out": 121,
+  "cand": 4.5,
+  "base": 6.5,
+  "issues": "The punchline is weak and barely funny. It also relies on English words (menu, debug), which makes it less natural in Arabic. || Weak joke with a vague punchline: debugging a menu isn't funny or clever enough. It relies on English terms (menu, debug) without real wordplay. Minor spelling: «مطعما»/«شيئا» are missing the tanween alif marks."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 8,
+  "out": 2543,
+  "base_out": 2734,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Solid and correct plan with accurate Ramadan/Eid timing, a clear split of the 4000 riyals, roles per person and a helpful influencer-gifting idea. But it skips diagnosing why sales fell (traffic vs. conversion) and simply asserts ad fatigue. The 25% repeat-customer target is arbitrary, 3–4 new videos a week is a heavy load for the sister, and it ignores the cash flow that local stock needs. The more formal Arabic feels less natural for this Saudi user. || Practical and comprehensive: a height/weight field at checkout, a role split, product gifts to small creators, and a delivery target. It asserts the drop is caused by audience saturation 'not the product' without diagnosing first. It ignores the cash flow needed for local stock while the budget stays fixed. The 25% repeat-customer target is arbitrary, and 3-4 videos a week may be too much for one person. There is a minor spelling issue with missing tanween on alif (إرجاعا, مخزونا), and it also uses masculine address."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 9,
+  "out": 987,
+  "base_out": 1572,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Correct and robust: the `|| 0` fallbacks handle missing or invalid price, qty and coupon.value. However, it says the empty-cart error probably means the cart is null, and misses that it is more likely the null coupon. It has no usage examples, `|| 0` can silently hide bad data, and there are minor Arabic polish issues such as 'يتجاهل'. || Correct and more robust: the ||0 fallbacks and coupon.value coercion remove the remaining NaN sources. However, ||0 can silently hide bad data. The list mixes the original bugs with optional hardening as equal 'problems'. It gives no usage or test examples, and its Arabic is slightly terser."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 10,
+  "out": 2237,
+  "base_out": 2781,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Strong and concise. The weighted-score calculation (89.2) is correct, and the self-tests are practical. Minor problems: the verb 'تتأتمت' is awkward. The cost-of-error comparison is thinner than B's. It doesn't explicitly advise raising the Qudurat and Tahsili scores as a step that keeps both paths open. || Clearer structure with a clear decision point after three concrete tests. It weighs AI's effect on both medicine and programming, asks whether he would retake the tests just for medicine, and suggests bringing his uncle into the family discussion. The verb 'تتأتمت' is awkward, the YouTube lecture test is a weak signal, and it doesn't stress raising his scores whichever path he picks."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 11,
+  "out": 1339,
+  "base_out": 1378,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Technically rich and correct: chunk/cursor, Query Builder, buffer pool sizing, archiving. Uses formal Arabic, which reads a bit stiff next to the user's Saudi dialect. Promising under 2 seconds is optimistic. Running Telescope only on staging may not reproduce production data volumes. The talking points for management are less convincing. || More complete technically: Query Builder, chunk/cursor, buffer pool at 60-70% of RAM, archiving and modular monolith, with clear talking points for management. It uses formal Arabic, not the user's dialect, and more English terms. EXPLAIN ANALYZE needs MySQL 8.0.18+ and it doesn't say so. The 60-70% figure assumes a dedicated server."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 12,
+  "out": 1290,
+  "base_out": 1080,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Strong, well-paced story with a clear moment of fear and a hopeful ending. The language is simple and suits middle-school students. It has fewer pearl-diving terms than B (no nahham or saib). Like B, it never signals the pre-oil era directly. It skips shadda and some hamzas, which slightly lowers the writing quality for students. || Somewhat longer than requested (about 350 words). There is a small agreement slip: «واحدة بعد أخرى» refers to المحار, which should be «واحدًا بعد آخر». Some hamzas and tanween are dropped (هادئا، صديقا). The emotional build-up and the hopeful ending are strong."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 13,
+  "out": 835,
+  "base_out": 984,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Strong, well-structured reply. 'فهذا تقصير منا' concedes fault a bit more than needed, and gives no guidance on choosing realistic dates. Asking for the date the content arrived is a plus because it documents the cause. || Strong and concise. Its strength is citing the content arrival date and that it pushed delivery by the same period, which documents the reason clearly. No practical guidance for the user on choosing achievable dates or a buffer before launch. Omits thanking the client for their frankness and the title/company line in the signature. Spelling omits tanween marks (تماما، مرتبطا، غدا) but this is acceptable."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 14,
+  "out": 1252,
+  "base_out": 1354,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "All figures are correct: totals, the 2,390 increase, the 96% share and the 2,080 left over. Minor issues: a 350-a-week restaurant cap works out to about 1,500 a month, slightly over the 1,400 target, and the 500-a-week shopping cap can pass 2,000. Some shadda marks are missing (e.g. حول instead of حوّل). || Figures are correct, and so is the 96% share of the increase. It adds a useful insight: home food spending didn't drop as restaurant spending rose, so the restaurants are pure extra cost. Minor weakness: weekly caps of 350 for restaurants and 500 for shopping come to about 1,500 and 2,150 a month, slightly above the targets. The ceiling and the 48-hour rule for purchases above 200 are handled well. The language is natural, with small spelling slips such as a missing shadda in حوّل."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 15,
+  "out": 2941,
+  "base_out": 2332,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "1-2 hours of content is too much for one developer in 12 weeks. The save system comes late (week 5). There is no estimate of in-game days. The advice is otherwise accurate and stays offline, avoiding ads as the user asked. || Targeting 1–2 hours of content in 3 months is ambitious for a solo developer. Week 12 public release depends on the closed test started in week 10 fitting the 14-day requirement, which is tight. The permanent coin-doubler purchase leans slightly toward pay-to-progress. Minor Arabic orthography inconsistencies (missing tanween/hamza forms)."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 16,
+  "out": 759,
+  "base_out": 1072,
+  "cand": 7.5,
+  "base": 9.0,
+  "issues": "Accurate and concise, with good examples in all four categories. However, it mixes the mathematical definition f(f(x))=f(x) with the practical side-effect definition without separating them. Its table also says repetition is safe for a pure function, which seems to contradict its own increment example. Minor missing tanween/hamza (e.g. شيئا). || Gives only the mathematical definition f(f(x))==f(x), then uses state-based examples like set_status and HTTP without explaining the two senses, which is a bit inconsistent. Its table loosely calls pure functions 'safe to repeat', mixing the two concepts somewhat. Minor spelling slips (dropped hamza and tanween). Otherwise concise, correct and well-organized across all four combinations."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 17,
+  "out": 250,
+  "base_out": 400,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Both patterns are correct, including the operator-prefix version. It is concise but gives no breakdown of the pattern. Minor spelling: «فعليا» lacks the tanween (فعلياً). || Both regexes are correct and equivalent to A's. It gives no breakdown of how the pattern works, which leaves it less clear for learning. The wording ('تريد') is a little less natural for a Saudi user than A's. The strict operator-prefix list carries the same caveat about changing over time."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 18,
+  "out": 3368,
+  "base_out": 3624,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct, concise and functionally identical to B. It covers 3D and 2D, the Compatibility depth note, and setup steps. It does not explain which parameters to tweak, and the UV scale and scroll speed are hardcoded instead of exposed as uniforms. || The code is correct and essentially the same as A's, with the same accurate Compatibility note. Setup steps are more precise (Material Override → New ShaderMaterial → New Shader), and the Arabic is formally correct. It has no section explaining which parameters to tune for a calm lake versus a sea. The UV scales and scroll speeds are hardcoded instead of exposed as uniforms. The 2D part is less prominent."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 19,
+  "out": 453,
+  "base_out": 396,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and concise; the density figures (~0.95 vs ~1.1 g/cm³) are useful and accurate. The formal standard Arabic is a bit stiff for a colloquial question. 'Sugars are heavier than water' is loose wording; denser is meant. Minor spelling issues: missing tanween, e.g. 'تقريبا'. || Precise, with approximate densities (watermelon ≈0.95, grape ≈1.1 g/cm³) and sugar content, all reasonable. Same imprecision about displacement when fully submerged. Formal Arabic is slightly less natural for a dialect question, and 'تقريبًا' is missing its tanween."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 20,
+  "out": 454,
+  "base_out": 536,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and concise, and it covers both readings of 'cut'. It re-encodes audio to AAC, which is unnecessary but harmless. It doesn't mention changing the file names. || Correct and covers both meanings. It re-encodes audio to AAC, which is slower and loses a little quality but is more compatible. It doesn't remind the user to change the file names."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 21,
+  "out": 1084,
+  "base_out": 1236,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Uses English terms without Arabic equivalents, which reads less naturally for an Arabic-speaking user. The 'someone holding your card' scenario is a little odd. The CA claim (single-server PostgreSQL) is debatable and oversimplified. It does not note that the trade-off only applies during a partition or that consistency is tunable. Minor spelling issues such as missing tanween (معا). || Leans heavily on untranslated English terms (Consistency/Availability/nodes), so it reads less natural for an Arabic reader. Doesn't mention tunable consistency or that a healthy network can provide both C and A. The MongoDB classification is debatable. Strengths: the 800+800 example makes the conflict concrete, and it covers eventual consistency and CA."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 22,
+  "out": 538,
+  "base_out": 677,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Correct and concise. It does not show the quick `cors()` option with no settings for testing. It also skips a code example for credentials. Minor Arabic diacritic omissions (غالبا، أصلا). || Correct and practical, and it adds multiple origins (array) and the restart reminder. It does not explain why the error occurs, and has minor Arabic spelling slips (غالبا/أصلا missing tanween)."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 23,
+  "out": 593,
+  "base_out": 751,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and concise. The principal-versus-interest split and the week-becomes-a-month example are clear. The building example is a familiar cliché. It doesn't tell the manager what the team's 'refactoring' requests actually mean. || Missing hamza and tanween marks (أحيانا، حلا، دائما، خطأ). Otherwise concise and clear, with a smart split between principal and interest and a concrete figure (a week becomes a month)."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 0,
+  "out": 416,
+  "base_out": 323,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "The concrete request and JSON example helps, but the code blocks make it slightly long for a one-word question. The example URL is invented. The Arabic text is mixed with English terms (request/response). || Its concrete request/response and JSON example adds useful substance. The endpoint is illustrative rather than a real API, and mixing in English terms makes it slightly heavier for a casual reader."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 1,
+  "out": 236,
+  "base_out": 460,
+  "cand": 8.5,
+  "base": 7.0,
+  "issues": "Fits the request for a short answer: accurate, clear, natural dialect. Leaves out uses beyond cryptocurrency, which is acceptable for a brief answer. || Concise and accurate, which suits the request. It clearly explains the hash link and why tampering gets rejected. It mentions no uses beyond cryptocurrencies, and it could have spelled out the term 'سلسلة الكتل' (chain of blocks)."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 2,
+  "out": 452,
+  "base_out": 491,
+  "cand": 8.5,
+  "base": 9.0,
+  "issues": "Correct and concise, with no real flaws. It doesn't say that red and yellow light passes almost straight through, so the contrast is a little less clear. Minor wording slip: 'مع إن' instead of 'مع أن'. || Accurate and concise, with consistent dialect and the English term (Rayleigh scattering) for reference. Shares the same small simplification about violet being absorbed in the upper atmosphere, and 'تطلع بنفسجي' is a bit loose in wording."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 3,
+  "out": 391,
+  "base_out": 457,
+  "cand": 7.5,
+  "base": 9.0,
+  "issues": "Accurate and concise, and the Gulf dialect fits the casual question. The merge example doesn't mention checking out main first. It mentions force push without recommending --force-with-lease. The workflow combining rebase and merge isn't clearly shown. || The natural dialect matches the user. However, the warning is slightly muddled: it ties the forced push only to a branch others have pulled. Any rebase of an already-pushed branch needs a force push, and it mentions plain --force without the safer --force-with-lease. The merge example is basic. It also doesn't mention cleaning up commits with rebase or a squash option beyond a passing remark."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 4,
+  "out": 213,
+  "base_out": 282,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, with practical self-check advice. It leaves out children and young teens, though the user is probably an adult. Presenting adults first and then a 'by age' list for the other groups feels slightly disjointed. || Correct, concise and practical, with clear signs of whether you sleep enough. It omits children's sleep ranges, which is minor since the user likely asks about themselves."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 5,
+  "out": 213,
+  "base_out": 413,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Concise and leads with a clear top pick. It offers slightly fewer names, and none for study/reading cafés. || Leads with a clear pick and is concise. Alternatives are well grouped and culturally fitting (دلّة، ركوة), but they offer less variety for modern or study cafés."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 6,
+  "out": 772,
+  "base_out": 769,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Re-throwing non-abort errors inside .catch creates an unhandled promise rejection; console.error would be safer. Otherwise accurate and concise, and it adds strong causes: a component defined inside another component, and an effect that updates state in its own dependencies. || Concise and accurate, with more useful production causes: a component defined inside another, and an effect updating its own dependency. Minor issue: rethrowing inside .catch causes an unhandled promise rejection; console.error would be better."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 7,
+  "out": 93,
+  "base_out": 121,
+  "cand": 4.0,
+  "base": 7.5,
+  "issues": "The punchline doesn't follow: bringing only the bread because the condition was met and the function exited isn't coherent programming logic, so the joke loses its point and confuses the reader. The wording is fine. || The punchline is weak and its logic is incoherent. Agreeing to bread is not a condition that justifies dropping the soup, and 'exited the function' does not fit the situation. The joke does not land and is not funny for an ordinary user."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 8,
+  "out": 2620,
+  "base_out": 2734,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Lacks a step to diagnose why sales dropped (traffic vs. conversion), so the plan addresses symptoms without confirming the cause. The budget split (70/30) is coarser than it could be. Ignores the cash needed for local inventory. Some awkward phrasing (e.g. 'العميلات المكررات') and masculine pronouns used for female customers. The tracking table has no current baseline. Strengths: urgent inventory ordering, a clear team split, store credit as a return alternative, and a supplier review after Eid. || No initial diagnosis to pinpoint why sales dropped. Doesn't warn that local stock ties up cash despite the 'no budget increase' constraint. Delays adding delivery times to product pages until month two, though it's quick and urgent. 'Eid in early March' is imprecise (it's around the 9th–10th). Asking for 3–4 new videos a week is heavy for a three-person team. The special discount code eats into margin. Strengths: a size guide with real cm measurements, a team task split, logging return reasons, and a post-Eid supplier decision."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 9,
+  "out": 1371,
+  "base_out": 1572,
+  "cand": 8.5,
+  "base": 9.0,
+  "issues": "Correct and concise, and the fix is identical to B's. It usefully points out that NaN should appear every time, not just sometimes. It misses that `=` overwrites the original coupon's type, and it gives no test examples to check the fix. || No usage examples. Lists the negative total and float rounding as 'problems' alongside real bugs, though they are enhancements. Omits that '=' mutates the original coupon. Slightly awkward phrasing ('عنصر ناقصه'). Good insight that NaN should appear every time, and a helpful data-validation caveat."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 10,
+  "out": 2502,
+  "base_out": 2781,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Concise with a clear verdict. The 89.2 weighted score is correct. It usefully suggests testing the theoretical side of CS (CS50) and correctly lays out the medical path (6 years, internship, board). It does not compare which choice is easier to reverse. || More complete. It gives the same correct calculation and mentions private colleges. It lays out the realistic path to becoming a specialist (6 years plus internship plus board, 11-12 years). It suggests testing the theory side of computer science with CS50, gives a balanced view on AI, and ends with a clear recommendation that names what would change it. Minor issues: it switches between dialect and formal Arabic, and says 'approximately' for a result that is exact."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 11,
+  "out": 1385,
+  "base_out": 1378,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "The promise of 1-2 second reports within 1-2 months is optimistic and not guaranteed. It doesn't explain the organizational problem microservices actually solve, which is a strong argument for management. Small gaps: EXPLAIN ANALYZE needs MySQL 8.0.18 or later, and the Shopify example is itself a modular monolith. Otherwise it is precise and practical, with useful details like preventLazyLoading and read/write settings. || Very similar and slightly more practical: EXPLAIN ANALYZE, preventLazyLoading, 60-70% of RAM for the buffer pool, Laravel read/write settings, and a separate archiving step. It overpromises a little with '1-2 seconds within a month or two'. The Shopify/Basecamp example is helpful for persuading management but adds a little length. It doesn't explain the real purpose of microservices as clearly as A."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 12,
+  "out": 2180,
+  "base_out": 1080,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "A solid story that meets every requirement: the son's point of view, a moment of fear while counting, and a hopeful ending, in simple language. The fear builds a little quickly. The father says the rocks gave them something, but the pearl only appears in the evening, so the link is slightly forced. «الكتاب» has no shadda, so students may read it as 'the book' rather than الكُتّاب. The pre-oil era is only implied. || Clear and accessible, and it explains the diver's tools and the role of the سيب, which suits middle-school students. The fear moment is weaker and less intense than in A. Logic slip: the father says «انظر ماذا أعطتنا الصخور» before the pearl has been found. Some parts read more like explanation than literature."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 13,
+  "out": 956,
+  "base_out": 984,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Apologizes for 'any confusion caused by this delay', which implicitly accepts blame for a delay the client caused. Switches between 'we' and 'I'. Strengths: the goodwill-gesture tip is useful for keeping the client, and the cause is mentioned neutrally. || Equally professional and consistent in register. It explains the content delay clearly and neutrally, and 'ونلتزم' sounds firmer. The suggested goodwill gesture adds real value for keeping the client. Minor: 'أعتذر عن أي إرباك سببه هذا التأخير' slightly accepts ownership of the delay. There is no buffer-days guidance for the final delivery."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 14,
+  "out": 1216,
+  "base_out": 1354,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "All totals and savings are correct, and the note that restaurants were added on top of home food (not instead of it) is a sharp point. Minor inconsistency: weekly caps of 350 for restaurants and 500 for shopping add up to about 1,500 and 2,150 a month, slightly above the stated targets of 1,400 and 2,000. || Figures correct, it fully explains the 2390 increase, and it adds a valuable insight: restaurants are on top of home food rather than replacing it (4500 = 37.5% of salary). Its weekly caps for restaurants and shopping are practical. Minor spelling error 'الغِ' (should be 'ألغِ'), and the savings table leaves the November column total empty."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 15,
+  "out": 2955,
+  "base_out": 2332,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Clear, concise and well suited to a solo developer. It respects the request for offline play with simple in-app purchases only. It correctly flags that Arabic text needs RTLTMPro and that art is a schedule risk. The 12-tester, 14-day Play requirement is right, but the timeline is tight: closed testing starts in week 10 and launch is in week 12. Shipping 5 to 6 characters with 3 chapters each and about 15 upgrades in 3 months is ambitious. It does not set a target play length. || Says to drop ads because the game is offline, yet IAP also needs a connection, so the reasoning is inconsistent. It also discards a major revenue option for a free game. Scope of 5–6 customers with 3 chapters each and about 15 upgrades is heavy for a solo developer. Starting closed testing in week 10 leaves almost no margin for the 14-day requirement before a week-12 launch. Some English terms are mixed in where Arabic would read better."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 16,
+  "out": 1088,
+  "base_out": 1072,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Correct and concise, and it covers all four cases with good examples. It has a small spelling error ('تأثر' should be 'تؤثر'). The examples are crammed into one code block that mixes Python with HTTP comments, and they get no explanation. || Concise and correct, and it covers all four cases. Minor spelling error: «تأثر» should be «تؤثر». It mixes HTTP lines into the Python code block and uses the undefined variable `s`. It also leaves out the practical benefit of pure functions."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 17,
+  "out": 425,
+  "base_out": 400,
+  "cand": 6.0,
+  "base": 9.0,
+  "issues": "The main regex is correct and covers all prefix formats. However, the 'restricted' regex uses the character class [0345689], which omits 7, so it rejects valid 057 numbers. This contradicts the list of operator codes A itself gives. The JS cleanup snippet is a useful addition. There is no explanation of the regex parts. || The strict version has a bug: [0345689] leaves out 7, so it rejects 057 numbers even though the answer lists 57. The main regex is correct, the JS cleanup snippet is useful, and the warning about the strict version is sound."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 18,
+  "out": 3430,
+  "base_out": 3624,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Correct and concise, with a good Compatibility note and advice to use different seeds. The refraction uses an EMISSION trick that it never explains, and there are no foam edges. It does not explain which parameters to tweak. || Adds refraction through the screen texture, which is good. Building color with ALBEDO*opacity + EMISSION is a workaround that is less clear and makes lit colors darker. There is no foam at the edges and no explanation of the parameters. The seed tip is useful."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 19,
+  "out": 511,
+  "base_out": 396,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Clear and accurate. The approximate densities (~0.95 and ~1.1 g/cm³) add value. Small issues: watermelon density varies, and some do sink. 'لبّه وقشرته فيهم' is a weak, colloquial agreement. It explains displacement only for the watermelon, not the grape. || Correct, with approximate densities (~0.95 for watermelon, ~1.1 for grape) that make the explanation concrete. Wording is slightly colloquial (مو، مليان، ذايب), which is mostly acceptable here. No real issues."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 20,
+  "out": 481,
+  "base_out": 536,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Correct and concise, and it covers both readings of 'cut the first 30 seconds'. It explains each flag clearly. It doesn't say to replace input/output with the real file names, a minor gap. || Commands are correct and both meanings are covered. Each flag gets a short explanation in natural Gulf dialect that matches the user's style. It doesn't mention changing the file names or setting video quality (e.g. -crf), which is a very minor omission."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 21,
+  "out": 1132,
+  "base_out": 1236,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Uses more untranslated English terms (nodes, feeds), which reads less naturally in Arabic. The CA note is a little simplistic. It does not mention tunable consistency or that a system can be both consistent and available when there is no partition. || Heavy mixing of English terms (nodes, feeds, Consistency in headings) makes the Arabic less natural. It omits that the C/A trade-off applies only during a partition and can be tuned per operation. The CA single-node point and eventual consistency mention are good additions."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 22,
+  "out": 616,
+  "base_out": 677,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Correct and concise. It does not explain what the error means. It also leaves out the quick-test option cors() with no settings and the warning against using it in production. || Practical, and it covers restarting the server, the server not running, and `credentials: 'include'` on the browser side. It doesn't explain what the error means, and it doesn't present open-to-all `cors()` as a quick test option."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 23,
+  "out": 854,
+  "base_out": 751,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Slightly longer. The 15-20% figure is presented without a source, though it is offered only as an example. Otherwise the translation is correct, the analogy is clear, and it gives practical signs and a fix that suit a manager. || Slightly longer, but the extra content is useful to a manager: warning signs of accumulation and a concrete time allocation (15-20%). The 'intentional and known' condition is a nice nuance. The only problem is minor spelling inconsistency between the doubled-tanween forms (تماماً vs أحياناً)."
+ }
+]

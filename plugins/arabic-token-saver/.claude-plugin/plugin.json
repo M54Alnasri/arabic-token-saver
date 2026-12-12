@@ -1,0 +1,5 @@
+{
+  "name": "arabic-token-saver",
+  "version": "1.0.0",
+  "description": "Talk to Claude in Arabic with fewer tokens and equal or better quality (tested: Opus -16.5% tokens / +0.21 quality, Sonnet -15.7% / +0.02)."
+}

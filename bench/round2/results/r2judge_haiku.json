@@ -1,0 +1,218 @@
+[
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "out": 4271,
+  "base_out": 5199,
+  "cand": 7,
+  "base": 8,
+  "issues": "All requested sections are present and the code works, with semantic <main> and good RTL and responsiveness. There is no explanation at all, not even a note that the data is placeholder. The nav ul doesn't wrap on very narrow screens. The featured plan has no badge, so it is less clear. The working hours '8 ص - 12 م' are ambiguous. The header button is quite large."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "out": 3783,
+  "base_out": 5400,
+  "cand": 8,
+  "base": 9,
+  "issues": "All requested features work. JSON.parse(localStorage) has no try/catch, so corrupted or invalid stored data crashes the app on load. Minor: the edit and cancel buttons share the same 'secondary' color, there is no done counter, and the Date.now() id collision risk is the same as A."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "out": 3882,
+  "base_out": 5786,
+  "cand": 7,
+  "base": 9,
+  "issues": "Works correctly and covers the score counter and restart button. Caps Lock is handled. Smaller issues: if the restart button still has focus after a click, pressing Space restarts the game by accident. There is no pause, no touch controls, and no viewport meta tag, so it is not usable on mobile. It lacks dir=rtl for an Arabic page, and the explanation is minimal."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "out": 3982,
+  "base_out": 3228,
+  "cand": 7,
+  "base": 8,
+  "issues": "Code is correct, but booleans pass validation (True is accepted as int for price/quantity). The table is only created when run via `python app.py`, not via `flask run`. PUT does partial updates with no PATCH. JSON 404/405 errors aren't handled globally. The PowerShell curl example's quote escaping (\\\") is unreliable. Explanation is very terse."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "out": 434,
+  "base_out": 552,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and concise. It does not explain that the local variable is re-initialized to 0 on every render, so the user misses why a plain variable can never persist."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "out": 3886,
+  "base_out": 3982,
+  "cand": 6,
+  "base": 9,
+  "issues": "Google sign-in (google_sign_in v7) is fragile. It calls GoogleSignIn.instance.initialize() on every sign-in, though it must run only once. signOut() calls GoogleSignIn.signOut() even for email users who never initialized it, which can throw. It wrongly claims google_sign_in works on web; authenticate() isn't supported there. The Windows claim is shaky. The logged-in screen is a bare placeholder with no logout button and no loading state while auth status loads. It shows raw English Firebase errors and also trims the password. The SHA-1 command misses './gradlew' for non-Windows."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "out": 4020,
+  "base_out": 3357,
+  "cand": 8,
+  "base": 7,
+  "issues": "Correct and robust: alpha-beta Minimax is right (the root calls get a full window, so scores are exact), the timer is cleared on reset, and a busy flag guards clicks. Small weaknesses: cells are not visually disabled during the AI's turn (clicks are still ignored), the board DOM is rebuilt on every render, there is no score tracking, the UI is plainer, and code comments are in English."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "out": 1724,
+  "base_out": 1929,
+  "cand": 7,
+  "base": 8,
+  "issues": "data: URIs are not filtered. urljoin keeps them as-is, requests raises InvalidSchema, and each one prints a noisy [FAIL] line. Because it collects src and data-src together, lazy-load placeholders get downloaded next to the real image. The extension comes only from the URL path, so a URL like /img.php?id=1 is saved as .php, and there is no Content-Type fallback or check. srcset and <picture> are not handled."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "out": 1436,
+  "base_out": 1522,
+  "cand": 8,
+  "base": 8,
+  "issues": "Concise and accurate; table is useful. Covers local on-device storage (SQLite/Room/Core Data). Lacks a concrete example. Saying SQL scaling is 'vertical mostly' is a bit dated, though it is hedged."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "out": 3694,
+  "base_out": 4288,
+  "cand": 7,
+  "base": 8,
+  "issues": "Works as written: localStorage persistence, add/delete, total, and a per-category bar chart. It is very bare. It has no date field, a single bar color and almost no styling. It also doesn't mention that Vite's default index.css (body flex-centering, dark theme) still applies. It uses setForm/setExpenses with non-functional updates; this is harmless here."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 10,
+  "out": 6580,
+  "base_out": 10407,
+  "cand": 5,
+  "base": 8,
+  "issues": "The strength meter is broken by short-circuit evaluation. updateButton() runs EMAIL_RE.test(...) && checkPassword() && checkConfirm(), so checkPassword() never runs until the email is valid. If the user types the password first, the meter and rule hints stay frozen. When the email is valid, typing the password calls checkConfirm(), which shows 'يرجى تأكيد كلمة المرور' before the user reaches the confirm field. After a successful submit, form.reset() empties the email, so checkPassword() is skipped again and the meter and green hints keep showing the old password. The successMsg line is duplicated. The email and password inputs lack dir=ltr in an RTL page. The symbol rule [^A-Za-z0-9] counts Arabic letters as symbols (minor)."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 11,
+  "out": 4319,
+  "base_out": 4143,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works correctly and meets all requirements: 16 cards, timer starts on the first flip, attempts are counted. The shuffle uses biased sort(random). Edge case: pressing restart during the 900ms mismatch delay lets the old setTimeout reset first/lock on the new board, which can leave a card stuck face-up."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 0,
+  "out": 5064,
+  "base_out": 5199,
+  "cand": 7,
+  "base": 8,
+  "issues": "On mobile (under 720px) the nav menu is hidden with no hamburger button to replace it, so section links disappear; the answer does acknowledge this. The badge inside the flex-column price card has no align-self, so it stretches to the card's full width. Minor: the logo text 'كوفي.ي' reads awkwardly, and the email and address in the footer are links pointing to '#'."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 1,
+  "out": 2136,
+  "base_out": 5400,
+  "cand": 7,
+  "base": 9,
+  "issues": "All requested features work. JSON.parse has no try/catch, so corrupted localStorage data stops the app from loading. Edit mode is built by editing the DOM directly, so several tasks can be in edit mode at once; saving one or ticking any checkbox calls render() and silently discards the other unsaved edits. There is no cancel button (only Esc), and the delete button stays visible during editing. Tasks are tracked by index rather than a stable ID, which is fragile but works because the list re-renders after every change."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 2,
+  "out": 5147,
+  "base_out": 5786,
+  "cand": 7,
+  "base": 8,
+  "issues": "Works correctly and meets all requested features: score counter, restart button, wall/self collision, no reversing. Bug: after clicking restart the button keeps focus. Pressing space during play then activates the button and restarts the game by accident, because space is only handled on game over. Self-collision also counts the tail cell even though the tail moves away that tick, so chasing the tail ends the game unfairly. No pause and no touch controls. Brief, adequate notes."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 3,
+  "out": 1941,
+  "base_out": 3228,
+  "cand": 6,
+  "base": 8,
+  "issues": "Code is correct and works for full CRUD. Weaknesses: (1) `with get_db() as conn` commits but never closes the connection; CPython cleans it up in practice, but the pattern is misleading. (2) PUT behaves as a partial update, and an empty body is accepted as a no-op. (3) No request examples (curl or otherwise), so the user isn't shown how to call the API, which is a real usability gap. (4) No JSON handlers for unknown routes or 405. (5) No quantity field and no timestamps; acceptable for a simple API. Plus: it notes the init_db caveat for `flask run`."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 4,
+  "out": 419,
+  "base_out": 552,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and concise. The note about importing useState repeats what the code already shows. Omits the functional updater form setCount(c => c + 1), which matters for multiple updates per click."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 5,
+  "out": 4359,
+  "base_out": 3982,
+  "cand": 6,
+  "base": 8,
+  "issues": "After a successful login nothing happens: there is no navigation and no home page. The StreamBuilder approach is only described in a note, not coded, so the result is incomplete. There is no sign-up screen or code, just a one-line mention, and no logout UI. It also trims the password. On the plus side, it adds RTL support, handles more error codes, and includes a useful note on Windows PATH and lack of desktop support."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 6,
+  "out": 5697,
+  "base_out": 3357,
+  "cand": 8,
+  "base": 8,
+  "issues": "Minimax is correct and the AI can't be beaten. Race bug: clicking 'لعبة جديدة' during the 400ms AI delay resets the board, but the pending setTimeout still fires and places an O on the fresh board. Cells stay visually enabled while the AI thinks (clicks are blocked by the aiTurnPending guard). Win-line highlighting and the ltr board direction are good touches. The notes are concise."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 7,
+  "out": 1856,
+  "base_out": 1929,
+  "cand": 7,
+  "base": 8,
+  "issues": "Real lazy-load bug: `src` is preferred over `data-src`. When src is a `data:` placeholder (very common), the image is skipped entirely instead of falling back to data-src. The extension is taken blindly from the URL path, so `/img.php` is saved as `.php`, and there is no Content-Type fallback. It catches only RequestException, so file-write errors would crash the run. Strengths: deduplication and honest notes on srcset/CSS limits. The CLI is fine but less friendly for a beginner."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 8,
+  "out": 1043,
+  "base_out": 1522,
+  "cand": 8,
+  "base": 8,
+  "issues": "Concise and accurate, and covers local on-device storage, which is a plus for mobile. No concrete example to illustrate the difference in data modeling, such as denormalization. Realm is not exactly a classic document DB, but the classification is acceptable."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 9,
+  "out": 3234,
+  "base_out": 4288,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works: add, delete, total, pie chart by category (a natural fit), and localStorage persistence. It has the same leftover index.css flex/centering side effects on layout, but its inline styles set no background, so dark mode stays readable. It saves a date but never shows it and has no date input. Styling is minimal inline styles. It uses crypto.randomUUID, which needs a secure context; localhost is fine. JSON.parse has no try/catch."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 10,
+  "out": 3984,
+  "base_out": 10407,
+  "cand": 8,
+  "base": 7,
+  "issues": "Works correctly and is concise. Minor issues: the password error only updates on blur, so an old error message can stay visible while the user types a valid password and the button is already enabled. A code comment says the score is 'capped at 5' but the code caps it at 6. The email regex is very loose. There is no show/hide toggle for the password."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 11,
+  "out": 5334,
+  "base_out": 4143,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works correctly: 16 cards in 8 pairs, the timer starts on the first flip and stops at the win, and an attempt is counted for every two cards flipped. Edge bug: pressing restart during the 900ms mismatch delay makes the pending setTimeout read firstCard/secondCard after they are reset to null, throwing a TypeError, or it unflips a card from the new board. The card front is blank and the timer shows raw seconds only. The explanation is brief but enough."
+ }
+]

@@ -1,0 +1,9 @@
+v0_base          n= 12 avg_output=   4149
+v8_gentle        n= 12 avg_output=   3501
+v14_prose        n= 12 avg_output=   3351
+spent $19.95
+[haiku] variant            tokens  q_cand  q_base   diff worse2+
+[haiku] v14_prose          -19.2%    7.33    8.08  -0.75 3
+[haiku] v8_gentle          -15.6%    7.17    8.25  -1.08 3
+spent $22.82
+done

@@ -1,0 +1,68 @@
+{
+ "round2_coding_chat_output_vs_base": {
+  "sonnet": {
+   "base_tokens": 2290,
+   "v8": {
+    "saving": -22.6,
+    "quality_diff": -0.83
+   },
+   "v14": {
+    "saving": -22.4,
+    "quality_diff": -0.42
+   }
+  },
+  "opus": {
+   "base_tokens": 3856,
+   "v8": {
+    "saving": -36.1,
+    "quality_diff": -0.67
+   },
+   "v14": {
+    "saving": -21.4,
+    "quality_diff": 0.25
+   }
+  },
+  "fable": {
+   "base_tokens": 3427,
+   "v8": {
+    "saving": -17.5,
+    "quality_diff": -0.17
+   },
+   "v14": {
+    "saving": -27.3,
+    "quality_diff": 0.18
+   }
+  },
+  "haiku": {
+   "base_tokens": 4149,
+   "v8": {
+    "saving": -15.6,
+    "quality_diff": -1.08
+   },
+   "v14": {
+    "saving": -19.2,
+    "quality_diff": -0.75
+   }
+  }
+ },
+ "multi_turn_sonnet_v14": {
+  "output": -22.4,
+  "input": -5.0,
+  "quality": "8.5 vs 7.5 (2 conversations)"
+ },
+ "claude_code_opus": {
+  "v14": {
+   "output": -32.4,
+   "quality": "7.0 vs 8.0"
+  },
+  "v15": {
+   "output": -12.5,
+   "quality": "7.33 vs 8.0"
+  },
+  "note": "3 tasks, 1 run each: inconclusive"
+ },
+ "judge_noise": {
+  "coding_sonnet": 0.11
+ },
+ "spent_usd": 25.12
+}

@@ -1,0 +1,16 @@
+{
+  "name": "arabic-token-saver",
+  "owner": {
+    "name": "arabic-token-saver"
+  },
+  "plugins": [
+    {
+      "name": "arabic-token-saver",
+      "source": "./plugins/arabic-token-saver",
+      "description": "Talk to Claude in Arabic with fewer tokens and equal or better quality (tested: Opus -16.5% tokens / +0.21 quality, Sonnet -15.7% / +0.02)."
+    }
+  ],
+  "metadata": {
+    "description": "Cut token use when talking to Claude in Arabic."
+  }
+}

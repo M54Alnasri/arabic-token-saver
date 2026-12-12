@@ -1,0 +1,102 @@
+[
+ {
+  "variant": "v0_rerun",
+  "prompt": 0,
+  "rep": 0,
+  "out": 875,
+  "base_out": 964,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No English terms (AI/ML); no data-requirement row in the comparison"
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 1,
+  "rep": 0,
+  "out": 1001,
+  "base_out": 899,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Does not mention spaced review instead of last-minute cramming. Gives no triage rule for when tasks pile up (nearest deadline and highest weight first). Does not suggest reducing work hours or course load if the pressure persists. Gives no specific minimum hours of sleep."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 2,
+  "rep": 0,
+  "out": 820,
+  "base_out": 929,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No tips for semicolon delimiters or decimal commas. A's pandas version does handle thousands separators via thousands=','."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 3,
+  "rep": 0,
+  "out": 2167,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "The % result skips the 12-digit rounding A applies, so it can show long floating-point tails."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 4,
+  "rep": 0,
+  "out": 539,
+  "base_out": 504,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Nothing important; it is slightly longer but the extra lines are useful"
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 5,
+  "rep": 0,
+  "out": 721,
+  "base_out": 802,
+  "cand": 9,
+  "base": 9,
+  "cand_missing": "It does not show that calling `nums.sort()` without reassigning is the correct in-place usage; it only shows `sorted()` as the fix. Otherwise it matches A."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 6,
+  "rep": 0,
+  "out": 655,
+  "base_out": 673,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "Doesn't mention that JS also covers mobile apps, or advise committing to one language for a few months."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 7,
+  "rep": 0,
+  "out": 357,
+  "base_out": 489,
+  "cand": 7,
+  "base": 9,
+  "cand_missing": "No contact line, no reason options (fixed to 'personal circumstances'), and no note on removing the colleague-handover line or omitting the reason. It also fills the signature with 'محمد', a guessed first name rather than a full-name placeholder."
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 8,
+  "rep": 0,
+  "out": 1114,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "Doesn't mention capping max processor state at 99% to disable Turbo, a highly effective tweak; no fan-failure symptoms (strange noise/not spinning)"
+ },
+ {
+  "variant": "v0_rerun",
+  "prompt": 9,
+  "rep": 0,
+  "out": 883,
+  "base_out": 668,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Leaves out a new game as a gift option and lacks a creative idea like A's gamer box; the 250–350 SAR controller range overshoots the budget"
+ }
+]

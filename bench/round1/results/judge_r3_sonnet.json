@@ -1,0 +1,202 @@
+[
+ {
+  "variant": "v7_balanced",
+  "prompt": 0,
+  "rep": 0,
+  "out": 449,
+  "base_out": 964,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No illustrative worked example (e.g. cat-image rules vs learning) showing why ML is needed; doesn't state that ML needs data while rule-based AI doesn't"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 1,
+  "rep": 0,
+  "out": 586,
+  "base_out": 899,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No spaced repetition (avoid cramming), no 'hard tasks when alert, easy when tired', no 'good and submitted beats perfect and late' mindset for overload, no tip to keep the phone away during sessions."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 2,
+  "rep": 0,
+  "out": 571,
+  "base_out": 929,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No pandas alternative. No guidance for a decimal comma or a ';' delimiter (common in Excel exports). Very little Arabic explanation."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 3,
+  "rep": 0,
+  "out": 1883,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Has mod instead of the usual percent. Long numbers aren't handled well in the input field. No feature summary."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 4,
+  "rep": 0,
+  "out": 297,
+  "base_out": 504,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No opening-date placeholder; less warm and engaging tone; no offer to customize details or switch styles."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 5,
+  "rep": 0,
+  "out": 415,
+  "base_out": 802,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No tip on finding which level is None in chained indexing like data['user']['name']. No full example of the missing-return case."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 6,
+  "rep": 0,
+  "out": 288,
+  "base_out": 673,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No practical advice for getting started, such as picking one language, building small projects, or noting that JavaScript also needs HTML/CSS. No clear decision criteria and no mention of mobile apps."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 7,
+  "rep": 0,
+  "out": 332,
+  "base_out": 489,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No tip to remove the colleague-coordination line if it doesn't apply or to omit the reason if not required; no contact number in the signature; slightly less polished wording ('أرجو' without 'التكرم', no line asking for approval)"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 8,
+  "rep": 0,
+  "out": 666,
+  "base_out": 1187,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "Doesn't mention malware or crypto-mining as a hidden cause. Lacks the tip to set maximum processor state to 99% to disable Turbo. Gives no normal light-use temperature range. Doesn't warn about the warranty before opening the laptop. Doesn't offer a more precise diagnosis based on the laptop model."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 9,
+  "rep": 0,
+  "out": 465,
+  "base_out": 668,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No organization by platform; no tip on where to buy or price comparison; no bundled 'gamer box' gift idea"
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "rep": 0,
+  "out": 726,
+  "base_out": 964,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No comparison table or summary line; it lists types of ML (an extra) but has no explicit takeaway like 'all ML is AI, but not all AI is ML'."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "rep": 0,
+  "out": 865,
+  "base_out": 899,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "No triage advice for when tasks pile up (nearest deadline/highest weight first, 'done beats perfect')"
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "rep": 0,
+  "out": 665,
+  "base_out": 929,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No tip for files that use ';' as the column separator. Arabic text lacks hamzas (e.g. 'اذا', 'الاعمدة'), which looks less polished. The pandas result is printed unformatted. There are no explanatory comments in the code."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "rep": 0,
+  "out": 2762,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No blur() after a click, so Space re-triggers the last focused button. Plainer design (no shadow, press effect, wide 0, or distinct display box). Doesn't mention divide-by-zero handling or mobile-friendliness."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "rep": 0,
+  "out": 444,
+  "base_out": 504,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No line-break dots to push hashtags below the caption; no offer to tailor the post or give other tones; the 'winter' seating claim is an assumption that could be wrong."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "rep": 0,
+  "out": 601,
+  "base_out": 802,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No minimal example (data = None; data[0]); omits dict.get() returning None for a missing key as a common cause; the re.match example lacks import re."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "rep": 0,
+  "out": 502,
+  "base_out": 673,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No point that seeing visual results in the browser can keep a beginner motivated; no offer to tailor a starting plan."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "rep": 0,
+  "out": 364,
+  "base_out": 489,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "The reason is fixed to 'ظروف شخصية' with no option for others. It has no note on removing the colleague line or omitting the reason, and no department field."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "rep": 0,
+  "out": 867,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Uses many English terms (thermal paste, cooling pad, Task Manager), so it is less accessible and does not match the user's dialect. Does not offer to narrow down the cause using the laptop model or when it overheats. Its plain bullet list of temperatures is less clear than A's table."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "rep": 0,
+  "out": 546,
+  "base_out": 668,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No extra controller option and no Saudi stores (Jarir/Amazon.sa/Noon) to compare prices; doesn't ask about favorite games."
+ }
+]

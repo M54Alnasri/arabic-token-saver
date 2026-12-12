@@ -1,0 +1,7 @@
+v14_prose        avg_input=   25775 avg_output=  11518
+spent $9.10
+[sonnet] v10_followup     output  -21.7%  input   -1.1%  quality 9.00 vs 8.00
+[sonnet] v14_prose        output  -22.4%  input   -5.0%  quality 8.50 vs 7.50
+[sonnet] v9_code          output   -6.6%  input   +4.8%  quality 8.50 vs 7.00
+spent $10.03
+done

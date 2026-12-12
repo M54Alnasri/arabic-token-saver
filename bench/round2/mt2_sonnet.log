@@ -1,0 +1,8 @@
+v0_base          avg_input=   27122 avg_output=  14835
+v9_code          avg_input=   28421 avg_output=  13850
+v10_followup     avg_input=   26814 avg_output=  11614
+spent $1.90
+[sonnet] v10_followup     output  -21.7%  input   -1.1%  quality 8.50 vs 8.00
+[sonnet] v9_code          output   -6.6%  input   +4.8%  quality 9.00 vs 7.00
+spent $2.39
+done

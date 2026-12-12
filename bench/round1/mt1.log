@@ -1,0 +1,6 @@
+v0_base        n=2 avg_input=   17967 avg_output=   9510
+v3_concise     n=2 avg_input=   18117 avg_output=   8290
+v7_balanced    n=2 avg_input=   17238 avg_output=   6191
+spent so far $4.57
+v0_base        n=2 avg_input=   15498 avg_output=   7358
+spent so far $4.80

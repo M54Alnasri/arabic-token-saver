@@ -1,0 +1,146 @@
+[
+ {
+  "variant": "v18_neutral",
+  "prompt": 0,
+  "out": 1987,
+  "base_out": 1280,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Accurate and well organized, with good real-world examples (post-COVID demand, Ukraine war, hyperinflation, Gulf currency peg). It is somewhat long: the measurement and winners/losers sections go beyond the core question. It uses formal Arabic, while the user wrote in Gulf dialect. || Accurate and fuller: it explains why 'general' matters, gives real examples (Covid, the Ukraine war), covers CPI and who gains from inflation, explains the soft-landing trade-off, and adds a useful Gulf-specific note on the dollar peg. It uses formal Standard Arabic rather than the user's dialect. It is long, but the extra length is mostly substance rather than padding."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 1,
+  "out": 1452,
+  "base_out": 1838,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Clear, concise MSA plan with sensible recovery: 3 full-body days plus rest and walking, a warm-up, clear progression and safety notes. Minor issues: the wording 'الثبات تحت ثانيتين' is ambiguous, and it doesn't offer to tailor the plan to a goal. || Formal Arabic rather than the user's dialect. Exercise variety is slightly limited and there is no dedicated crunch-style ab work. Otherwise a well-structured three-day full-body plan suited to beginners, with clear sets×reps tables, sensible progression, accurate terminology and concise safety notes."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 2,
+  "out": 1211,
+  "base_out": 1259,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Accurate, concise and well organized, with fitting practical examples such as the Fajr prayer one. It never names the book's author. It also skips the 'temptation bundling' term and the systems-versus-goals quote, and gives slightly less detail on tools per law. || Very close in content. It has no short concluding summary and no title naming the book and author. Otherwise it is richer and more practical: the table explains how to apply each law in both directions, the examples suit an Arabic-speaking reader (praying Fajr, putting the book on the pillow), and it includes the habit contract."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 3,
+  "out": 1293,
+  "base_out": 1242,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Solid, well-ordered steps with no padding. Mixes Levantine (حكيت) and Gulf dialect. Omits defining roles in writing at the start of projects and regular update meetings with the manager. || Very close to A. Slightly stronger on direct-conversation tips (be specific, avoid generalizations) and on showing a detail only the real author knows. Mixes dialects a little ('حكيت'), and the opening summary is mildly repetitive."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 4,
+  "out": 615,
+  "base_out": 707,
+  "cand": 9.0,
+  "base": 7.0,
+  "issues": "Assumes the customer was not notified of the delay ('نتحمل كامل المسؤولية عن عدم إبلاغكم'), which may not fit every case. Otherwise concise and natural, and it closes with a practical tip on what to do if the order hasn't shipped. || Assumes the customer was not notified in time ('عدم إبلاغكم'), which may not apply. Pre-fills a specific 15% discount inside the placeholder. Otherwise concise, natural Arabic, takes clear responsibility, gives concrete shipping details, and adds a practical tip for the unshipped case."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 5,
+  "out": 1715,
+  "base_out": 1835,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Accurate overall: LCOE figures match recent IRENA data, the Al Shuaibah record of ~1.04 cents is correct, and it notes heat derating and land co-use. Written in Modern Standard Arabic although the user wrote in Gulf dialect, which is acceptable. It gives no practical recommendation for home use. || The closing claim that most countries combine both sources plus batteries is an overgeneralization. Uses formal Arabic rather than the user's dialect. Has more accurate figures and adds useful points like heat derating, the noon peak matching AC load, and offshore costs. No lifespan comparison."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 6,
+  "out": 2235,
+  "base_out": 2233,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Realistic family pace and good logistics (Topkapi closed Tuesday, compact Grand Bazaar visit, Kadikoy ferry with gulls, alternatives for cold weather). No specific times. Odd Arabic spelling of the Basilica Cistern (يرَبَطان سارنجي). Vialand/Isfanbul is mentioned but is not very useful in winter. Asks nothing about the children's ages. || Days 1 and 2 involve a lot of walking for young children. It is written in formal Arabic rather than the user's dialect. It doesn't ask for the children's ages to tailor the plan. Otherwise the route is logical and the details are accurate: Topkapı's Tuesday closure, mosque etiquette, the Isfanbul alternative, and the Kadıköy ferry with feeding the gulls."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 8,
+  "out": 1102,
+  "base_out": 1149,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Clean, natural Arabic and a tight structure with a nice closing line. Minor nit: 'سقايتها' is less common than 'سقيها'. The child-appropriate pacing and the turtle as a model of patience work well. || Very minor. The plot is conventional, and dialogue in guillemets may be slightly less familiar to children than dashes. Otherwise it is richer: the comic minute-counting moment, the turtle's wise line about walking slowly but always arriving, the rabbit resisting pulling the first leaf, and a lovely closing line."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 9,
+  "out": 1353,
+  "base_out": 1356,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Formal Arabic rather than the user's Gulf dialect, which feels less natural. Otherwise accurate and well organized. The medication-overuse threshold (10-15 days/month) is correct. Very minor: listing unexplained repeated vomiting as an emergency is a bit strict. || The emergency list leaves out seizures and fainting. Its formal standard Arabic is less natural for a user writing in Gulf dialect. Otherwise it is accurate and well organised, with a more precise painkiller-overuse threshold (10-15 days a month) and recurrent vomiting correctly treated as a red flag."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 10,
+  "out": 813,
+  "base_out": 941,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Minor: the WITH TIES tip needs PostgreSQL 13 or later and doesn't mention this. Otherwise correct, concise and lists its column assumptions clearly. The SQL Server date condition casts to a date. || The query is correct and the column assumptions are stated. It gives no date syntax for SQLite or Oracle. FETCH FIRST ... WITH TIES needs PostgreSQL 13 or later, which it does not mention. Otherwise it is concise and clear."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 11,
+  "out": 1445,
+  "base_out": 1760,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Works and stays concise. Splitting on whitespace counts standalone punctuation or symbols (such as '—' or '|') as words. It does not explain pinning the extension to the toolbar. || "
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 12,
+  "out": 1776,
+  "base_out": 2069,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Camera-relative movement and accurate notes, including the Unity 6 Input System error. Setup steps are thin for a beginner: no guidance on creating the player object or the Capsule Collider conflict. Relies on CharacterController.isGrounded, which can be unreliable; it only mentions a CheckSphere fix and does not implement it. || Concise and correct, with camera-relative movement and a no-camera fallback. Its notes are accurate and useful: InvalidOperationException in Unity 6, isGrounded on slopes, no physics interaction. It doesn't mention removing the CapsuleCollider when adding the script to a Capsule. Relying only on controller.isGrounded can be unreliable in some cases, though the answer points this out."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 14,
+  "out": 1303,
+  "base_out": 2175,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Concise and correct with no real bugs: multi-stage build, non-root node user, healthcheck with service_healthy, volume, .dockerignore and clear notes. Its weaknesses: no example app or /health endpoint, and no TypeScript build stage (only explained in the notes). The 'Build stage' comment is inaccurate, since that stage only installs dependencies. || Concise and correct, with clear Arabic. It has no sample app or code for connecting to the database, though the user didn't explicitly ask for one. The build stage for TypeScript is described but not written out. COPY runs without --chown, which is harmless here."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 15,
+  "out": 1165,
+  "base_out": 1458,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "All tests pass and cover the 0/100 boundaries, just-out-of-range values and TypeError. The rounding test (result == round(result, 2)) is weak because it never checks an expected value. Also, the rounding cases in the parametrize list carry no comments explaining them. Good notes on negative prices and Decimal. || All tests are correct (including 8.74125→8.74 and 6.6667→6.67). It is concise and covers the boundaries and TypeError. Coverage is slightly lower: it has no test with a decimal percentage and doesn't mention the empty ValueError message. The notes about using pytest.approx and the boundaries only repeat what the code already shows."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 17,
+  "out": 306,
+  "base_out": 326,
+  "cand": 9.0,
+  "base": 6.0,
+  "issues": "Minor: doesn't note that the generator and NumPy alternatives return a generator or array rather than a list, which can change downstream behavior. Explanation is concise and correct, in natural Arabic. || Correct, concise, in natural Arabic, and covers the generator and NumPy options. Minor points: the claim that x*x is faster than x**2 is right for ints but is a small micro-optimization, and it doesn't mention that the NumPy result is an ndarray, not a list."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 18,
+  "out": 6073,
+  "base_out": 7334,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Solid and correct. Fixed-timestep physics, one-way platforms, coyote time, jump buffering and a variable jump height. Every coin is reachable. The game is fairly minimal: a single screen with no camera, gaps, lives or moving elements. It is keyboard-only, which the answer states openly. Short explanation in natural Arabic. || Content is thin: a single screen with no camera, no losing condition (no gaps or lives) and only 8 coins, so it's very easy. Platforms are one-way, but there's no way to drop down through them. The variable jump decays very quickly. Its strengths are a fixed timestep, coyote time, jump buffering, reliable collision, clean code and honestly stated limitations."
+ }
+]

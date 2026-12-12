@@ -1,0 +1,62 @@
+{
+  "en": {
+    "tokens": 45,
+    "chars": 168,
+    "chars_per_token": 3.73
+  },
+  "ar_msa": {
+    "tokens": 96,
+    "chars": 143,
+    "chars_per_token": 1.49
+  },
+  "ar_msa_no_shadda": {
+    "tokens": 95,
+    "chars": 142,
+    "chars_per_token": 1.49
+  },
+  "ar_tashkeel": {
+    "tokens": 226,
+    "chars": 241,
+    "chars_per_token": 1.07
+  },
+  "ar_tech_en": {
+    "tokens": 69,
+    "chars": 115,
+    "chars_per_token": 1.67
+  },
+  "ar_gulf": {
+    "tokens": 85,
+    "chars": 126,
+    "chars_per_token": 1.48
+  },
+  "ar_tatweel": {
+    "tokens": 101,
+    "chars": 154,
+    "chars_per_token": 1.52
+  },
+  "ar_short": {
+    "tokens": 48,
+    "chars": 70,
+    "chars_per_token": 1.46
+  },
+  "en_short": {
+    "tokens": 30,
+    "chars": 89,
+    "chars_per_token": 2.97
+  },
+  "num_en": {
+    "tokens": 22,
+    "chars": 34,
+    "chars_per_token": 1.55
+  },
+  "num_ar": {
+    "tokens": 45,
+    "chars": 32,
+    "chars_per_token": 0.71
+  },
+  "num_mix": {
+    "tokens": 23,
+    "chars": 32,
+    "chars_per_token": 1.39
+  }
+}

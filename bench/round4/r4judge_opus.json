@@ -1,0 +1,407 @@
+[
+ {
+  "variant": "v22_minimal",
+  "prompt": 0,
+  "out": 692,
+  "base_out": 561,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and well organized, with good coverage of API types and key concepts. It omits the common Arabic term 'واجهة برمجة التطبيقات'. The fetch() example sits a bit loosely under 'Library API'. Tanween is unwritten throughout (طلبا، انتشارا), which reads slightly less polished. || Accurate and well organized: definition, example, API types and key concepts (Endpoint, API Key, Rate limit). It is a bit more than a terse question needs. Listing WebSocket and Library API as 'types' is loose, and it drops the tanween alif (شيئا، طلبا), a minor stylistic issue."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 1,
+  "out": 321,
+  "base_out": 413,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Concise and accurate, and it fits the 'باختصار' request. It explains the hash linkage clearly. Minor: 'شفاف' is presented as universal, but private blockchains aren't publicly visible. || Concise and explains the hash linking well, but has no simple analogy for a beginner. 'الكل يقدر يشوف' overgeneralizes, since private blockchains are not visible to everyone."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 3,
+  "out": 675,
+  "base_out": 721,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Spelling error: 'أأمن' should be 'أكثر أمانًا'. Doesn't explain resolving conflicts during a rebase (rebase --continue). Doesn't mention fetching origin before rebasing. || Correct and well organized, with pros and cons, `pull.rebase` and `--force-with-lease`. It does not explain how to resolve conflicts during a rebase (`--continue`/`--abort`). Setting `pull.rebase` globally is advised without noting it changes `pull` behavior in every repository."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 6,
+  "out": 920,
+  "base_out": 984,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No significant issues. The useRef guard is offered as a workaround and correctly labeled as such. Very slightly dense but clear. || Accurate and slightly more complete: it covers fetch with real deps, a listener, a timer, and a useRef escape hatch with the right caveat. Minor Arabic issues: 'غالبا' and 'أصلا' lack tanween/hamza. It is a bit longer but not padded."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 7,
+  "out": 115,
+  "base_out": 145,
+  "cand": 8.0,
+  "base": 6.5,
+  "issues": "A well-known programmer joke, adapted cleanly into natural Gulf dialect with a clear punchline. Some users may miss the logic if they don't know programming. || A classic programmer joke, told clearly and correctly in natural dialect. Its humor depends on knowing a little programming logic, so it may not land with everyone."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 8,
+  "out": 3791,
+  "base_out": 4188,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Strong seasonality insight, but the timing is too late. Local stock is ordered in January and the Ramadan collection launches in the first week of February, which is days before Ramadan starts (Feb 8) given the slow supplier. The 10% saved reserve for Ramadan makes the budget split awkward. Formal Arabic is fine but less close to the user's dialect. || Puts the local stock order in January even though the supplier is already slow, which risks missing Ramadan on Feb 8; A rightly says to order this week. Holds the ad reserve for Ramadan's first two weeks, though abaya buying peaks before Ramadan and before Eid. The 1.5-2.5% conversion target is arbitrary. Strengths: it correctly explains the drop as partly seasonal, since the first six months included last Ramadan and Eid, and it adds a sensible pre-shipping size confirmation and diagnostics."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 9,
+  "out": 1197,
+  "base_out": 1419,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Diagnosis is correct and the fixed code matches B's. It correctly points out that the visible error most likely comes from the null coupon. It doesn't say that an empty array `[]` gives NaN rather than an error. It has no test examples, so the user can't quickly check the fix. Minor: `Number(x)||0` quietly hides bad data, though it does offer a throw alternative. || Nearly identical correct code and it covers all the bugs. Good point that the error the user sees is probably the null coupon, not the empty cart. The throw-instead-of-ignore option is a nice touch. No example calls to show it working, and the default parameters add almost nothing. Same small gaps: null cart items and negative percent values."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 10,
+  "out": 2865,
+  "base_out": 3803,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Accurate and concise: the weighted-score math (89.2) is correct, and the advice to retake the Tahsili test is practical and missing from B. It answers in formal Arabic rather than the user's Saudi dialect. It gives no structured decision tool for weighing factors personally beyond the regret table. || Leans toward formal Arabic rather than the user's dialect. The regret table is a little one-sided in favour of computer science. Otherwise it is very organized and concise, correctly calculates 89.2, points out Tahsili as the weak spot and recommends retaking it, and ends with a clear timeline of steps."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 11,
+  "out": 1953,
+  "base_out": 2297,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Solid and concise, but a few points are arbitrary or loose. The '50+ developers' threshold for microservices has no basis. The Amazon Prime Video case was a single monitoring service, so it doesn't fully match the general claim made from it. Pagination and the PHP/OPcache upgrade are not mentioned. || The 'reports' connection is used but never defined in config. The '50+ developers' threshold is an arbitrary figure. The Prime Video case is slightly overgeneralized: it was one service, not a full company reversal. Otherwise it is practical and more complete, with gh-ost, buffer pool tuning, code examples and a concrete PoC to persuade management."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 12,
+  "out": 1911,
+  "base_out": 1033,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Authentic pearl-diving terms (الفطام، السيب، النوخذة) add realism, but الفطام and دانة go unexplained for middle-school readers. No hamza or tanween marks (بعيدا، إلي), and a little dialect in the dialogue (يا بو سالم). The fear moment is shorter than in B, though the closing nod to the country's unknown future fits the pre-oil setting well. || Slightly over 300 words. Tanween alif marks are omitted in several words (بعيدا، أخيرا، طويلا). The terms 'دانة' and 'الفطام' are not explained for middle-school readers, though 'السيب' is. The rescue is a bit quicker and less tense than A's. Otherwise culturally authentic (نوخذة، سيب، opening oysters in the evening), with a realistic sequence and a subtle hopeful nod to the country's future."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 13,
+  "out": 882,
+  "base_out": 1291,
+  "cand": 7.0,
+  "base": 9.0,
+  "issues": "Solid and concise with a good balance of apology and clarification. However, it mixes casual dialect (بكرة، حاب، نحتاج تكون) into a formal email, and lacks the tanween on شكرا/تماما. It also offers no fallback such as a phased delivery if time runs short, and its note to the user is thin. || Dropped tanween/hamza in several words (شكرا، تماما، مبنيا، تحديثا). Mixes casual dialect (بكرة، سوا، لو حاب) into an otherwise formal email. No fallback such as delivering launch-critical items first. Revision rounds aren't capped. Advice section is thin. Still a solid, concise reply that leaves out nothing essential."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 14,
+  "out": 1737,
+  "base_out": 2153,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Totals and the identified problem areas (restaurants and shopping) are correct. Food's 2,100 to 2,000 drop is lumped under 'about constant: 0', which is slightly inaccurate. In the plan table the difference column sums to −2,290 from November, but the total row says 'saving 2,080' (that figure is versus salary), which is confusing. The plan has no margin above the 2,000 target, so it's barely achievable. || Accurate and concise, with a useful tip to delete saved cards. The total row's difference column shows 'توفير 2,080', which is savings vs salary, while the column measures change vs November (actually 2,290), so the label is inconsistent. It lists food as 0 change when it was −100. The plan leaves only an 80-riyal margin above the 2,000 target, too thin to absorb any slip. It does not cut fuel."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 15,
+  "out": 3930,
+  "base_out": 4128,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Solid and focused. Dropping all ads and selling only a supporter pack, cosmetic decor and story chapters fits an offline game, but it may be too restrictive for a free game. The MVP scope (6 drinks, 5 regular customers) is somewhat ambitious for 3 months. It suggests only Ink, without checking how well it works with RTLTMPro. The Arabic reads well, though it is a little terse in places. || Minor Arabic errors: 'تظهر ملخص' should be 'يظهر', and 'الحل الفردي' should be 'العمل الفردي'. Six drinks and 5 customers is slightly ambitious. Otherwise it is consistent and practical: it notes that ads conflict with offline play, starts testing early, adds saveVersion and the Input System, and keeps a reserve week."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 16,
+  "out": 833,
+  "base_out": 1496,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Correct and concise, and covers all four combinations plus HTTP. The math definition f(f(x))=f(x) and the 'repeated calls give the same state' sense are mixed without saying they differ. No practical non-idempotent example from real systems, such as a balance or payment. || Concise and accurate. It organizes the examples directly into the four combinations and makes a useful point that HTTP methods are not pure. Weaknesses are minor: missing tanween/hamza marks (دائما، رياضيا) and no practical example such as Idempotency Keys."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 17,
+  "out": 254,
+  "base_out": 856,
+  "cand": 5.0,
+  "base": 8.0,
+  "issues": "The second regex claims to restrict to carrier prefixes, but 5[0-9][0-9]{7} is identical to the first pattern, so the claim is wrong and misleading. It also doesn't accept the 966 prefix without a plus sign. || The 'restricted to operator prefixes' regex `5[0-9][0-9]{7}` is identical to the first one and restricts nothing. It contradicts its own description (it accepts 51/52), which misleads the user. No usage examples or explanation."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 18,
+  "out": 3539,
+  "base_out": 4362,
+  "cand": 6.5,
+  "base": 8.0,
+  "issues": "The normal-map samplers lack repeat_enable. In Godot 4, uniform samplers may not repeat by default, so tiling the UV can break the surface detail. There is no Fresnel, and the waves are a single simple sin/cos. It doesn't say that the depth and refraction effects only appear when objects sit under the water, or that screen/depth textures depend on the renderer. The 2D version only distorts the sprite's own texture, so it doesn't work as a water overlay. || The normal-map samplers lack an explicit `repeat_enable`, so tiling may break depending on the default. It uses mesh UVs instead of world space, so tiling depends on plane size. It has no Fresnel and a simpler wave. The 2D version only distorts the sprite's own texture. Its strengths are the clear per-part explanation and the WorldEnvironment/Sky tip."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 19,
+  "out": 456,
+  "base_out": 862,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and concise, but it gives no numbers for the densities, and the reason the watermelon is less dense than water is only briefly explained. || Concise, correct and covers the essentials, including the experiment. It gives no figures. It stresses air pockets in the flesh more than the water and sugar content. Tanween is missing in a few words (قليلا، نسبيا، تقريبا), a minor spelling point."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 20,
+  "out": 421,
+  "base_out": 799,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Correct and concise, and it handles the trim-vs-skip ambiguity. It doesn't explain -preset or cover vertical video. || Concise and correct, and it handles both interpretations clearly. It omits the vertical-video case. Writing 'تلقائيا' without tanween is a very minor issue."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 21,
+  "out": 1269,
+  "base_out": 1588,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Accurate and concise, and the clearer PACELC explanation is a plus. The bank example is slightly awkward: the brother withdraws 'with the same card' a minute later, which isn't a simultaneous conflict. The CA claim with PostgreSQL is a simplification. It lacks a practical rule for choosing between CP and AP. || Precise and concise, with an accurate bank example. It names eventual consistency and adds etcd/ZooKeeper, and it explains that CA only holds on a non-distributed server. Its PACELC explanation is more precise. It lacks a short decision rule summarising when to choose CP or AP. Some Arabic words omit the hamza (e.g. غالبا/حاليا without tanween)."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 22,
+  "out": 683,
+  "base_out": 1137,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Correct and concise, and it covers the essentials: package setup, middleware order, credentials, frontend settings and a manual alternative. It doesn't explain the root cause. It misses common pitfalls like a trailing slash or localhost vs 127.0.0.1, and it offers no dev-proxy alternative. || Doesn't explain why the error happens. Slightly misleading comment implying an Authorization header needs credentials: true; a Bearer header doesn't. Omits the localhost/127.0.0.1 and trailing-slash pitfalls and the dev proxy option. Otherwise concise and correct, and the array for multiple origins is a clean solution."
+ },
+ {
+  "variant": "v22_minimal",
+  "prompt": 23,
+  "out": 807,
+  "base_out": 875,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Clean, accurate, natural MSA with a fitting restaurant analogy, a clear loan/interest/repayment breakdown and a usable one-line summary. Missing tanween on words like حلاً and أيضاً is minor. Gives no concrete advice on how to manage the debt. || The alternative 'الديون التقنية' adds little. Some tanween is omitted ('حلا'، 'وقتا'), which is minor. It is consistent, natural and concise. The restaurant analogy suits a manager, the note on why teams request refactoring time is practical, and the closing one-line summary is easy to remember."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 0,
+  "out": 683,
+  "base_out": 561,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and well organized. The sections on API types and related concepts may be more than a vague one-word question needs. The example uses a real domain (api.weather.com) with a made-up path, where an example.com address would be safer. Calling WebSocket an 'API type' is loose. The closing clarifying question is good. || Accurate and well organized. Adds useful types (REST, GraphQL, WebSocket) and concepts (endpoint, API key, rate limit) without much padding, though some is more than an ambiguous query needs. The example uses a real-looking domain (api.weather.com) with a made-up path. The closing clarification is more generic and does not reference the user's project."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 1,
+  "out": 397,
+  "base_out": 413,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No real issues. It is concise, consistently Saudi dialect, and fits the 'باختصار' request. It briefly explains hashing, and its ledger analogy is short but clear. || Concise and accurate: it explains the hash link and why changing an old block breaks the chain. It has no everyday example to make the idea concrete for a complete beginner."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 2,
+  "out": 530,
+  "base_out": 688,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Accurate and concise, and it adds the 1/λ⁴ detail. It mixes formal Arabic with dialect headings, which reads slightly unevenly. || Concise and accurate, and it explains the λ⁴ relationship; the switch between Modern Standard Arabic and colloquial Arabic is slightly uneven."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 3,
+  "out": 612,
+  "base_out": 721,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Concise and accurate. It covers hash rewriting, rebase -i, the golden rule and --force-with-lease. It doesn't explain how to resolve conflicts during a rebase. || Doesn't show how to resolve conflicts during a rebase (rebase --continue). Otherwise accurate and concise, and it mentions changed hashes and --force-with-lease."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 4,
+  "out": 522,
+  "base_out": 610,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, and it usefully lists other causes of fatigue (iron, thyroid). It never states the bottom line for adults (7–9 hours), and the table has no units. || Accurate and concise, and it lists more medical causes of persistent tiredness (iron deficiency, thyroid). It doesn't state the adult answer outright, so the reader has to find it in the table. Age groups are labeled only with numbers, which is slightly less clear."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 5,
+  "out": 280,
+  "base_out": 522,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Concise and well-chosen names, each with a useful explanation of the vibe it suits. Clean Arabic. It could have offered a few more options, but it asks a fitting follow-up question. || Fewer options, but each name is clear, well explained and natural Arabic. Minor: no grouping by style, though the closing follow-up question covers this."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 6,
+  "out": 614,
+  "base_out": 984,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Correct and complete with concise cleanup examples. Minor gap: it doesn't say how to fix unstable object or function dependencies (useMemo/useCallback). || Concise and correct, with all the essentials plus code showing how to remove StrictMode. It doesn't suggest a fix (useMemo/useCallback) for the unstable-dependency case."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 7,
+  "out": 67,
+  "base_out": 145,
+  "cand": 6.5,
+  "base": 6.5,
+  "issues": "Short and coherent, with a punchline that fits the stingy character. The Gulf dialect is natural. It is only mildly funny. || The joke is coherent and fits the stingy theme, but the punchline is weaker and less surprising. It is concise and uses natural dialect."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 8,
+  "out": 4352,
+  "base_out": 4188,
+  "cand": 8.5,
+  "base": 7.0,
+  "issues": "Assumes the user is female without any cue. Some targets are vague (e.g. 'a noticeable rise' in conversion). The diagnostic step depends on data the user may not be able to read easily. Its timeline (mid-December to mid-March) correctly covers Ramadan and Eid, and it is concise and practical. || The KPI table has no current baselines, and the ROAS target is generic. The tracking message 'وصل للسعودية' assumes a Saudi shipping route. Apart from that, it is strong: the timeline covers Ramadan and Eid, there is a clear diagnostic step, the budget reallocation stays within 4000, and the sizing and delivery fixes are concrete."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 9,
+  "out": 1327,
+  "base_out": 1419,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Correct and concise, but there are no usage examples. Assuming the fixed-discount type is named 'fixed' means fixed coupons with any other type name are silently ignored, although it does state this assumption. || Clear diagnosis and a slightly more defensive fix (item?.price; unknown coupon types ignored, with the assumption stated). Point 7 is factually wrong: in the original code price*qty always coerces strings to numbers, so string concatenation cannot occur. No example tests are included. Ignoring unknown coupon types could silently drop a discount if the user's type name differs from 'fixed'."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 10,
+  "out": 2476,
+  "base_out": 3803,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "The weighted-average calculation (89.2) is correct, and the tip that 5 extra Tahsili points add about 2 to the weighted average is useful. It is clear and concise. It is less structured than requested, with no decision-making tool such as a matrix. The comparison table generalizes a bit (medicine 'almost guaranteed'). || It has no tool for weighing priorities, such as a decision matrix, and its structure is less explicit about separating the concerns. It also flatly says 'medicine is not your choice, it is your parents' choice', which is somewhat presumptive. Its strengths are a correct 89.2% calculation, a practical tip on retaking the Tahsili with an accurate estimate of its effect, a useful comparison table of the two paths, and an extra test (reading about biology for a week). It is concise and its dialect is natural."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 11,
+  "out": 2156,
+  "base_out": 2297,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Clear and concise, with sound advice. However, it omits a very common cause of slowness in Laravel: aggregating data in PHP collections instead of in MySQL. The diagnosis step also does not separate time spent in the database from time spent in PHP. Partitioning is recommended without its caveats, such as foreign keys not being supported with MySQL partitioning. || Equally sound and slightly tighter. It adds EXPLAIN ANALYZE, the modular-monolith rule that modules don't touch each other's tables, Shopify/GitHub as evidence for management, and a Strangler Fig path if splitting is ever needed. It never says outright to move aggregation from PHP into SQL, though summary tables partly cover this. It omits pagination. The 'under one second' claim for summary tables is stated a bit confidently."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 12,
+  "out": 2060,
+  "base_out": 1033,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Nothing in the text explicitly places the story before oil. The narrator counting to 100 is a long time for a breath-hold dive. The ending lacks a strong closing image. || Strong cultural detail (nokhada, saib, stone, the diving songs), but the fear is resolved simply by the men pulling the rope. Finding the pearl right after the scare feels a bit convenient, and the closing hope is slightly less vivid. The language is sound and the length is right."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 13,
+  "out": 968,
+  "base_out": 1291,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Formal and consistent MSA. The draft makes risky promises: the full team dedicated to this project, daily updates and edits within 24 hours. It offers no practical ways to speed things up, such as phased delivery or a single approver on the client side. It apologizes generally for 'any worry caused by the delay', which partly takes on blame for the delay itself. || Polished, consistent formal Arabic with a sound structure. However, \"خصصنا فريق العمل لمشروعكم بالكامل\" and daily updates may overpromise, especially for a freelancer. It lacks a fallback plan such as phased delivery of the launch-critical items if time runs short. The note about moving the content-delay paragraph to a call is useful, but the answer is slightly less actionable overall than A."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 14,
+  "out": 1570,
+  "base_out": 2153,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "All figures check out (totals 9,820/11,170/12,210, 96% of the increase from restaurants and shopping, target 9,800). The comparison table has an awkward row: rent and food share one row with empty cells. The plan cuts restaurants but does not raise the home-food budget, which is less realistic. || All numbers are correct, and it is more concise while covering everything needed. It adds useful practical tips (delivery apps, saved bank cards). Minor issues: an awkward table row ('الإيجار والأكل ثابتة تقريباً' with empty cells), and the plan does not address the food/restaurants trade-off."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 15,
+  "out": 2770,
+  "base_out": 4128,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Tight, practical, and in a natural dialect that matches the user's message. The plan is realistic and has checkpoints. Weaknesses: the Google Play closed-testing requirement is vague (it gives no tester count or duration), it omits Restore Purchases, and the remark about local receipt validation needs more explanation. || Spelling errors: 'يأثر/تأثر' instead of 'يؤثر/تؤثر'. Ties each minigame to one drink, so they are less reusable. The claim that Yarn 'supports Arabic' is loose. Omits Restore Purchases and the exact Google Play tester count. Strengths: dialect suits the user, a strong architecture tip, economy balancing, and early playtest checkpoints."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 16,
+  "out": 1231,
+  "base_out": 1496,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and concise. It clearly covers all four combinations with suitable JS and HTTP examples and explains why each property matters. A GET row or a summary table would have been a nice addition. || Concise and well organized around the four cases, with HTTP examples and practical use cases. It could note that a GET or DELETE may return a different response on repeat calls even though the server state stays the same."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 17,
+  "out": 485,
+  "base_out": 856,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Concise and correct. The main regex is accurate, and the stricter operator-prefix variant [0345-9] is correctly written. Stripping spaces and dashes before matching is a practical solution. Minor gap: no Python example and no tip on storing numbers in one standard format. || Concise, and the main regex is correct. It sensibly suggests stripping spaces and dashes before matching. Its 'more precise' version (5[0345-9]) leaves out 51 and 52 even though 051 is a real prefix in use (e.g., Salam). That version can wrongly reject valid numbers, and calling it more precise is misleading."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 18,
+  "out": 3699,
+  "base_out": 4362,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "No refraction effect. Wave displacement does not update normals. Correctly reconstructs depth for Godot 4.3+ and gives the right NDC fix for Compatibility and older versions. Clean, concise Arabic. || It has no refraction or screen-texture distortion, so the water looks flatter, and there is no 2D option. Fresnel is simply added to the color. On the plus side, the code is correct, it sets ALPHA for transparency, and it helpfully notes the NDC difference for versions before 4.3 and for Compatibility."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 19,
+  "out": 634,
+  "base_out": 862,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Correct and concise, and the colloquial tone matches the user's dialect. The physics is slightly imprecise: a floating watermelon displaces water equal to its own weight, not more; only full submersion would push out more. It also says grapes sink 'no matter how small' they are, which needlessly implies size matters. || Concise, and its dialect matches the user's. One sentence is imprecise: a floating object displaces water equal to its own weight, not more. Calling the density rule 'Archimedes' principle' is loose. The sugar version of the experiment is stated too confidently, since it needs a very large amount of sugar."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 20,
+  "out": 477,
+  "base_out": 799,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No real issues. The commands are correct, it addresses both readings of 'cut' (keep the first 30s or drop them), and it is concise. It omits a note about vertical videos. || Correct and concise, and covers both meanings. Leaves out the vertical-video note and the explanation of the preset and audio options, but neither is essential."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 21,
+  "out": 1510,
+  "base_out": 1588,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, with clear Arabic. It states up front that P is not optional and that C and A can coexist when there is no partition. Its only weakness is that the CP case does not say whether the Riyadh branch also rejects the withdrawal. || Slightly more precise: it defines consistency as reading the latest write and notes C+A are possible without a partition. The table of real systems is good. It has no everyday CP example like flight booking, and the 'زوجته لديها صلاحية' detail is a minor aside."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 22,
+  "out": 807,
+  "base_out": 1137,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Correct and tight. It misses the frontend side of credentials (fetch credentials:'include' / axios withCredentials). The proxy is only mentioned, with no config. The manual version omits Access-Control-Allow-Credentials even though credentials were discussed above. || Doesn't explain why the error happens. Omits the frontend side of credentials (fetch credentials:'include' / axios withCredentials). Mentions the proxy option but gives no config example. Otherwise correct, concise and well written, and its array syntax for multiple origins is simpler than A's callback."
+ },
+ {
+  "variant": "v23_minimal_q",
+  "prompt": 23,
+  "out": 621,
+  "base_out": 875,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Accurate and well structured. Uses clear Standard Arabic and the loan analogy fits a manager. It's a bit dry: there's no everyday example beyond the loan. || Concise, accurate and in consistent formal Arabic. It covers costs, when the debt is acceptable, when it becomes dangerous, and a recommendation for management. It has no vivid real-world example beyond the loan, and the 'interest' list is brief."
+ }
+]

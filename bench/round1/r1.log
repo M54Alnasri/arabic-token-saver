@@ -1,0 +1,8 @@
+v0_base        n= 10 avg_output=    924  avg_chars=  1577
+v1_rules       n= 10 avg_output=    661  avg_chars=  1049
+v2_style       n= 10 avg_output=    867  avg_chars=  1452
+v3_concise     n= 10 avg_output=    768  avg_chars=  1279
+v4_combined    n= 10 avg_output=    563  avg_chars=   930
+spent so far $0.60
+v0_base        n= 10 avg_output=    751  avg_chars=  1772
+spent so far $0.71

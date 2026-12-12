@@ -1,0 +1,8 @@
+v0_base          n= 20 avg_output=   1868
+v18_neutral      n= 20 avg_output=   1418
+spent $11.65
+[haiku] v18_neutral      all      n=18 tokens  -22.1%  quality  7.22 vs  7.53  diff -0.31
+[haiku] v18_neutral      general  n= 9 tokens  -26.3%  quality  7.28 vs  7.56  diff -0.28
+[haiku] v18_neutral      coding   n= 9 tokens  -19.5%  quality  7.17 vs  7.50  diff -0.33
+spent $15.59
+done

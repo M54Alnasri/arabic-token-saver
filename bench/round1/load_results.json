@@ -1,0 +1,34 @@
+[
+  {
+    "step": "full setup (default)",
+    "context_tokens": 48514
+  },
+  {
+    "step": "no MCP servers",
+    "context_tokens": 34930
+  },
+  {
+    "step": "no skills/commands",
+    "context_tokens": 43968
+  },
+  {
+    "step": "no MCP + no skills",
+    "context_tokens": 30500
+  },
+  {
+    "step": "+ no user settings",
+    "context_tokens": 28568
+  },
+  {
+    "step": "+ no built-in tools (core prompt only)",
+    "context_tokens": 3748
+  },
+  {
+    "step": "tools limited to Write,Read,Edit (tool search off)",
+    "context_tokens": 175620
+  },
+  {
+    "step": "tools limited, no MCP",
+    "context_tokens": 5422
+  }
+]

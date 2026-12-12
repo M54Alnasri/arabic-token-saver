@@ -1,0 +1,68 @@
+[
+ {
+  "variant": "v9_code",
+  "convo": 0,
+  "out": 11643,
+  "base_out": 16646,
+  "in": 27699,
+  "base_in": 30066,
+  "cand": 9,
+  "base": 8,
+  "issues": "The final program is correct and every change was a simple single-block replacement. Minor nit: `touch` is not cleared after `pointerup`, which is harmless."
+ },
+ {
+  "variant": "v9_code",
+  "convo": 1,
+  "out": 16058,
+  "base_out": 13024,
+  "in": 29143,
+  "base_in": 24179,
+  "cand": 8,
+  "base": 6,
+  "issues": "The full file for categories made the hardest change easy to apply, and it migrates old tasks to 'شخصي'. The search and RTL changes are small, correct patches that fit the full file. The RTL step goes further than A: it replaces the prompt with an Arabic `<dialog>` and adds an Arabic validation message. The count and 'clear completed' ignore the search query; this is stated, but some users may not expect it. Task text has no `dir='auto'` and digits are not Arabic, both minor."
+ },
+ {
+  "variant": "v10_followup",
+  "convo": 0,
+  "out": 11924,
+  "base_out": 16646,
+  "in": 28322,
+  "base_in": 30066,
+  "cand": 9,
+  "base": 8,
+  "issues": "All features work, and each change was one easy edit (for example, replacing the whole schedule() function for the speed request). Minor issues: Arabic text lacks hamzas, and pressing the reverse arrow while on the ready screen starts the game moving right. Otherwise clean."
+ },
+ {
+  "variant": "v10_followup",
+  "convo": 1,
+  "out": 11305,
+  "base_out": 13024,
+  "in": 25306,
+  "base_in": 24179,
+  "cand": 9,
+  "base": 8,
+  "issues": "Instructions like 'replace from button(\"تعديل\" to just before button(\"حذف\"' and 'replace li.append(check, text,' are partial-line edits that are easy to get wrong. The order of the search box and category select is unclear, since both go 'after </nav>'. The counter still uses Western digits. Old tasks silently become 'شخصي', which is a reasonable default. Otherwise the code works: it replaces prompt with a proper Arabic dialog and Arabizes the validation message."
+ },
+ {
+  "variant": "v14_prose",
+  "convo": 0,
+  "out": 12578,
+  "base_out": 16646,
+  "in": 28308,
+  "base_in": 30066,
+  "cand": 8,
+  "base": 8,
+  "issues": "All four requests end in a working game. The theme step is slightly confusing: it first says 'modify these values', then says to append the lines before </style>. Appending works because the later rules override the earlier ones. Pressing an opposite-direction key in the ready state starts the game without turning, which is minor."
+ },
+ {
+  "variant": "v14_prose",
+  "convo": 1,
+  "out": 10457,
+  "base_out": 13024,
+  "in": 23242,
+  "base_in": 24179,
+  "cand": 9,
+  "base": 7,
+  "issues": "Every feature works. The last turn replaces prompt() with an Arabic <dialog> that handles Escape and Enter correctly, and adds an Arabic message for the empty field. Applying it means finding the multi-line edit-button block (the one that calls prompt) and replacing it, which is slightly fiddly but clearly described. The task counter uses Western digits rather than Arabic-Indic ones, which is minor. Category values are the Arabic labels themselves, which is acceptable."
+ }
+]

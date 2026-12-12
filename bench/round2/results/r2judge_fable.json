@@ -1,0 +1,209 @@
+[
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "out": 4244,
+  "base_out": 7438,
+  "cand": 8,
+  "base": 9,
+  "issues": "Correct and complete for the request, but simpler. The header isn't sticky and there is no download CTA section. All pricing buttons point to '#'. The nav disappears on mobile with no replacement and this isn't mentioned. Small bug: on mobile the featured plan's transform is set to none, but its hover rule still scales it to 1.04, so it jumps on hover/tap. There is no hero visual."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "out": 3474,
+  "base_out": 3467,
+  "cand": 8,
+  "base": 9,
+  "issues": "All requested features work: localStorage with try/catch, textContent rendering, toggling via the change event, and a `finished` guard that prevents double commits on blur. Real UX bug: while a task is being edited, clicking delete, edit or a checkbox on any task triggers blur on mousedown, which calls render() and replaces the DOM. The click then lands on a detached element, so the user has to click again. There are also no visible save/cancel buttons, and blur auto-saving can be surprising."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "out": 3955,
+  "base_out": 4814,
+  "cand": 8,
+  "base": 9,
+  "issues": "Also correct and more compact: the same correct collision logic, input queue, touch swipe, restart in any state, and a game-over/win overlay. A bit plainer: no best score, no keyboard restart, and the overlay has no hint pointing to the restart button. Same minor nits: no pause, and the game auto-starts on load."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "out": 2180,
+  "base_out": 2392,
+  "cand": 8,
+  "base": 8,
+  "issues": "The curl.exe examples use '{\\\"...\\\"}' escaping. This works in Windows PowerShell 5.1, but PowerShell 7.3+ passes the backslashes literally, so the JSON is invalid. The 'لم اشغل الكود' note is honest but adds nothing for the user. Error messages are in English for an Arabic user. Otherwise it is correct: init_db() runs at import so `flask run` works, there is a JSON 404 handler, a status-code table, validation and parameterized SQL. No pagination or auth, which it acknowledges."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "out": 341,
+  "base_out": 588,
+  "cand": 9,
+  "base": 9,
+  "issues": "Correct and complete. It is concise, covers both causes, and uses the functional updater directly. The final bullet about not mutating count directly is a useful addition. Nothing is missing."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "out": 2782,
+  "base_out": 2923,
+  "cand": 8,
+  "base": 8,
+  "issues": "Snippets have no file names or imports after main.dart; this works if everything goes in one file, but that isn't said. setState in the catch block has no mounted check (minor). The welcome text can show 'null' if the user has no email. Positives: the password is not trimmed, the default message shows the error code, and the extra notes (re-run flutterfire configure, Google sign-in needs SHA-1) are useful."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "out": 3651,
+  "base_out": 3416,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs found. The minimax with alpha-beta is correct because each root move is searched with a full window, so the random tie-breaking only chooses among truly equal moves. Busy and timer handling is sound. Minor: changing the 'computer starts' checkbox only takes effect after pressing New Game. Extras (computer-first option, score counter, varied moves) add value."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "out": 874,
+  "base_out": 1191,
+  "cand": 8,
+  "base": 7,
+  "issues": "Works and handles lazy-loaded images via data-src. Index prefixes prevent overwriting files. When a name has no extension it guesses one from Content-Type, but this gives odd ones like '.svg+xml'. Skips srcset, CSS backgrounds and <picture>/<source> images, though the notes say so honestly. Filenames are not sanitized or length-limited, and percent-encoded names (%20) are kept as-is. Gives only brief usage guidance."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "out": 1065,
+  "base_out": 1246,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real errors; the scaling column oversimplifies a little since SQL can also scale horizontally. Concise. The Firestore cost warning and the note on JSON columns in PostgreSQL are useful additions."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "out": 3247,
+  "base_out": 4166,
+  "cand": 8,
+  "base": 9,
+  "issues": "The code is correct and covers everything requested: add/delete, total, pie chart by category, and localStorage persistence. Missing: no warning that Vite's default index.css (body flex/centering) will distort the layout. No currency is shown. crypto.randomUUID needs a secure context; localhost is fine. A category no longer in CATEGORIES gets indexOf=-1, so its slice has an undefined color. The chart has no empty-state message."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 10,
+  "out": 4609,
+  "base_out": 5881,
+  "cand": 8,
+  "base": 8,
+  "issues": "Works and is complete with better UX: the password error appears only on blur, while the meter updates as you type. It also advises bcrypt/argon2 hashing and shows a fetch example. Minor issues: the symbol regex counts spaces and Arabic letters as symbols. Requiring all 5 rules is strict (adjustable). No explanation of how the code works, just short notes."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 11,
+  "out": 3503,
+  "base_out": 3603,
+  "cand": 8,
+  "base": 9,
+  "issues": "No real bugs, and the logic is equivalent to A's. The cards are divs, so they can't be reached or flipped with the keyboard. The fixed 80px card size is less flexible than A's responsive width. The closing bullet list partly repeats what the code already shows, though it is short."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 0,
+  "out": 4416,
+  "base_out": 7438,
+  "cand": 8,
+  "base": 8,
+  "issues": "Covers every requested section: header, features, pricing and footer. The page is correct, RTL is handled well, there are no external dependencies, and the notes are short and useful. Minor issues: pricing cards are not equal height, so the buttons don't line up. The header's 'حمّل التطبيق' button points to #pricing, which is slightly odd. The nav disappears on mobile, but the answer says so."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 1,
+  "out": 2496,
+  "base_out": 3467,
+  "cand": 8,
+  "base": 8,
+  "issues": "No real bugs; all requested features work, with XSS-safe textContent and array validation in load(). Minor: deleting the item being edited leaves a stale editingId (harmless). Toggling or deleting another item while editing re-renders and discards the unsaved edit text. No confirmation before delete."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 2,
+  "out": 2794,
+  "base_out": 4814,
+  "cand": 8,
+  "base": 9,
+  "issues": "No real bugs found: logic is correct and food placement over free cells is more robust. Minor UX gaps: game over appears only as text below the canvas, with no overlay and no keyboard restart. English code comments for an Arabic user."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 3,
+  "out": 2016,
+  "base_out": 2392,
+  "cand": 8,
+  "base": 7,
+  "issues": "Code is nearly identical and correct, and it sets ensure_ascii=False so Arabic stays readable. The PowerShell example correctly sends UTF-8 bytes, and it states the Flask >=2.2 requirement. It has fewer examples, with no PUT or DELETE demo and no route table. Delete returns 200 with a message instead of 204, which is fine. init_db has the same __main__-only limitation as A."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 4,
+  "out": 223,
+  "base_out": 588,
+  "cand": 9,
+  "base": 8,
+  "issues": "Correct and complete. It covers both causes and gives a working fix that uses the functional update directly. Concise with no padding. The explanation is terse, but enough for a beginner."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 5,
+  "out": 3229,
+  "base_out": 2923,
+  "cand": 9,
+  "base": 8,
+  "issues": "Missing the Android minSdkVersion 23 note, which many users will hit at build time. Email validation is minimal (it only checks for '@'). RTL is forced through a Directionality wrapper rather than locale or localization setup, which works but isn't ideal. Otherwise it is solid: correct, runnable in a single file, with form validation, a login/sign-up toggle, the password left untrimmed, more error codes covered, and LTR email and password fields."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 6,
+  "out": 2949,
+  "base_out": 3416,
+  "cand": 8,
+  "base": 9,
+  "issues": "Minimax is correct and the game works. The AI responds instantly with no 'thinking' feedback. After the AI moves, the status stays 'دورك (X)' and is never refreshed. X and O share one color, so they are harder to tell apart. Minor polish gaps only."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 7,
+  "out": 907,
+  "base_out": 1191,
+  "cand": 8,
+  "base": 7,
+  "issues": "If a lazy-loaded image has a data: placeholder in src, the real data-src is never checked, so the image is skipped. srcset/picture sources are ignored. Images without an extension always get .jpg, even when they are PNG or WebP. No Content-Type check, so an HTML error page can be saved as an image. The explanation is minimal, though the limitations are listed."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 8,
+  "out": 987,
+  "base_out": 1246,
+  "cand": 8,
+  "base": 8,
+  "issues": "Accurate, concise and well targeted at mobile (local SQLite/Room/Core Data, Firestore vs Supabase). It never mentions ACID by name. The claim that migrating away from SQL is easier is stated without explanation. 'Vertical scaling usually' for SQL is a slight oversimplification."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 9,
+  "out": 2119,
+  "base_out": 4166,
+  "cand": 7,
+  "base": 8,
+  "issues": "Works correctly and is concise. The pie chart is only shown when data exists, and storage is handled through localStorage with a safe parse. There is no date or currency, and the tooltip shows raw numbers. It doesn't warn that Vite's default index.css can break the layout (body flex/centering). Cell fill can be undefined if stored data holds a category not in CATEGORIES (minor). The list has no empty state."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 10,
+  "out": 5132,
+  "base_out": 5881,
+  "cand": 9,
+  "base": 8,
+  "issues": "No real bugs found. Email check is format-only, and the answer says so. Minor: the password field only shows errors after blur, which is acceptable. The form resets after success."
+ }
+]

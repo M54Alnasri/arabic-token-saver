@@ -1,0 +1,4 @@
+bench/runs/
+bench/__pycache__/
+bench/ledger.jsonl
+bench/*.log

@@ -1,0 +1,202 @@
+[
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "rep": 0,
+  "out": 809,
+  "base_out": 1511,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "B has no comparison table. It uses English terms (Supervised, spam) without Arabic equivalents, and it lacks A's concrete Siri example of AI and ML working together."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "rep": 0,
+  "out": 839,
+  "base_out": 1321,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "No week-long time audit to find wasted hours, no advice to learn to say no, and no suggestion to team up with classmates to share notes."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "rep": 0,
+  "out": 484,
+  "base_out": 1218,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No check that the column exists and no FileNotFoundError handling. It also has no sample file showing the expected output. The pandas version prints nan with no explanation if there are no valid values."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "rep": 0,
+  "out": 2210,
+  "base_out": 3421,
+  "cand": 7,
+  "base": 9,
+  "cand_missing": "No line showing the previous number and pending operator, so the user can't see which operation is selected. The % button does modulo (a % b) instead of percentage, which will surprise users. The error message is in English instead of Arabic. Floating-point rounding is handled, but there is no history or extra feedback."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "rep": 0,
+  "out": 489,
+  "base_out": 747,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No opening-date placeholder, no engagement call to action (e.g., mention/share), and no short story or reel version. 'خل أول كوب علينا' implies a free first cup, which conflicts with the discount offer. Minor typo: 'أرسمية'."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "rep": 0,
+  "out": 682,
+  "base_out": 980,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "No fix code for the missing-return case, only a mention of adding `return`. The JSON null case has no example, and it skips common sources like `fetchone()` and `soup.find()`."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "rep": 0,
+  "out": 497,
+  "base_out": 945,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Python's downside for beginners (no browser, slower visual feedback); closing advice to just start building small projects; offer to tailor a learning plan"
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "rep": 0,
+  "out": 379,
+  "base_out": 636,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No return-to-work date, no department in the signature, and no usage notes (e.g., the option to just write 'لظروف خاصة'). Its bulleted list feels slightly less formal than A's prose."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "rep": 0,
+  "out": 949,
+  "base_out": 1586,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No warning to hold the fan still while blowing compressed air and to power off the laptop first. Less organized (no easy-to-advanced grouping) and less explanation of each cause. Does not mention thermal throttling or warmth on the keyboard as warning signs."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "rep": 0,
+  "out": 550,
+  "base_out": 1044,
+  "cand": 6,
+  "base": 8,
+  "cand_missing": "Heavy English mixing instead of the user's Saudi dialect. DualSense price may be understated, since it often exceeds 300 SAR. No gamer merch or figurine ideas, no in-game currency option, and no offer to narrow down by platform and favorite games."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 0,
+  "rep": 0,
+  "out": 636,
+  "base_out": 1511,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No comparison table or concrete before/after example of how ML learns from data (e.g., spam rules versus examples); a real-world application example such as a voice assistant combining AI and ML is also missing. Some English terms are left untranslated (Supervised/Unsupervised)."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 1,
+  "rep": 0,
+  "out": 743,
+  "base_out": 1321,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No time audit to find wasted hours; doesn't say to schedule fixed commitments first; no nightly top-3 daily plan; no advice on saying no or exercise"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 2,
+  "rep": 0,
+  "out": 476,
+  "base_out": 1218,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No sample CSV or expected output, no 'pip install pandas', no utf-8-sig tip for Excel-exported files, no friendly handling of a missing file, and an empty file crashes because fieldnames is None"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 3,
+  "rep": 0,
+  "out": 2493,
+  "base_out": 3421,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "Chained ops after divide-by-zero carry 'خطأ' into the next calculation, giving NaN. toFixed(10) rounds very small results such as 1e-11 down to 0. The feature notes are short and skip operation chaining and the no-eval safety point."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 4,
+  "rep": 0,
+  "out": 339,
+  "base_out": 747,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No engagement call to action (e.g., mention/share your first cup), no short Story/Reels version, and no offer to tailor the post to the café's name, style or offers."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 5,
+  "rep": 0,
+  "out": 629,
+  "base_out": 980,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No nested JSON/API case with a `.get(...) or {}` fix. Doesn't show using `nums.sort()` without assignment. Code comments are in English."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 6,
+  "rep": 0,
+  "out": 597,
+  "base_out": 945,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "Mobile apps via React Native and the comparison table; slightly less structured explanation of Python's clearer error messages"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 7,
+  "rep": 0,
+  "out": 403,
+  "base_out": 636,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "No brief usage notes, such as sending the request early or leaving out the reason (minor)."
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 8,
+  "rep": 0,
+  "out": 881,
+  "base_out": 1586,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No warning to power off before cleaning; no danger signs (shutdowns, throttling); fixes not ordered from easy to advanced"
+ },
+ {
+  "variant": "v7_balanced",
+  "prompt": 9,
+  "rep": 0,
+  "out": 722,
+  "base_out": 1044,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "B lacks A's friendly opener and its closing offer to narrow picks by device and games. Some of B's prices are optimistic: the Razer DeathAdder V3 often exceeds 300 SAR. B also skips in-game currency (V-Bucks/CP) and doesn't flag that a new PS5 controller is over budget."
+ }
+]

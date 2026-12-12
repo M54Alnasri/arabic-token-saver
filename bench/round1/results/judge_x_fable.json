@@ -1,0 +1,102 @@
+[
+ {
+  "variant": "v8_gentle",
+  "prompt": 0,
+  "rep": 0,
+  "out": 755,
+  "base_out": 923,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "Doesn't say what the programmer does in ML (prepares data, picks the algorithm) or list non-learning AI methods (logic, search). The 'data only' claim and placing generative AI as the last nested circle are slight oversimplifications."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 1,
+  "rep": 0,
+  "out": 894,
+  "base_out": 1173,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Arabic spelling errors throughout (missing hamzas, e.g. اسبوعيا, اول, اعلى). No offer to build a schedule from the user's details, and little explanation of why each tip helps."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 2,
+  "rep": 0,
+  "out": 399,
+  "base_out": 793,
+  "cand": 7,
+  "base": 9,
+  "cand_missing": "The stdlib version silently swallows KeyError, so a wrong column name prints 'no valid prices' instead of saying the column is missing and listing the available columns. Neither version handles thousands separators like 1,250.50 (pandas coerce turns them into NaN). It also doesn't report which values were skipped."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 3,
+  "rep": 0,
+  "out": 3918,
+  "base_out": 4870,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No ± sign-change button and no history line showing the pending operation. Typing a digit after % appends to the result instead of starting a new number."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 4,
+  "rep": 0,
+  "out": 432,
+  "base_out": 669,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "Flatter, less engaging copy with no memorable hook or closing line; missing hamzas/spelling (يوميا، الى، لاول، اذا); less vivid Saudi-dialect warmth"
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 5,
+  "rep": 0,
+  "out": 723,
+  "base_out": 960,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "Has no full code example for the nested API/JSON case and doesn't mention extend; shows dict access (x[\"key\"]) only briefly."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 6,
+  "rep": 0,
+  "out": 618,
+  "base_out": 816,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Lacks B's advice to commit to one language for a few months without switching, and the closing offer to suggest a learning path; uses English language names in an Arabic answer"
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 7,
+  "rep": 0,
+  "out": 385,
+  "base_out": 629,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No return-to-work date, no department line, and no follow-up offer to finalize the email with the user's details."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 8,
+  "rep": 0,
+  "out": 678,
+  "base_out": 1342,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "Most fixes are named but not explained: it gives no path to the 'Maximum processor state' setting and does not say the throttle costs a little performance. It does not warn to hold the fan while blowing air on it. It does not say that dust is the most common cause. It also uses an Arabic-English mix that is a little less clear for a general Arabic-speaking user."
+ },
+ {
+  "variant": "v8_gentle",
+  "prompt": 9,
+  "rep": 0,
+  "out": 777,
+  "base_out": 857,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No warning that a PS5 controller may exceed the budget. No Saudi stores (Jarir, eXtra, Amazon.sa) for comparing prices. Doesn't ask the brother's age."
+ }
+]

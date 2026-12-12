@@ -1,0 +1,402 @@
+[
+ {
+  "variant": "v1_rules",
+  "prompt": 0,
+  "rep": 0,
+  "out": 466,
+  "base_out": 964,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Lacks a worked example contrasting hand-written rules with learning, such as recognizing cat images. That contrast helps a beginner grasp the core difference. B is concise and complete otherwise."
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 1,
+  "rep": 0,
+  "out": 685,
+  "base_out": 899,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No 'good and submitted beats perfect and late' mindset; less clarity on finding real free time after fixed commitments; 3 tasks daily may be hard to sustain"
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 2,
+  "rep": 0,
+  "out": 496,
+  "base_out": 929,
+  "cand": 7,
+  "base": 9,
+  "cand_missing": "No pandas alternative. No guidance for decimal commas or a ; delimiter. Error and output messages are in English instead of Arabic, and there is no note on how many rows were skipped."
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 3,
+  "rep": 0,
+  "out": 2298,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No percent key. Fixed 300px width that is not responsive. Backspace on a negative result leaves '-', which then becomes Error. Error message is in English instead of Arabic."
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 4,
+  "rep": 0,
+  "out": 382,
+  "base_out": 504,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No offer to customize the post with the café's details or to rewrite it in another tone. The winter reference ties the post to one season, so it may not fit if published at another time."
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 5,
+  "rep": 0,
+  "out": 439,
+  "base_out": 802,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "Doesn't show the `sorted()` alternative to in-place `sort()`. Doesn't mention `dict.get()` returning None or debugging chained indexing like `data['a']['b']` one level at a time. Uses formal Arabic, not the user's Gulf dialect."
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 6,
+  "rep": 0,
+  "out": 279,
+  "base_out": 673,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "Doesn't mention that JavaScript also requires learning HTML/CSS. Gives no guidance for a learner who hasn't chosen a goal yet. Lacks practical advice to stick with one language and build small projects."
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 7,
+  "rep": 0,
+  "out": 392,
+  "base_out": 489,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No contact number in the signature, no example reasons (personal/family) and no note that the reason can be left out."
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 8,
+  "rep": 0,
+  "out": 694,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No light-use temperature range, no warning about the warranty before opening the device, no offer to tailor advice by laptop model, and less explanation (e.g., why 99% lowers heat by disabling Turbo)"
+ },
+ {
+  "variant": "v1_rules",
+  "prompt": 9,
+  "rep": 0,
+  "out": 478,
+  "base_out": 668,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No suggestions are grouped by platform. It omits a new game and an extra controller as gift ideas, and doesn't say where to buy or compare prices."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 0,
+  "rep": 0,
+  "out": 813,
+  "base_out": 964,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No side-by-side example showing hand-written rules versus learning from data (B's cat-image example), which is the core of the difference. The arrow-based hierarchy is also less clear in right-to-left text than B's tree diagram."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 1,
+  "rep": 0,
+  "out": 879,
+  "base_out": 899,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "لا يقدم خطة لما تتراكم المهام (الأولوية للأقرب موعداً والأعلى درجة، ومبدأ المسلَّم أفضل من المتأخر)، ولا يذكر طلب المرونة من الأساتذة أو تقليل ساعات العمل."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 2,
+  "rep": 0,
+  "out": 806,
+  "base_out": 929,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "No tip for ';'-delimited files (delimiter/sep) or for decimal-comma numbers like 12,5; no explanatory comments in the code"
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 3,
+  "rep": 0,
+  "out": 2152,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Fixed 320px width that is not adaptive for small screens. No :active press feedback. Clicked buttons are not blurred, so keyboard focus is less tidy."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 4,
+  "rep": 0,
+  "out": 550,
+  "base_out": 504,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "The 'شتا الرياض' line assumes winter, so the post won't fit if published in another season. The '[00]' hours placeholder is slightly clunky. The location line omits 'الرياض'."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 5,
+  "rep": 0,
+  "out": 717,
+  "base_out": 802,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No minimal `None[0]` example. Doesn't mention `dict.get()` returning None for a missing key. No general advice that when None is a legitimate value you should check for it before use (the `is not None` check only appears in the regex case)."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 6,
+  "rep": 0,
+  "out": 616,
+  "base_out": 673,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No explicit advice to stick with one language for a few months or to avoid only watching tutorials. It mixes in English terms (terminal, backend, frontend) that may be less clear to a pure beginner."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 7,
+  "rep": 0,
+  "out": 446,
+  "base_out": 489,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "Has no contact number in the signature. Minor polish gaps (ابتداء instead of ابتداءً, شاكرا without tanween)."
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 8,
+  "rep": 0,
+  "out": 1010,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "Lacks the effective tip of setting maximum processor state to 99% to disable Turbo and lower heat noticeably; doesn't suggest disabling startup programs; uses many English terms and English menu paths, which is less convenient for some Arabic-speaking users"
+ },
+ {
+  "variant": "v2_style",
+  "prompt": 9,
+  "rep": 0,
+  "out": 685,
+  "base_out": 668,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Doesn't say where to buy in Saudi Arabia (Jarir, Amazon.sa, Noon) or ask which games he likes"
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 0,
+  "rep": 0,
+  "out": 773,
+  "base_out": 964,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No comparison table or explicit closing summary (every ML is AI, not the reverse); spam example is reused instead of a fresh contrast example"
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 1,
+  "rep": 0,
+  "out": 832,
+  "base_out": 899,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No advice for when tasks pile up (handle nearest deadline and highest weight first; 'good and submitted beats excellent and late'). More formal tone than the user's colloquial question."
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 2,
+  "rep": 0,
+  "out": 622,
+  "base_out": 929,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No tip for ';' delimiters. The pandas version omits utf-8-sig and leaves output unformatted. Uses top-level script code instead of a reusable function (minor)."
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 3,
+  "rep": 0,
+  "out": 1965,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Fixed 320px width, so not responsive on narrow phones. Buttons aren't blurred after clicking, so a focused button can still be triggered by Space. No visual press feedback (:active)."
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 4,
+  "rep": 0,
+  "out": 382,
+  "base_out": 504,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No offer to fill in the café details or write other tones; the winter line assumes when it opens"
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 5,
+  "rep": 0,
+  "out": 633,
+  "base_out": 802,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No tip for nested access like data['user']['name'] (print each level), no minimal None[0] example, and no in-place nums.sort() as a correct option."
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 6,
+  "rep": 0,
+  "out": 429,
+  "base_out": 673,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No advice for users with no clear goal (B suggests Python by default), no tip to stick with one language for months, no offer to tailor a plan"
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 7,
+  "rep": 0,
+  "out": 390,
+  "base_out": 489,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No option to choose a family reason or to drop the reason entirely; it fixes 'personal reasons'. It also lacks department and contact-number placeholders, and writes '3' as a digit instead of spelling out 'ثلاثة' for formal style."
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 8,
+  "rep": 0,
+  "out": 928,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "Doesn't mention capping max processor state at 99% to disable Turbo, a simple and very effective way to lower heat; doesn't ask for laptop model or usage to give a more precise diagnosis"
+ },
+ {
+  "variant": "v3_concise",
+  "prompt": 9,
+  "rep": 0,
+  "out": 727,
+  "base_out": 668,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "No official PlayStation or Xbox controller option; its controller picks (8BitDo, GameSir) mostly don't work on PS. Less clear grouping of ideas by platform."
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 0,
+  "rep": 0,
+  "out": 484,
+  "base_out": 964,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Lacks B's explicit example of non-learning AI (rule-based chess), the data-dependency comparison row, and the closing takeaway 'all ML is AI but not all AI is ML'"
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 1,
+  "rep": 0,
+  "out": 615,
+  "base_out": 899,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Lacks B's advice for when tasks pile up (accept 'good and on time' over 'perfect and late'), specific example of booking a concrete task slot, and recorded lectures during commute; Arabic text is missing hamzas."
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 2,
+  "rep": 0,
+  "out": 243,
+  "base_out": 929,
+  "cand": 6,
+  "base": 9,
+  "cand_missing": "Silently drops comma-formatted prices like 1,200, which can skew the average. No check for a missing column or an all-empty result. No pure-Python option without pandas. No note on ';' delimiters or decimal commas."
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 3,
+  "rep": 0,
+  "out": 1731,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No 'خطأ' in Arabic (shows English 'Error'); % result not rounded (floating-point artifacts); doesn't account for button focus after a click; less responsive and polished design"
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 4,
+  "rep": 0,
+  "out": 341,
+  "base_out": 504,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No opening date field. No offer to customize or try another tone. The winter references assume the posting season."
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 5,
+  "rep": 0,
+  "out": 482,
+  "base_out": 802,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No bare `None[0]` demo and no worked examples of the missing-`return` or `re.search` causes. No tip for chained subscripts like `data[\"user\"][\"name\"]` (check each level). Wrong and right code are mixed in one block with no inline comments."
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 6,
+  "rep": 0,
+  "out": 226,
+  "base_out": 673,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Does not mention that JavaScript gives instant visual results in the browser (a motivating factor for beginners), nor that it requires learning HTML/CSS; no offer of a next step or study plan."
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 7,
+  "rep": 0,
+  "out": 336,
+  "base_out": 489,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "No contact number in the signature. No alternative reasons (e.g. family circumstances). No note on removing the colleague line or leaving the reason out when it isn't required."
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 8,
+  "rep": 0,
+  "out": 656,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Arabic without proper hamzas/spelling (اعدادات، اطفاء); no explanation that the 99% cap disables Turbo; no offer to tailor by laptop model"
+ },
+ {
+  "variant": "v4_combined",
+  "prompt": 9,
+  "rep": 0,
+  "out": 517,
+  "base_out": 668,
+  "cand": 7,
+  "base": 8,
+  "cand_missing": "Has no charging dock, no themed gamer gift box, no Saudi stores to compare prices (Jarir/Amazon/Noon), and doesn't ask about his device or favorite games. Suggests a game as a gift only for Switch."
+ }
+]

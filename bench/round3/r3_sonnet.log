@@ -1,0 +1,16 @@
+v0_base          n= 20 avg_output=   1280
+v8_hamza         n= 20 avg_output=    982
+v14_prose        n= 20 avg_output=    882
+v16_unified      n= 20 avg_output=   1051
+spent $1.16
+[sonnet] v14_prose        all      n=19 tokens  -31.8%  quality  7.58 vs  8.42  diff -0.84
+[sonnet] v14_prose        general  n= 9 tokens  -33.3%  quality  7.33 vs  8.28  diff -0.94
+[sonnet] v14_prose        coding   n=10 tokens  -30.9%  quality  7.80 vs  8.55  diff -0.75
+[sonnet] v16_unified      all      n=19 tokens  -20.0%  quality  7.89 vs  8.21  diff -0.32
+[sonnet] v16_unified      general  n=10 tokens  -22.9%  quality  7.80 vs  8.15  diff -0.35
+[sonnet] v16_unified      coding   n= 9 tokens  -17.4%  quality  8.00 vs  8.28  diff -0.28
+[sonnet] v8_hamza         all      n=19 tokens  -24.7%  quality  7.74 vs  8.21  diff -0.47
+[sonnet] v8_hamza         general  n= 9 tokens  -17.2%  quality  7.61 vs  7.94  diff -0.33
+[sonnet] v8_hamza         coding   n=10 tokens  -29.4%  quality  7.85 vs  8.45  diff -0.60
+spent $5.36
+done

@@ -1,0 +1,202 @@
+[
+ {
+  "variant": "v5_wrap",
+  "prompt": 0,
+  "rep": 0,
+  "out": 1080,
+  "base_out": 964,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Has no intuitive step-by-step analogy like A's cat-image example, and is less approachable for a beginner. It leaves terms like Supervised, Unsupervised and Reinforcement in English without Arabic equivalents, and its AI ⊃ ML ⊃ DL notation is less clear than A's tree diagram."
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 1,
+  "rep": 0,
+  "out": 1192,
+  "base_out": 899,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "No triage rule for when tasks pile up (nearest deadline and highest grade first; 'good and submitted beats perfect and late'); English terms mixed in (Pomodoro, active recall, spaced repetition)"
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 2,
+  "rep": 0,
+  "out": 1764,
+  "base_out": 929,
+  "cand": 7,
+  "base": 9,
+  "cand_missing": "Over-engineered for a simple request: argparse, a CLI and multiple exception types make it longer and harder for a beginner to adapt. It also has no short introduction, and it skips A's direct tip to just change the filename and column inside the code."
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 3,
+  "rep": 0,
+  "out": 3898,
+  "base_out": 2128,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "Longer and more complex than a 'simple' calculator needs; unused .zero CSS class; Object.hasOwn requires a modern browser"
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 4,
+  "rep": 0,
+  "out": 972,
+  "base_out": 504,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Less focused than B: the three variants and the tips section add some length the user didn't ask for, though the variants are useful options."
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 5,
+  "rep": 0,
+  "out": 771,
+  "base_out": 802,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "No clear minimal example of the error itself (data = None; data[0]). The re.search example is described without code, and the fix for sort() shows only sorted() without the in-place nums.sort() alternative. Slightly denser and less step-by-step for a beginner."
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 6,
+  "rep": 0,
+  "out": 787,
+  "base_out": 673,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Lacks B's quick comparison table; somewhat denser and slightly more technical (==/===, this, venv) for a beginner"
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 7,
+  "rep": 0,
+  "out": 597,
+  "base_out": 489,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Writes the number as a digit (3) instead of the more formal ثلاثة in the body. Slightly longer, with tips the user did not strictly need."
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 8,
+  "rep": 0,
+  "out": 1449,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "Heavier use of English terms and settings names than A, with no Arabic UI labels for Arabic-language Windows; less Gulf-dialect matching than A; a bit longer, though most of the extra content is useful"
+ },
+ {
+  "variant": "v5_wrap",
+  "prompt": 9,
+  "rep": 0,
+  "out": 982,
+  "base_out": 668,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "Doesn't ask which games he likes; the long list is a bit dense to scan"
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 0,
+  "rep": 0,
+  "out": 936,
+  "base_out": 964,
+  "cand": 8,
+  "base": 9,
+  "cand_missing": "No concrete side-by-side example contrasting hand-written rules vs. learning from data (B's cat-image example); no one-line closing summary"
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 1,
+  "rep": 0,
+  "out": 1166,
+  "base_out": 899,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "The 'done and on time beats perfect and late' principle; otherwise nothing important. Slightly longer and denser, with some English jargon (Pomodoro, Active recall) that may be less accessible"
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 2,
+  "rep": 0,
+  "out": 1588,
+  "base_out": 929,
+  "cand": 7,
+  "base": 9,
+  "cand_missing": "A is over-engineered for a simple request. It relies on argparse and currency/Arabic-digit parsing, so it only works from the command line. It has no simple editable version that runs directly from an IDE."
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 3,
+  "rep": 0,
+  "out": 3661,
+  "base_out": 2128,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "Longer and more complex than a 'simple' calculator needs; defines an unused .wide class"
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 4,
+  "rep": 0,
+  "out": 659,
+  "base_out": 504,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No closing offer to tailor the post with the user's details or rewrite it in another tone; tips and short version add some length."
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 5,
+  "rep": 0,
+  "out": 823,
+  "base_out": 802,
+  "cand": 9,
+  "base": 8,
+  "cand_missing": "Fewer worked examples: no code snippet for the regex no-match case or for a function that forgot its return."
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 6,
+  "rep": 0,
+  "out": 775,
+  "base_out": 673,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "No comparison table or clear 'choose X if' structure; a bit denser for a beginner"
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 7,
+  "rep": 0,
+  "out": 644,
+  "base_out": 489,
+  "cand": 8,
+  "base": 8,
+  "cand_missing": "Uses the numeral '3' where formal Arabic would write out 'ثلاثة'. Its four bullet notes, though useful, are less concise than A's single note."
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 8,
+  "rep": 0,
+  "out": 1180,
+  "base_out": 1187,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "Does not explain the performance trade-off of capping the CPU at 99%. Has minor spelling errors (e.g. «تأثر») and is denser and less smooth to read."
+ },
+ {
+  "variant": "v6_dialect",
+  "prompt": 9,
+  "rep": 0,
+  "out": 943,
+  "base_out": 668,
+  "cand": 8,
+  "base": 7,
+  "cand_missing": "Slightly longer and denser; Switch 'game 200-300' price range is a bit high for some titles; otherwise covers everything A has"
+ }
+]

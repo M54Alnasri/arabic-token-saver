@@ -1,0 +1,22 @@
+{
+  "en": {
+    "tokens": 45,
+    "chars": 168,
+    "chars_per_token": 3.73
+  },
+  "ar_msa": {
+    "tokens": 96,
+    "chars": 143,
+    "chars_per_token": 1.49
+  },
+  "ar_tashkeel": {
+    "tokens": 226,
+    "chars": 241,
+    "chars_per_token": 1.07
+  },
+  "num_ar": {
+    "tokens": 45,
+    "chars": 32,
+    "chars_per_token": 0.71
+  }
+}

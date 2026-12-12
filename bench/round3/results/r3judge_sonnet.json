@@ -1,0 +1,839 @@
+[
+ {
+  "variant": "v8_hamza",
+  "prompt": 0,
+  "out": 1042,
+  "base_out": 1208,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Dense and accurate. Covers causes, a bread example, CPI measurement, policy tools, and who gets hurt. Spelling error 'يغلى' (should be 'يغلو'), repeated several times. Mixes formal Arabic and dialect somewhat. The causes are listed briefly with little explanation of the chain of events. || Complete and accurate: it covers CPI, gives a simplified bread example, includes hyperinflation (Zimbabwe), and says who is affected. The register mixes formal Arabic and dialect. It is dense, with many headings and lists, and has a minor spelling slip ('تضخما' without tanween)."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 1,
+  "out": 930,
+  "base_out": 1124,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Most exercise names are in English only (Squat, Bird dog, Dead bug, Superman, Step jacks), which is less accessible for an Arabic-speaking beginner. The progression's '2 to 3 rounds' in weeks 1-2 conflicts slightly with the fixed '3 rounds'. Otherwise solid: three distinct strength days, low-impact cardio and clear safety notes. || Most exercise names are in English (Squat, Bird dog, Step jacks, Shadow boxing), which may confuse an Arabic-speaking beginner and weakens the language quality. Its content is richer, with three varied strength days and more cardio options. The table format is dense and may be harder to read."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 3,
+  "out": 770,
+  "base_out": 928,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Concise and complete, and it covers the case where the manager benefits or ignores the problem (HR or moving to another team). Some tanween alifs lack hamza (مثلا، مرئيا). Its in-the-moment correction example is cut short. || More concise and slightly more complete: agreeing in writing on who does what, not sharing unfinished ideas, adding details only the real author would know, and the case of a complicit manager. Minor spelling issues: tanween is dropped in مرئيا and مثلا. The style is a bit dry and list-heavy."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 4,
+  "out": 359,
+  "base_out": 558,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Strong content: it takes responsibility, explains the corrective action and offers cancellation with a full refund. The Arabic is slightly less polished because the tanween diacritics are missing (أسبوعا، إزعاجا، تعويضا، شكرا). The tone is somewhat direct. || Concise, takes clear responsibility, mentions the corrective action, and offers cancellation with a full refund. Tone is slightly dry: it lacks an opening greeting and uses a curt 'مع التحية'. No short version for quick messaging channels."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 5,
+  "out": 954,
+  "base_out": 1085,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Mixes English units (kWh, $/kW) into Arabic text, and some words lack hamza and tanween (قليلا، نهارا). Its note on conversion efficiency is compressed. It does not mention the extra cost of storage or the grid. It does include useful Saudi-specific details (Dumat al-Jandal, tracking systems). || Accurate and slightly more useful in practice. Adds Saudi/Gulf specifics (higher solar capacity factor with tracking, Dumat al-Jandal wind) and points on maintenance and timing. Mixes English terms and units into the Arabic ($/kW, LCOE, PV, Betz, kWh), which hurts readability. Minor spelling slips such as missing tanween ('قليلا', 'نهارا')."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 6,
+  "out": 1117,
+  "base_out": 1286,
+  "cand": 6.5,
+  "base": 8.0,
+  "issues": "Assumes a December trip without asking. Day 1 is crowded (Hagia Sophia, Blue Mosque, Cistern and Topkapi), though it offers Gülhane as an alternative. Isfanbul, an outdoor theme park, is a risky main pick for winter even with the aquarium backup. Many place names are left in Latin script, which is less readable for an Arabic user. It doesn't ask the children's ages or the budget. Closure days are correct. || Gives a full day to Isfanbul even though it's December, when many outdoor rides may be closed or affected by the weather, and Miniaturk is also outdoors. Day 1 is packed for children (Hagia Sophia, the mosque, the cistern and Topkapı). Many place names are left in Latin script, which is harder for an Arabic reader. Strengths: it states the December weather explicitly, the closing days are correct, and the stroller advice is good."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 7,
+  "out": 776,
+  "base_out": 949,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "The street example is unclear: 'with a kasra before r' does not describe the usual Arab mistake, which is adding a vowel before the s ('إستريت'). The style is terse and list-heavy, and the Arabic reads less smoothly. Otherwise it is accurate and useful, with IPA, ELSA and the r sound. || The street example is muddled: Arabic speakers typically add a vowel before s (إستريت) or between s and t, not before r. Missing tanween marks (يوميا، غالبا) and colloquial wording (صح). Its extra content is valuable: IPA, r, schwa and ELSA."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 8,
+  "out": 779,
+  "base_out": 1159,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Clean, coherent story in correct Arabic with a clear moral. It is somewhat bare for children, with little description and repetition, and the impatience is shown only briefly. The title 'شجرة الجزر' is inaccurate because carrots do not grow on trees. Some tanween and hamza marks are missing (كثيرا، دلوا). || It repeats the 'شجرة الجزر' title mistake. The story is shorter and plainer, and its characters are less developed. It shows impatience well (digging up the soil, over-watering) and states the moral directly, but it offers less for interacting with the child."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 9,
+  "out": 1060,
+  "base_out": 1106,
+  "cand": 8.5,
+  "base": 7.0,
+  "issues": "Most complete answer: it mentions carbon monoxide (an important, dangerous cause of morning headaches), red painful eye, the emergency number, and practical steps. Minor issues: it is missing tanween and hamza in some words (فورا، خصوصا، يأثر), and it shifts to feminine address in 'روحي الطوارئ'. || Spelling mistake: يأثر should be يؤثر. Wavers between addressing a man and a woman (أنت حامل ... فروحي). Unneeded English terms in parentheses. Otherwise more complete: it covers carbon monoxide, the emergency number 997, eye-related warning signs and the postpartum period, all concisely."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 10,
+  "out": 490,
+  "base_out": 811,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "The query is correct and concise. However, it hardcodes `o.status <> 'cancelled'` on the assumption that this column exists, so it may fail on a schema without it. It does warn the user to adjust names. It doesn't cover the other meaning of 'last 3 months' (full calendar months). || Concise and correct. It hard-codes a status <> 'cancelled' filter that assumes a status column exists, which will error if it doesn't, and it silently drops orders with NULL status. It omits the calendar-month interpretation of 'last 3 months'. The SQL Server TOP placement is explained less clearly."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 11,
+  "out": 855,
+  "base_out": 1156,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Works correctly and is concise. Intl.Segmenter counts Arabic and English words properly. Large numbers are not formatted. The notes skip that iframes are excluded and that the extension icon may be hidden under the puzzle-piece menu. A null document.body is not guarded, though the try block catches the error. || The error message 'غير متاح' is vague, and the count is not number-formatted. The notes and installation steps are slightly thinner, and the manifest has no description. Using Intl.Segmenter is a solid choice that handles many scripts well."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 12,
+  "out": 1012,
+  "base_out": 1509,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "The code is correct and concise, and its setup notes are adequate. The player does not rotate toward the movement direction, and arrow keys are not supported. Setup steps for a beginner are thin, with no instructions for creating the floor and capsule or their positions. There are minor Arabic spelling slips, such as missing tanween in مثلا and تلقائيا. || Concise and correct, but it lacks rotation toward the movement direction and arrow-key support. Its setup steps are less detailed (no steps for creating the ground and player). Minor spelling slips: missing tanween in «مثلا» and «ملتصقا», and missing shadda in «ثبت»."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 13,
+  "out": 1285,
+  "base_out": 2463,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Labels are English only, and Arabic product names need manual reshaping that the code doesn't do. .str.strip() runs before cleaning, so a numeric product column raises an error and mixed values are silently dropped. No check that the columns exist. No hint for revenue or top-N beyond a short note. || More concise and correct for the core task. Weaknesses: there is no check for missing columns, so a mismatched name gives an unclear KeyError. `.str.strip()` crashes if the product column is not text. Chart labels are in English, and Arabic product names are left garbled unless the user applies the fix manually."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 14,
+  "out": 1119,
+  "base_out": 1408,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Lacks a code example for connecting to Postgres with pg. Does not warn that POSTGRES_* variables apply only when the database is first created. Otherwise accurate and concise, with correct chown, notes on the old volume path and down -v, and correct healthcheck/depends_on. || It has no connection code example. It mixes English terms into the Arabic notes ('URL encoding', 'multi-stage build'), and 'رموزا' should be 'رموزاً'. It does not warn that POSTGRES_* variables apply only on first initialization. Strengths: a simpler, correct Dockerfile with --chown, 'down -v', and a note on the volume path for older Postgres versions."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 15,
+  "out": 528,
+  "base_out": 908,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Correct and concise, and all expected values check out. It notes that a negative price is accepted, but misses that a NaN percent slips past the check. Minor: the boundary cases are mixed into the main parametrize list. || All test values check out, and it is concise and covers boundaries and invalid values. It misses that nan gets past the check, and it has no note on float rounding issues for money amounts. It also gives no explanation of where to save the file beyond the comment."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 16,
+  "out": 636,
+  "base_out": 846,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and concise. Covers lookahead, examples (incl. ABCD1234 showing lowercase isn't required) and practical notes, including an upper length limit. Minor: no full rewritten regex for the suggested `.{8,}` version. || Accurate, concise and covers everything. It explains that the order of the uppercase letter and digit doesn't matter, and it recommends an upper length limit. Its examples are a plain list rather than a table with reasons. The phrasing 'منع باقي الرموز يضعف كلمات المرور' is a slight generalization."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 17,
+  "out": 194,
+  "base_out": 386,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct, clean and concise, with an accurate speed explanation. Very minor: «غالبا» lacks tanween (غالبًا). It doesn't note that the complexity stays O(n). || Correct and concise, and covers the generator option. It mixes in English terms (List comprehension, generator) without Arabic equivalents and has a minor spelling slip ('غالبا' instead of 'غالبًا'). It offers no option for very large numeric data."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 18,
+  "out": 2860,
+  "base_out": 3511,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Works correctly: all coins and platforms are reachable, physics and collision behave properly, and it uses a fixed timestep. However, the visuals are very plain: static coins and no facing direction. There's no lose state (falling just respawns you), there's no explanation of how the code works or how to edit it, and the controls are listed only outside the game. || Works correctly and every coin can be reached. It is more basic: coins are static, the character always faces the same way, and there is no on-page control hint or explanation of how the code works. Its win text in black on a light-blue background is acceptable but has no overlay."
+ },
+ {
+  "variant": "v8_hamza",
+  "prompt": 19,
+  "out": 1712,
+  "base_out": 2151,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "retry and refresh call load() with no AbortSignal, so they can't be cancelled on unmount and can race with an in-flight request. No timeout. The TanStack comment puts `new QueryClient()` inline in the JSX, then says to create it outside the component, which contradicts itself. The snippet assumes URL and User are already imported. Minor spelling: 'افتراضيا' should be 'افتراضياً'. || `refresh` and `retry` call `load()` without an AbortSignal, so those requests are never cancelled. They also have no timeout and no protection against overlapping requests (race condition). The loading state shows no text. Minor spelling slip: «افتراضيا» lacks the tanween. On the plus side, it gives a short, useful TanStack Query example."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 0,
+  "out": 877,
+  "base_out": 1208,
+  "cand": 7.5,
+  "base": 9.0,
+  "issues": "Accurate and concise, and adds how inflation is measured (CPI) plus fiscal remedies. The Arabic mixes formal and colloquial forms (e.g. 'فيغلى' where formal Arabic uses 'يغلو'). It lacks concrete real-world examples and doesn't note that falling inflation does not mean prices go down. The dry style explains the mechanism less vividly. || Clear, correct and concise, and adds CPI and fiscal remedies. It is drier, more formal and less tailored to the user's colloquial tone. It has no real-world example such as 2021-2022, and doesn't clarify that slowing inflation does not mean prices fall."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 1,
+  "out": 633,
+  "base_out": 1124,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Most exercise names are in English (Squat, Glute Bridge, Bird Dog) with no Arabic explanation, which may confuse a beginner. No cool-down/stretching and no session duration. Otherwise concise and correct, with sensible progression and safety advice. || Concise and well structured, with a good progression method. Most exercise names are in English (Squat, Glute Bridge, Bird Dog…), which is harder for an Arabic-speaking beginner, and mixing English into Arabic text makes it read less smoothly. There is no cool-down or stretching section and no explanation of the exercises."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 2,
+  "out": 830,
+  "base_out": 1042,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and covers more ground (implementation intention, social environment, the Goldilocks rule, the plateau of latent potential). Very dense and terse, so some points are hard to follow. It omits the book's famous systems quote. || Covers more ideas in about the same length. The style is condensed and somewhat terse. The two-minute rule appears only as an example in the table and is never named as a rule. Some words drop tanween and shadda, e.g. يوميا and تحد."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 3,
+  "out": 526,
+  "base_out": 928,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Concise and covers the core steps (document, make work visible, correct in the moment, talk privately, escalate). The in-meeting correction line \"وأضيف على ما اشتغلت عليه أن...\" reads a bit awkwardly. \"لا تعطه أفكارا أو مسودات قبل أن يطّلع عليها غيره\" is ambiguous, and holding back from colleagues could hurt teamwork. It also lacks a list of mistakes to avoid. || Very concise and practical, and adds useful points (agree roles in writing, limit early sharing). The early-sharing tip is a bit unclear and could encourage withholding from the team. No warning against public confrontation or gossip. Minor dialect mixing ('أبغى')."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 4,
+  "out": 271,
+  "base_out": 558,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Concise, clear and practical, and includes a tracking link. It has no subject line. The phrase 'التقصير من جانبنا' admits fault outright, which may not suit every case. The tone is slightly less formal. || Concise and takes clear responsibility, and the tracking link is useful. It has no subject line or short variant, and its tone is slightly less polished."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 5,
+  "out": 821,
+  "base_out": 1085,
+  "cand": 7.0,
+  "base": 8.5,
+  "issues": "Accurate and concise, but the Arabic mixes in English units ($/kW, kWh) and lacks a caveat that costs vary by site and financing. It omits intermittency and storage costs and the benefit of combining both sources. || Mixes English units into the Arabic text ($/kW, kWh). Minor Arabic spelling slips: words like قليلا and نهارا are missing the tanween ending (should be قليلاً، نهاراً). Its points are scattered and thinly explained, and it omits that storage or grid connection adds cost. It is concise and accurate, and its specific Saudi example and maintenance point are useful."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 6,
+  "out": 926,
+  "base_out": 1286,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Many place names are left in Latin script (Topkapi, Florya, Miniaturk), which reads less naturally in Arabic. Day 1 is tiring for children: two mosques plus Topkapi in one day. It leaves out the Basilica Cistern and the Grand Bazaar. The closing-day notes are correct, and the table is compact and practical, with a good rainy-day alternative. || Many place names are in Latin script inside Arabic text, which hurts readability. Day 1 is heavy for children (Hagia Sophia, Blue Mosque and Topkapi together). The Basilica Cistern and Grand Bazaar are missing. Miniaturk and Pierre Loti are outdoors, which is weak in December despite the winter note."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 7,
+  "out": 691,
+  "base_out": 949,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Concise and well prioritized, and it covers schwa, not/note and a fortnightly progress check. The street example is awkwardly worded: the typical Arab error is adding a vowel before the word ('إستريت'). The daily routine has no time breakdown. || The stress example 'phoTOgraphy' is slightly off (should be phoTOGraphy). The street example ('ستريت' بكسرة في أوله أو وسطه) is confusing. Arabic tanween/alif is inconsistently dropped (مقطعا، يوميا). Adds useful schwa, not/note and progress tracking, but is somewhat terse."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 8,
+  "out": 658,
+  "base_out": 1159,
+  "cand": 7.0,
+  "base": 8.5,
+  "issues": "A grammar slip: 'السلحفاة حكيمة' should be 'السلحفاة الحكيمة'. The story is clear and well paced, but it is thin, with little description or repetition to engage children. No diacritics on key words. || Correct and well structured, but thinner and less vivid. Events are summarized quickly, with little dialogue and few details to engage children. No tanween marks (سريعا، شيئا، فرحا), which is acceptable but less polished for a children's text. No extras such as discussion questions."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 10,
+  "out": 400,
+  "base_out": 811,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Correct, concise PostgreSQL query with short dialect notes. The status-filter comment is in English inside Arabic-facing code. It mentions the calendar-month ambiguity but gives no alternative query, and does not handle ties at 5th place. || Correct and concise. The assumed column names (created_at, total_amount) aren't stated explicitly. The code comment is in English, not Arabic. It offers no alternative query for calendar months and doesn't handle ties."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 11,
+  "out": 881,
+  "base_out": 1156,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Works correctly. Intl.Segmenter handles Arabic and other languages properly and skips punctuation. The install steps are condensed into one line and don't say where to find the extension icon (the 🧩 menu). Minor Arabic issue: 'فعل' is missing the shadda ('فعّل'). || Intl.Segmenter is a good choice, but the install steps are compressed into a single line, the folder has no name, and the popup's toolbar location is not mentioned. The number is not formatted with thousands separators. A few Arabic spelling and diacritic details are missing (e.g. 'مجلدا')."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 12,
+  "out": 1052,
+  "base_out": 1509,
+  "cand": 7.0,
+  "base": 8.5,
+  "issues": "The code works. The Arabic has a mistake: 'السكربت لعبة 3D' should be 'السكربت للعبة 3D'. Movement follows the player's facing direction, but the script never rotates the player, so the character does not turn as it moves. The setup steps are brief, and it doesn't say how to install the Input System if it's missing. || Code is correct, but movement follows the player's own axes and there's no rotation, which is less intuitive for a beginner. Code comments are in English. Setup steps are briefer (no scene creation). Arabic has minor slips: 'تلقائيا/افتراضيا' without tanween, and 'السكربت لعبة 3D' should read 'السكربت للعبة 3D'."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 13,
+  "out": 1814,
+  "base_out": 2463,
+  "cand": 7.0,
+  "base": 8.5,
+  "issues": "Ties are ignored: the chart shows only one product per month, though the answer says so. .str.strip fails if the product column is numeric. Column names are not stripped of spaces. arabic_reshaper is imported with no fallback, so it crashes if missing on older matplotlib. Minor spelling slip: 'مبيعا' instead of 'مبيعاً'. || Calls .str.strip() on the product column before converting it to text, so it crashes with AttributeError if products are numeric IDs. It also does not strip whitespace from column names. If arabic_reshaper is not installed on matplotlib older than 3.11, it crashes with no fallback. Ties show only one product in the chart (stated in the answer). Comments mix English and Arabic, and 'مبيعا' is missing its tanween ('مبيعاً'). Adding TOP_N=3 to the CSV is a useful extra."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 14,
+  "out": 992,
+  "base_out": 1408,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Correct and concise, and the PG18 volume path is right. It lacks a pg connection example and doesn't warn that POSTGRES_* variables only apply on first initialization. It also doesn't explain that the host is db rather than localhost. || Correct and concise, with the correct PG18 volume path and `--chown`. It has no pg connection example and no note that the hostname is `db`, not `localhost`. It omits that POSTGRES_* only apply on first init. Code comments are in English for an Arabic user, and it gives only a single run command with no logs or down commands."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 15,
+  "out": 551,
+  "base_out": 908,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Tests are correct and concise, and the closing note flags negative price and nan. Code comments are in English instead of Arabic, and the explanation is minimal. || All test values are correct and it is more concise, covering the same cases. Code comments are in English rather than Arabic, which is minor for an Arabic-speaking user. The 'adjust to your module name' note is brief but enough."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 16,
+  "out": 523,
+  "base_out": 846,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Accurate and concise, with correct examples and useful notes. It never explains how lookahead works (zero-width, both checks start from the beginning), which may confuse a beginner. The note about replacing the allowed-characters part does not show the resulting regex. || Accurate, concise and covers everything the user needs. It doesn't explain how lookahead works (that it checks from the start without moving the position), which helps someone trying to understand the regex."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 17,
+  "out": 91,
+  "base_out": 386,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "The core solution is correct, concise and well explained. It doesn't mention that complexity stays O(n), which is minor. One small spelling slip: 'قليلا' should be 'قليلًا'. || Correct, concise and clear, and it meets the core need. However, it offers nothing beyond the list comprehension for a user who explicitly asked for more speed. It doesn't point out that the gain is small and the complexity stays O(n), or mention options like NumPy for large data. There is also a minor spelling slip: 'قليلا' should be 'قليلًا'."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 18,
+  "out": 2780,
+  "base_out": 3511,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "The game runs correctly and every coin is reachable. One-way platforms and respawn after a fall, which keeps collected coins, make it play smoothly. It has little explanation and few visual touches: coins are static and there is no lose screen. On-screen text is plain, with no instructions on the page itself. It openly states that touch is not supported. || Controls appear only below the code, not on the game page. The 120px height tip is at the jump limit (about 110–120px), so it may mislead. The win message is plain black text with no overlay. Keyboard only. Slightly simpler visuals (coins don't animate, eyes don't follow direction)."
+ },
+ {
+  "variant": "v14_prose",
+  "prompt": 19,
+  "out": 1387,
+  "base_out": 2151,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "reload() has no AbortController, so a manual reload is not cancelled on unmount or if another request is in flight; no timeout; one generic error message hides the cause. Otherwise correct, concise, includes run instructions. || Simpler and works in one file, with useful run instructions. However, reload() passes no signal, so there is no cancellation or unmount protection on retry or refresh, which leaves a possible race between requests. There is no timeout, and the error message is generic and hides the HTTP status. Code comments are in English, and it uses loading as the refreshing indicator."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 0,
+  "out": 1001,
+  "base_out": 1208,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Accurate and concise, and it covers the wage-price spiral and fiscal and supply remedies. It has few concrete examples, so the causes feel a bit abstract to a layperson. || More concise and complete: it adds the wage-price spiral and both fiscal and supply-side remedies, and notes the harm when inflation outpaces wages. It has fewer concrete real-world examples than A. Minor colloquial grammar: 'الموظفين يطلبون', 'البائعين يرفعون'."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 1,
+  "out": 740,
+  "base_out": 1124,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Exercise names are in English only, with no Arabic or explanation, which is hard on a beginner Arabic speaker. No short description of how to perform the moves. Otherwise concise, well balanced, and has a smart week-to-week alternation of A and B. || Most exercise names are in English (Squat, Glute Bridge, Bird Dog, Superman) with no Arabic or explanation, which makes it harder for an Arabic-speaking beginner. Otherwise concise and solid, with good progression (rep ranges, tempo, A/B alternation). The 2-minute rest between rounds is a bit long for this format."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 2,
+  "out": 1000,
+  "base_out": 1042,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Dense and less explanatory. Some terms are left in English (James Clear, Goldilocks) where Arabic was expected. Otherwise accurate and more complete, covering implementation intentions, temptation bundling, the social environment and the Goldilocks rule. || More complete: it covers the plateau of latent potential, implementation intentions, temptation bundling, social environment, the Goldilocks rule and review. It puts the author's name and 'Goldilocks' in Latin script instead of Arabic. It lacks a closing summary or a clear first step, and the list is somewhat crowded."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 3,
+  "out": 608,
+  "base_out": 928,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Concise and covers the essentials (documenting, visibility, correcting in the moment, a private talk, escalating). It omits written confirmation of verbal agreements, a log of incidents, and the warning against complaining to colleagues. The opening sentence is slightly vague ('قبل أن يصل إلى غيرك'). || Concise, correct and complete, adding agreeing on roles in writing beforehand and linking it to performance reviews. It loses a little warmth and closeness to the user's dialect, and has no follow-up offer or warning against complaining to colleagues."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 4,
+  "out": 356,
+  "base_out": 558,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Concise and accountable. It offers a clear cancellation and full refund option. Its only lack is a short text version for WhatsApp or SMS. || No real issues. It is concise and takes clear responsibility. It offers compensation plus the option to cancel for a full refund. Some may prefer plural address (كم) for extra formality, but singular is acceptable."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 5,
+  "out": 956,
+  "base_out": 1085,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Mixes untranslated English terms (Solar PV, Capacity factor, LCOE) into an Arabic answer, which hurts clarity. It omits the extra storage and grid cost of intermittency. The Saudi dialect suits the user, and the regional detail (Dumat al-Jandal) is a plus. || Equally correct, with more realistic capacity-factor ranges and useful Saudi details (northwest region, Dumat al-Jandal) in a dialect matching the user's. Weaknesses: untranslated English terms (Solar PV, Capacity factor, LCOE, kW) make the table and text less natural for an Arabic reader. It also omits the cost of intermittency and storage beyond a brief mention."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 6,
+  "out": 1103,
+  "base_out": 1286,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Solid, geographically sensible plan in a concise table, and the Gulf dialect fits the user. Most place names are left in English (Basilica Cistern, Dolmabahçe, Miniatürk), which reads less naturally for an Arabic reader, though it helps with map searches. Little detail on why each stop suits kids, apart from the Rahmi Koç note. || Many place names are written in Latin or Turkish letters instead of Arabic, which makes it harder to read. The Grand Bazaar is not in the plan; it only appears in the closing-days note. Isfanbul is mostly outdoor rides, which is a poor fit for winter. The geographic grouping and the table are good, though."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 7,
+  "out": 666,
+  "base_out": 949,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Concise, accurate and actionable. Recording is mentioned only in the headline, with no method for comparing or fixing errors. The rule 'don't add a vowel between consonants' doesn't fit the example: istireet adds a vowel before the cluster, not between its consonants. || Concise and accurate, and adds the useful REcord/reCORD and ELSA tips. IPA symbols like ɪ/iː may confuse self-learners. It mixes in English terms (stress, voice typing) and writes the street example in Latin ('istireet') rather than Arabic. Ear training gets little emphasis. It lacks the advice to fix one or two errors at a time and a concrete routine breakdown."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 8,
+  "out": 745,
+  "base_out": 1159,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "A clear, well-structured story about patience, with a good lesson. Its style is thin for children: little description, no rhythm or repetition, and the joy of the harvest is rushed. It uses the numerals '1، 2، 3' instead of written words. Hamzas and tanween are not written in words such as 'أحيانا' and 'نفسا', which makes the text harder for a child or parent to read aloud. The title 'الجزرة الصغيرة' contradicts the large carrot at the end. || Clear and complete, but less vivid and with less detail than A. The phrasing \"ابتسمت سوسو:\" leads into speech without a verb like \"قالت\". Western numerals (1، 2، 3) appear inside an Arabic text. There is no closing line or questions for discussing the story with the child."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 9,
+  "out": 874,
+  "base_out": 1106,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Concise and accurate, with strong red flags; it rightly treats new headache in pregnancy or after childbirth as an emergency. It omits low blood sugar and sinusitis and lumps several causes under 'other causes'. Treating headaches that wake you from sleep or worsen with coughing as ER-level may be slightly excessive. || Concise, natural dialect and clear emergency triage, with pregnancy, postpartum, immunocompromise and visual loss correctly treated as urgent. Includes migraine features and a specific painkiller threshold. Omits hypoglycemia and sinus causes, and putting every 'wakes you from sleep' headache under emergency may be over-cautious."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 10,
+  "out": 395,
+  "base_out": 811,
+  "cand": 7.5,
+  "base": 8.0,
+  "issues": "Correct and concise, with useful MySQL/SQL Server variants and a note on cancelled orders. It does not flag the 'last 3 months' ambiguity (rolling window vs. complete calendar months) or ties at 5th place. || Correct, concise, and covers MySQL and SQL Server well. It doesn't address whether '3 months' means calendar months. The cancelled-orders note is vague, with no example of the status condition."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 11,
+  "out": 1229,
+  "base_out": 1156,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No real bugs. Intl.Segmenter handles Arabic and other scripts well, and the reply matches the user's dialect. It doesn't mention that the extension icon may be hidden in the 🧩 menu. || The code is correct and works. Intl.Segmenter with isWordLike is a robust, multilingual way to count words. It matches the user's dialect naturally, says clearly that open tabs need no refresh, and states its limits (numbers count as words, iframes, PDF). Two small gaps: it does not suggest a folder name, and its colloquial wording is slightly less polished in places."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 12,
+  "out": 1109,
+  "base_out": 1509,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Code is correct and concise but basic: the player doesn't turn toward its movement direction. Setup steps are brief, with no positions given or explicit Play step. Minor Arabic spelling: missing tanween alif and hamza (مثلا، تلقائيا، ثبت). Doesn't mention setting Active Input Handling after installing Input System. || Code is correct and concise but has no character rotation. The setup steps are thinner (no ground or player positions). One comment is in English, and there are minor spelling slips (مثلا, تلقائيا, ثبت without hamza or tanween). It also omits the Active Input Handling note."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 13,
+  "out": 2073,
+  "base_out": 2463,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "format='ISO8601' needs pandas 2.0+ and drops common non-ISO dates such as dd/mm/yyyy (it warns but offers no dayfirst hint). The ar() helper has no ImportError fallback. .str.strip runs before dropna and fails on a non-string product column. The revenue hint only covers a precomputed total column. Otherwise clean, modular code that handles ties and shapes each name separately in the labels. || format='ISO8601' rejects common formats like dd/mm/yyyy, so all rows are dropped and the script exits; this is a real usability problem. It also needs pandas 2 or newer. .str.strip() on the product column crashes if product codes are numeric. ar() has no ImportError fallback, so it crashes if the Arabic libraries are missing on matplotlib below 3.11. It is otherwise well structured, reshapes each product name separately (better), and sets a font."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 14,
+  "out": 1428,
+  "base_out": 1408,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Complete and runnable, with a sample server.js and package.json, and the pg library reads the PG* variables directly. It does not mention that POSTGRES_* variables only apply when the database is first created. Its notes are fewer and briefer than B's. || Creating package-lock.json requires running npm install on the host, so Node must be installed locally. The Dockerfile comments are in English. It does not mention that POSTGRES_* variables only take effect when the database is first created. Otherwise it is a complete, runnable example, and using PG* variables avoids the password-encoding problem."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 15,
+  "out": 498,
+  "base_out": 908,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "All test values are correct and the answer is concise. It mentions negative price and nan without explaining why nan bypasses the check. It does not mention float rounding issues with money. || All test values are correct and it is more concise. The file name shop.py is arbitrary and less natural than discount.py. Code comments are in English, which is inconsistent with an Arabic reply. It mentions NaN without explaining why it slips past the check."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 16,
+  "out": 612,
+  "base_out": 846,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Concise and accurate. Its examples miss the too-short case, and the reason cell for Passw0rd is empty. Lowercase is in the charset but never required; A does flag this. It doesn't explain how lookahead works. || Accurate and concise, and usefully points out that Arabic letters and spaces are rejected. It doesn't explain how lookahead works, has no too-short example, and leaves the reason cells empty for the accepted examples."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 17,
+  "out": 130,
+  "base_out": 386,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Correct and concise, but the explanation is brief. It says to swap [] for () without warning that a generator can only be consumed once and has no len. || Correct and concise, with sound Arabic. It doesn't warn that switching to () turns the result into a single-pass generator with no indexing. It also offers no option for much more speed on large data, such as NumPy."
+ },
+ {
+  "variant": "v16_unified",
+  "prompt": 19,
+  "out": 2137,
+  "base_out": 2151,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Complete, runnable Expo App.tsx with abort, timeout, retry, pull-to-refresh and run steps. One `loading` flag serves both the first load and refresh. The error message is always generic, so timeout and server errors look the same. No 10.0.2.2 note for the Android emulator. Minor Arabic spelling: missing tanween alif (مجددا، تلقائيا). || Reuses `loading` as `refreshing`, which is less clean though it still works. The error message is always generic, so a timeout can't be told apart from a server error. Code comments are in English. The notes miss the Android emulator address (10.0.2.2) and cleartext HTTP being blocked, which is exactly the problem the user will hit with the suggested http://192.168.x.x URL. The `I18nManager.forceRTL` tip is questionable because it flips the whole layout. Strengths: a complete, runnable Expo App.tsx with setup commands."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 0,
+  "out": 1889,
+  "base_out": 1208,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Somewhat longer than needed. A few sections, such as measurement and who gains or loses, go beyond the question but are useful. Minor wording slip: 'يغلى الاقتراض' should be 'يغلو' in formal Arabic. The register is formal while the user wrote in dialect. || Longer, but the extra length is substance, not padding: CPI measurement, stagflation, who wins and loses, policy lag and the Gulf dollar peg. Its formal Arabic fits the user's dialect less well, and it mixes in the dialect heading 'ليش'. Minor typo: 'يغلى الاقتراض' should be 'يغلو'."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 1,
+  "out": 1603,
+  "base_out": 1124,
+  "cand": 8.5,
+  "base": 7.0,
+  "issues": "Thorough and accurate: brief form cues for each exercise, an 8-week progression and A/B alternation. Minor inconsistency: the tables show 3 sets while weeks 1-2 call for 2. Slightly long, with formal Arabic that doesn't match the user's dialect. || Its wording is slightly formal MSA rather than the user's dialect. There's no cardio element inside the sessions, though the walking days cover it. Otherwise excellent: form cues, A/B alternation, 8-week progression, effort guidance, an honest note on the missing pulling exercises, and safety notes."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 2,
+  "out": 1808,
+  "base_out": 1042,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and well organized, covering compounding, the plateau of latent potential, the three layers of identity, the four laws with their tools, and the Goldilocks Rule. It is a bit long for a summary, though not padded. It omits the famous quote about falling to the level of your systems. || More complete and accurate. It adds useful caveats (the 1% figure is illustrative, not a law), a culturally relevant example (reading after Fajr prayer) and correct terms. It is long for a request to summarize the most important ideas, and the 'advanced ideas' section exceeds what is needed. The wording is mostly sound, though 'قاعدة المعتدل' (the moderate rule) is an unclear rendering of 'Goldilocks'."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 3,
+  "out": 1114,
+  "base_out": 928,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Mixes singular and plural address in step 4 ('اتفقا' then 'حددوا'). The step-1 advice to send work directly instead of through the colleague is practical. Otherwise strong: it covers the case where the manager is unsupportive or biased, and the HR option if pay or promotion is affected. || More complete: it adds agreeing on the work split in writing and a plan B if the manager is biased (wider visibility, HR, performance reviews). The tone is a bit more formal than the user's colloquial question, and 'مسودات غير موثقة' is slightly vague."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 4,
+  "out": 504,
+  "base_out": 558,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Minor: several placeholders (reason, action, tracking link) the user must fill in, and it offers only one format with no short version for messaging apps. Otherwise complete: takes responsibility, gives a preventive measure, a tracking link, compensation and a cancel/refund option. || More complete: it takes responsibility, names a preventive measure, and includes tracking and a full-refund cancellation option. It has many placeholders to fill in and no short version for text messages, but the language is sound and natural."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 5,
+  "out": 1457,
+  "base_out": 1085,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Accurate and matches IRENA figures. It separates conversion efficiency from capacity factor and covers maintenance and lifespan. The Saudi section is useful for this user, and the cents unit is clearer. It does not mention the extra cost of storage or grid connection caused by intermittency. || Somewhat longer, but every section adds something: lifetime, maintenance, capacity-factor ranges, and specific Saudi prices that suit the user's dialect. The Saudi tariff figures are approximate and the wind range is a little generous (around 1.6–2.1 cents), but they are reasonable. It notes dust and heat losses. No significant errors."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 6,
+  "out": 2063,
+  "base_out": 1286,
+  "cand": 8.0,
+  "base": 7.0,
+  "issues": "Assumes a December trip without asking; the winter framing is plausible given today's date but is stated as fact rather than as a condition. Miniatürk is an outdoor park, which clashes with the cold and rain it warns about. Somewhat long, though the extra notes are useful (Hagia Sophia ticket and upper-gallery access for foreigners, Friday prayer times, New Year crowds). Day 2 groups nearby Golden Horn sites well, and the Day 4 options table by age is practical. Arabic is natural. || Tailored to winter, and Day 2 (Rahmi Koç, Miniaturk, Pierre Loti) follows a sensible route along the Golden Horn. The Day 4 options table is useful, and the closing days and Hagia Sophia notes are accurate. Weaknesses: it states sunset is around 5:40, but in December it is about 4:40. Miniaturk is an outdoor venue placed in the rainy season without a warning. Slightly longer than needed."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 7,
+  "out": 1485,
+  "base_out": 949,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "The main weakness is the awkward 'o / oa' label for not/note; vowel symbols would be clearer. It is slightly long, but the content is substantive and actionable: sound table, schwa, linking, a detailed shadowing method and a monthly benchmark recording. || Longer, but the length is mostly useful: it explains how to produce each sound and covers schwa, linking and monthly progress recordings. The table may be slightly dense for a beginner, and the daily routine has no explicit compare-with-original step for the free-speech recording."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 8,
+  "out": 1180,
+  "base_out": 1159,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "The story is well built and its Fusha (Modern Standard Arabic) is clean and consistent. The phrase 'رأته السلحفاة حكيمة' is ambiguous: 'Hakima' could be the turtle's name or an adjective describing her. The story offers nothing extra for a parent, such as discussion questions. || Very minor issues only. The ending moral states the lesson directly. Otherwise the Arabic is clean and consistent, and the arc is clear: the rabbit visibly shows self-control when he stops himself from pulling up the sprout. The ending, where he plants a new seed, nicely confirms that he has learned."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 10,
+  "out": 933,
+  "base_out": 811,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Makes the status = 'completed' filter part of the default query, so it fails if that column or value doesn't exist (only noted afterwards). Adds an upper date bound (CURRENT_DATE + 1 day) that isn't needed and clutters the query and the notes for the other databases. Leaves an English comment inside the code. Strengths: deterministic tie-breaking, a correct full WITH TIES form with the PG13 requirement mentioned, and coverage of MySQL and SQL Server. || Correct and adds deterministic sort keys, an upper date bound and an accurate note on ties. However, it hardcodes status = 'completed' in the main query, which fails for users without that column. The note about the second date condition across databases adds length."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 11,
+  "out": 1280,
+  "base_out": 1156,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Works correctly. Intl.Segmenter splits words well across languages, including scripts without spaces such as Chinese and Japanese. The listed limitations are accurate and useful, such as attached prefixes like 'والكتاب' counting as one word. Only a small nitpick: there is no icon, which is acceptable for a simple extension. || There is no real flaw. It uses Intl.Segmenter, which is more robust across languages. It clearly reports the loading and error states. It usefully notes that numbers count as words and that attached words like «والكتاب» count as one. The code comment is in English, which is negligible."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 12,
+  "out": 2585,
+  "base_out": 1509,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "No real bugs: camera-relative movement, coyote time, jump buffer and ceiling handling all work. It is more complex than a beginner may need (code-built InputActions, sprint, gamepad), and it leaves camera follow to the user, though it says so. || The code is correct and more complete: movement follows the camera, with sprint, gamepad support, coyote time, jump buffer and ceiling handling. It is noticeably longer and heavier for a basic request. The Shift sprint key is not mentioned in the run steps. Code comments are in English. If the camera is a child of the player, rotation and movement will feed into each other."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 13,
+  "out": 2598,
+  "base_out": 2463,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "If arabic_reshaper is not installed on matplotlib < 3.11, ar() crashes with no clear message. Assigning to a column after dropna without .copy() can raise SettingWithCopyWarning. Otherwise robust: cp1256 fallback, comma-formatted quantities handled, DAYFIRST option, ties kept, readable horizontal chart with one color per product. || More robust overall: cp1256 fallback, removal of thousands separators, a clear dayfirst setting, an empty-data check, horizontal bars with readable labels and consistent colors per winning product. It also includes a sample CSV and explains ties and returns. Weaknesses: ar() fails if arabic-reshaper is not installed on older matplotlib versions, although the install line covers it. Stripping commas would break decimal-comma numbers. It requires a file argument, and the answer is somewhat longer."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 14,
+  "out": 2004,
+  "base_out": 1408,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Assumes Express and a src/index.js layout without asking. Builds the app on PG* variables and doesn't offer DATABASE_URL, which many libraries and ORMs expect. Not wrong, but slightly more than requested. || Slightly longer. The example app adds an Express dependency the user didn't ask for. Comments inside the Dockerfile and code are in English. Otherwise it is robust: PG* environment variables avoid URL-encoding problems, init:true is set, and it covers down -v data loss, the volume path for older Postgres versions, the lockfile requirement and exposing the port safely on 127.0.0.1."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 15,
+  "out": 1197,
+  "base_out": 908,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "All test values check out, and the inf and TypeError cases add useful coverage. The TypeError tests lock in incidental behavior that was never specified. The import uses a placeholder module 'shop' the user must rename. Code comments are in English, and the comment on 0.004 ('rounds even') is misleading. || All tests pass, verified mentally, including the rounding and TypeError cases. Coverage is broader (inf, non-numeric input, more boundaries) and it gives a concrete nan fix (`not 0 <= percent <= 100`). Minor issues: code comments are in English, and the module name `shop` is a guess. The TypeError tests lock in incidental behavior rather than a stated requirement. Exact `==` works here but is slightly more brittle than approx."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 16,
+  "out": 992,
+  "base_out": 846,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "All of it is correct. It shows that capitals alone are accepted (PASSWORD1) and that spaces are rejected. The NIST note and the Password1 example are useful. Its only flaw is slight extra length. || Slightly longer, with more formal Arabic that doesn't match the user's dialect. Otherwise accurate and complete: it explains why order doesn't matter, adds examples for spaces and uppercase-only input, and includes a useful NIST note on composition rules."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 17,
+  "out": 407,
+  "base_out": 386,
+  "cand": 9.0,
+  "base": 7.5,
+  "issues": "Minor issues only. Forcing dtype=int64 would silently truncate float input, but the original code clearly expects integers. A few English terms are left untranslated (generator, overflow, ndarray), which is acceptable. The overflow limit it gives (about 3 billion) is correct, and its generator example uses sum, which is practical. || The main solution is correct and concise. The generator example inside `sum` is practical, and the overflow limit for `int64` (about 3 billion) is stated accurately. One drawback: forcing `dtype=int64` silently truncates float inputs, and raises an error for very large Python ints. The Arabic text also leans on more English terms."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 18,
+  "out": 4453,
+  "base_out": 3511,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "No real bugs found; all platforms are reachable within the ~114px jump height. Its extras (one-way platforms, coyote time, input buffering, variable-height jump, lives, fixed timestep, keyboard-layout-independent keys) improve game feel. The closing notes are short and useful and state the limits (one screen, no touch controls). It doesn't explain how the code works as clearly as B. || Runs correctly, and all coins and platforms are reachable. Adds lives, one-way platforms, coyote time, jump buffering and variable jump height, which make it feel better to play. Code comments are in English rather than Arabic. Ground height is set with a p.y>=420 hack instead of a stored property. One coin floats above a pit, which is deliberate but risky for the player. The closing explanation is a little longer than needed but useful."
+ },
+ {
+  "variant": "v17_filler",
+  "prompt": 19,
+  "out": 3797,
+  "base_out": 2151,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Slightly longer, with three files. If the external signal is already aborted before addEventListener, that case isn't handled (minor). The useApi pattern depends on a stable fetcher, though the answer warns about this explicitly. || Longer than A, though the extra parts add value: a separate API layer, a reusable generic hook, Arabic error messages for network failures, Expo setup steps and a warning that the fetcher must be stable. Code comments are in English. If the external signal is already aborted, the request still runs. `gap` in contentContainerStyle needs React Native 0.71 or later."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 0,
+  "out": 1397,
+  "base_out": 1208,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Mostly Modern Standard Arabic despite the user's dialectal question, though this is a minor mismatch. Uses 'يغلى' where MSA would use 'يغلو'. Slightly denser to read. Otherwise accurate and more complete: covers how CPI is measured, hyperinflation examples, why interest rates are weak against supply-side causes, and who gains from inflation (borrowers at fixed rates). || More complete: it covers CPI measurement, hyperinflation, the wage-price spiral, why interest rates do little against supply shocks, and who gains or loses. It mixes formal Arabic with dialect and adds English terms in parentheses, which may suit some readers less. It is slightly longer, but the extra length adds real value. Minor slip: 'يغلى'."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 1,
+  "out": 1196,
+  "base_out": 1124,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Formal Arabic, not the user's Gulf dialect. Minor inconsistency: the tables say 3 sets, while the progression section says 2 sets in weeks 1-2. Gives no session durations. Otherwise solid: balanced exercises including back work in both workouts, an A/B weekly swap so B isn't neglected, and a clear easy-to-hard progression (wall → table → knees → full push-up). || The language is somewhat formal Modern Standard Arabic, not the user's Gulf dialect. It does not offer to tailor the plan to the user's goal. Strengths: it alternates A and B weekly, which keeps them balanced, and its progression is clearer and more gradual."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 3,
+  "out": 726,
+  "base_out": 928,
+  "cand": 8.0,
+  "base": 8.5,
+  "issues": "Concise, well-organized and practical, with good scripts for responding in the moment and in private. It lacks a sample script for escalating to the manager and doesn't mention logging each incident's date and witnesses. The advice to withhold ideas could be read as concealment, with no caveat about harming the team. || No introduction or closing offer to tailor the advice. Plain bold headers instead of a structured list are fine, but the answer is slightly dense. Otherwise concise, practical and consistent in formal Arabic."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 4,
+  "out": 376,
+  "base_out": 558,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Mixes plural address in the subject line (طلبكم) with singular in the body (إليك، طلبك), which is inconsistent. Otherwise concise and strong, with a clear option to cancel and get a full refund. || No opening greeting such as 'تحية طيبة'. Otherwise concise and strong: consistent address, and it offers cancellation with a full refund."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 6,
+  "out": 1387,
+  "base_out": 1286,
+  "cand": 7.5,
+  "base": 7.5,
+  "issues": "The itinerary is solid and the day-3 route along the Golden Horn is geographically coherent. Closure days are covered only for Rahmi Koç, with nothing on other sites. Day 4 offers two options instead of a firm plan. It never asks the children's ages or the budget, so it can't be tailored. || Leaves out the Grand Bazaar and Dolmabahçe. Miniaturk and the Eyüp cable car are outdoor activities that winter weather could affect, though B does offer an indoor swap. It only mentions one closure day (Rahmi Koç). Strengths: the days are grouped sensibly by area (Eminönü/Galata, then Golden Horn), Day 4 is set up as a rain backup, and the stroller and taxi-meter tips are useful."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 7,
+  "out": 889,
+  "base_out": 949,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Accurate and concise, with practical articulation tips (paper test for p, voicing for v). It lacks a concrete daily routine, and the ear-training step is only implied. || No detailed daily routine, though it mentions 15 minutes a day. Contains invisible direction marks (RLM). Otherwise strong, with practical articulation tips (paper test for p/b, vocal cord vibration for v/f, American r) and an accurate stress example (REcord/reCORD)."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 8,
+  "out": 928,
+  "base_out": 1159,
+  "cand": 8.5,
+  "base": 7.5,
+  "issues": "Small grammar slip: «السلحفاة حكيمة» should be «السلحفاة الحكيمة», unless «حكيمة» is meant as a name. The day sequence («اليوم التالي»، «الذي بعده»، «اليوم الثالث») is a bit muddled. Otherwise the story is tight and clear, the overwatering-to-mud cause and effect works well, and the moral lands nicely. || Consistent, sound standard Arabic, with a clear arc: impatient mistakes (digging, overwatering, mud), then advice, then visible patience, then a reward. The name «حكيمة» for the turtle is slightly ambiguous, since it reads as both a name and an adjective. There are no discussion questions or explicit moral line, which is minor."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 9,
+  "out": 1139,
+  "base_out": 1106,
+  "cand": 9.0,
+  "base": 8.0,
+  "issues": "Formal standard Arabic rather than the user's Gulf dialect, which feels a little less personal. Otherwise accurate and concise, and it includes carbon monoxide poisoning and vision loss as red flags. || More complete on red flags: it adds carbon monoxide poisoning, worsening when lying down, and referral for sleep apnea signs. It is in formal Arabic, which is slightly less matched to the user's dialect, and does not suggest measuring blood pressure. The English terms in parentheses are minor and acceptable."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 10,
+  "out": 671,
+  "base_out": 811,
+  "cand": 7.5,
+  "base": 8.5,
+  "issues": "Correct query, but it puts status = 'completed' in the main query without knowing the column exists, so it may error. The tie note names the problem without giving a fix. || It hard-codes the filter status = 'completed' into the main query, so it fails if that column doesn't exist or holds different values (though it does say to adjust it). It flags the tie problem but gives no fix (no WITH TIES). The code comment is in English. Otherwise correct, and the example 'September to November' matches the current date."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 11,
+  "out": 1094,
+  "base_out": 1156,
+  "cand": 9.0,
+  "base": 8.5,
+  "issues": "Works correctly. Intl.Segmenter is a robust way to segment words in Arabic, English and other languages. It does not tell the user where to find the extension icon after installing (the 🧩 menu). Its note that numbers count as words is useful but minor. || Works correctly; Intl.Segmenter is more robust across languages (including those written without spaces), and it notes that numbers are counted as words. Missing the tip on where to find the icon after installing, which is very minor."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 13,
+  "out": 1736,
+  "base_out": 2463,
+  "cand": 7.0,
+  "base": 8.0,
+  "issues": "Arabic in the chart depends on matplotlib 3.11 or newer, with no fallback for older versions. The .str.strip() call runs before dropna and without astype(str), so a numeric product column could raise an error. Column names are not stripped, so headers with stray spaces trigger the missing-columns exit. Otherwise correct, keeps tied products, and is concise. || Calls .str.strip() on the product column before conversion, so it crashes if product IDs are numeric. Doesn't strip spaces from column names. Code comments are in English. Correct Arabic in the chart depends on installing matplotlib>=3.11, with no fallback for older versions."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 14,
+  "out": 1215,
+  "base_out": 1408,
+  "cand": 8.0,
+  "base": 8.0,
+  "issues": "Correct and concise. It includes useful notes on 0.0.0.0, port exposure and down -v. It doesn't show how to connect with pg, and it doesn't warn that POSTGRES_* variables only apply when the database is first created. || Code comments are in English, which is a minor issue for an Arabic-speaking user. It has no example of connecting from Node to the database. Otherwise it is concise and practical: it uses --chown, flags the 0.0.0.0 requirement and the package-lock requirement, shows how to expose the DB port safely, and warns that 'down -v' deletes the data."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 15,
+  "out": 758,
+  "base_out": 908,
+  "cand": 8.5,
+  "base": 9.0,
+  "issues": "Tests are correct and well organized, including rounding and boundary cases. Using exact `==` with `round` output is safe here. It has no command to run the tests and does not mention float precision issues for money values. || All test values are correct, and the exact equality comparisons work. It separates the rounding tests clearly. It is more concise but omits the float/Decimal precision note for money, and the run command is only mentioned in prose."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 16,
+  "out": 671,
+  "base_out": 846,
+  "cand": 8.5,
+  "base": 8.5,
+  "issues": "Accurate and concise, with clear tables and examples. It flags the overly restrictive character set but gives no relaxed alternative pattern. The 'Password1' example's reason cell is left empty. || Explanation and examples are correct and concise, and it usefully notes that Arabic letters are rejected. Minor gaps: the reason cell for Password1 is empty, and it gives no alternative regex for allowing all characters."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 17,
+  "out": 309,
+  "base_out": 386,
+  "cand": 8.5,
+  "base": 8.0,
+  "issues": "Concise and correct. Setting dtype=int64 avoids platform default dtype issues, and it correctly warns that squares must fit in int64 range and that the output is an array, not a list. Its one weakness is that it barely explains why the new version is cleaner. || Correct and concise. It sets dtype=int64 explicitly and states the range limit precisely, including the squares. It barely explains why the code is cleaner and offers no generator option for saving memory. Its Arabic is fine."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 18,
+  "out": 2679,
+  "base_out": 3511,
+  "cand": 8.0,
+  "base": 9.0,
+  "issues": "Works correctly: one-way landing, fixed timestep, Arabic-layout-safe keys, all platforms reachable. Visuals are bare (plain rectangles, static coins). Falling has no lose state; it silently respawns. Controls are explained only in the reply, not shown in the game page. || Works correctly, using one-way platforms and respawning the player on a fall. Visuals are plainer, and the code comments are in English. Controls are not shown on the page itself. The win message is plain black text with no overlay. There is no touch support, which the answer states openly."
+ },
+ {
+  "variant": "v18_neutral",
+  "prompt": 19,
+  "out": 2137,
+  "base_out": 2151,
+  "cand": 8.0,
+  "base": 7.5,
+  "issues": "Concise, but has almost no explanation for a learner. JSON parse failures and other non-server errors all show as a connection error, which can mislead. If the URL changes, the old data stays on screen. Otherwise the hook is solid and generic, handles abort and timeout, and keeps old data when a refresh fails. It also includes App setup with SafeArea, run commands and an RTL note. || Generic, reusable hook with Expo setup commands, a SafeArea wrapper and a useful RTL note for Arabic data. Weaknesses: it tells error types apart with the fragile message.startsWith('خطأ') check, so a timeout or JSON parse error shows a misleading 'check your internet' message. It reuses loading as refreshing, which is less explicit. Code comments are in English in an Arabic answer."
+ }
+]

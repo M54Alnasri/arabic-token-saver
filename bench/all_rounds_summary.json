@@ -1,0 +1,287 @@
+{
+ "note": "output tokens per answer (average); quality = blind Opus judge 1-10, diff vs no-rules baseline",
+ "round1_general_chat_10q": {
+  "sonnet": {
+   "base": 924,
+   "v8": {
+    "tokens_pct": -10,
+    "q": -0.1
+   }
+  },
+  "haiku": {
+   "base": 1299,
+   "v8": {
+    "tokens_pct": -22,
+    "q": -0.4
+   }
+  },
+  "opus": {
+   "base": 1341,
+   "v8": {
+    "tokens_pct": -41,
+    "q": -0.4
+   }
+  },
+  "fable": {
+   "base": 1303,
+   "v8": {
+    "tokens_pct": -27,
+    "q": -0.5
+   }
+  },
+  "english_sonnet": 751
+ },
+ "round2_coding_12q": {
+  "sonnet": {
+   "base": 2290,
+   "v8": {
+    "tokens_pct": -22.6,
+    "q": -0.83
+   },
+   "v14": {
+    "tokens_pct": -22.4,
+    "q": -0.42
+   }
+  },
+  "opus": {
+   "base": 3856,
+   "v8": {
+    "tokens_pct": -36.1,
+    "q": -0.67
+   },
+   "v14": {
+    "tokens_pct": -21.4,
+    "q": 0.25
+   }
+  },
+  "fable": {
+   "base": 3427,
+   "v8": {
+    "tokens_pct": -17.5,
+    "q": -0.17
+   },
+   "v14": {
+    "tokens_pct": -27.3,
+    "q": 0.18
+   }
+  },
+  "haiku": {
+   "base": 4149,
+   "v8": {
+    "tokens_pct": -15.6,
+    "q": -1.08
+   },
+   "v14": {
+    "tokens_pct": -19.2,
+    "q": -0.75
+   }
+  }
+ },
+ "round3_general_plus_coding_20q_double_judged": {
+  "sonnet": {
+   "base": 1280,
+   "english": 1105,
+   "v18": {
+    "tokens": 1124,
+    "tokens_pct": -12.1,
+    "q": 0.15,
+    "q_general": 0.56,
+    "q_coding": -0.22
+   }
+  },
+  "opus": {
+   "base": 1919,
+   "english": 1631,
+   "v18": {
+    "tokens": 1671,
+    "tokens_pct": -10.8,
+    "q": 0.75,
+    "q_general": 0.83,
+    "q_coding": 0.64
+   }
+  },
+  "fable": {
+   "base": 1376,
+   "english": 1130,
+   "v18": {
+    "tokens": 1502,
+    "tokens_pct": 11.1,
+    "q": 0.25,
+    "q_general": 0.3,
+    "q_coding": 0.19
+   }
+  },
+  "haiku": {
+   "base": 1868,
+   "english": 1527,
+   "v18": {
+    "tokens": 1418,
+    "tokens_pct": -22.1,
+    "q": -0.31
+   },
+   "v19_gated": {
+    "tokens_pct": -7.9,
+    "q": -0.14
+   }
+  },
+  "other_variants_sonnet": {
+   "v8_hamza": {
+    "tokens_pct": -24.7,
+    "q": -0.47
+   },
+   "v14": {
+    "tokens_pct": -31.8,
+    "q": -0.84
+   },
+   "v16": {
+    "tokens_pct": -20.0,
+    "q": -0.32
+   },
+   "v17": {
+    "tokens_pct": 36.2,
+    "q": 0.87
+   }
+  }
+ },
+ "spent_usd": {
+  "round1": 9.04,
+  "round2": 25.12,
+  "round3": 22.62,
+  "round4": 24.53,
+  "round5": 13.43
+ },
+ "round4_final_24q_short_long_unusual_double_judged": {
+  "opus": {
+   "base": 1539,
+   "english": 1260,
+   "v23": {
+    "tokens": 1285,
+    "tokens_pct": -16.5,
+    "q": 0.21,
+    "q_short": 0.62,
+    "q_long": -0.25,
+    "q_unusual": 0.25
+   },
+   "v22": {
+    "tokens": 1275,
+    "tokens_pct": -16.7,
+    "q": -0.19
+   },
+   "v18_tokens": 1667,
+   "v20_tokens": 1477
+  },
+  "fable": {
+   "base": 1093,
+   "v23": {
+    "tokens": 1104,
+    "tokens_pct": 1.1,
+    "q": -0.23
+   },
+   "v22": {
+    "tokens": 972,
+    "tokens_pct": -11.1,
+    "q": -0.33
+   },
+   "v18_tokens": 1232,
+   "v21_tokens": 1081
+  },
+  "sonnet": {
+   "base": 1004,
+   "english": 767,
+   "v23": {
+    "tokens": 844,
+    "tokens_pct": -15.7,
+    "q": 0.02
+   }
+  },
+  "haiku": {
+   "base": 1580,
+   "english": 1177,
+   "v23": {
+    "tokens": 856,
+    "tokens_pct": -45.8,
+    "q": -0.46
+   }
+  },
+  "finding": "rules raise hidden thinking tokens (Fable 259->441 with v18); fewer, simpler rules keep thinking at baseline"
+ },
+ "release": {
+  "opus_sonnet": "v23 (claude-ai/preferences.txt, skill, plugin)",
+  "fable": "v21 (claude-ai/preferences-fable.txt)",
+  "opus_max_quality_option": "v21 (+0.39 quality, +2.9% tokens)",
+  "haiku": "no rules"
+ },
+ "round5_verify_same_24q": {
+  "note": "same 24 questions and baselines as round 4; v18 judged on them; v21 = v18 rules with a 'apply directly without deliberating' header",
+  "opus": {
+   "base": 1539,
+   "english": 1260,
+   "v23": {
+    "tokens": 1285,
+    "tokens_pct": -16.5,
+    "q": 0.21
+   },
+   "v21": {
+    "tokens": 1575,
+    "tokens_pct": 2.9,
+    "q": 0.39
+   },
+   "v18": {
+    "tokens": 1667,
+    "tokens_pct": 8.3,
+    "q": 0.37
+   },
+   "v24": {
+    "tokens": 1720,
+    "note": "not judged, thinking doubled"
+   }
+  },
+  "fable": {
+   "base": 1093,
+   "english": 863,
+   "v21": {
+    "tokens": 1081,
+    "tokens_pct": -1.8,
+    "q": 0.22
+   },
+   "v18": {
+    "tokens": 1232,
+    "tokens_pct": 12.7,
+    "q": 0.23
+   },
+   "v23": {
+    "tokens": 1104,
+    "tokens_pct": 1.1,
+    "q": -0.23
+   },
+   "v24": {
+    "tokens": 1183,
+    "note": "not judged"
+   }
+  },
+  "sonnet": {
+   "base": 1004,
+   "english": 767,
+   "v23": {
+    "tokens": 844,
+    "tokens_pct": -15.7,
+    "q": 0.02
+   },
+   "v21": {
+    "tokens": 852,
+    "tokens_pct": -15.1,
+    "q": -0.15
+   }
+  },
+  "haiku": {
+   "base": 1580,
+   "english": 1177,
+   "v23": {
+    "tokens": 856,
+    "tokens_pct": -45.8,
+    "q": -0.46
+   },
+   "decision": "no rules (reverted to normal)"
+  }
+ }
+}

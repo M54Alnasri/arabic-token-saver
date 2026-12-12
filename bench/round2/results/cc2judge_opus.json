@@ -1,0 +1,56 @@
+[
+ {
+  "variant": "v14_prose",
+  "task": 0,
+  "out": 7589,
+  "base_out": 13134,
+  "cand": 7,
+  "base": 8,
+  "issues": "Covers all requested features (header, priced menu with filters, contact, responsive) and works correctly, but looks plain. Menu uses emoji instead of photos. The hamburger icon never changes state and has no aria-expanded. The contact form has no labels, only placeholders. The footer is minimal."
+ },
+ {
+  "variant": "v14_prose",
+  "task": 1,
+  "out": 3129,
+  "base_out": 3641,
+  "cand": 7,
+  "base": 8,
+  "issues": "Committing edits on blur is fragile. With an edit open, clicking another row's edit button or checkbox commits and re-renders on mousedown, so that click is lost and must be repeated. Older engines that fire blur on DOM removal could make Escape save instead of cancel, and Enter could double-commit or re-enter render(). There are no explicit save/cancel buttons. The 'clear completed' button does nothing silently when no task is done. The empty-state li inherits display:flex, so the text isn't centered."
+ },
+ {
+  "variant": "v14_prose",
+  "task": 2,
+  "out": 2517,
+  "base_out": 2811,
+  "cand": 7,
+  "base": 8,
+  "issues": "Same stale-setTimeout bug on restart during the 800ms mismatch window. The timer shows raw seconds only, which is less readable than mm:ss. The stats bar has no flex-wrap, so it can overflow on narrow screens. Plainer card styling with no shadows, and no accessibility. Otherwise functionally equivalent and correct."
+ },
+ {
+  "variant": "v15_prose_only",
+  "task": 0,
+  "out": 11171,
+  "base_out": 13134,
+  "cand": 8,
+  "base": 8,
+  "issues": "All requested features work: header, filterable menu with prices, contact section, responsive layout. Weaknesses: the add-to-cart button only shows a toast with no real cart; no map or WhatsApp link; footer is minimal; menu images are CSS backgrounds with no alt text. Custom validation is fine but only checks for empty fields."
+ },
+ {
+  "variant": "v15_prose_only",
+  "task": 1,
+  "out": 3288,
+  "base_out": 3641,
+  "cand": 7,
+  "base": 8,
+  "issues": "Functionally equivalent and correctly resets the edit state when switching filters. Its per-item action buttons are more compact and suit small screens better. Main flaw: 'Clear completed' deletes all done tasks instantly with no confirmation or undo. It also does nothing visibly when there are no completed tasks. Edits are not saved on blur, single deletes have no confirm, and the edit input is styled inline without a class."
+ },
+ {
+  "variant": "v15_prose_only",
+  "task": 2,
+  "out": 2671,
+  "base_out": 2811,
+  "cand": 7,
+  "base": 8,
+  "issues": "Same restart-during-mismatch race: the stale timeout throws a TypeError on null first/second. The timer shows raw seconds only ('ث'), which is less polished than mm:ss. The fruit-only emoji set makes pairs a bit harder to tell apart, which is arguably fine. The title and labels are plainer, with no icons. Pluses: a responsive clamp() font size and a default cursor on matched cards."
+ }
+]
