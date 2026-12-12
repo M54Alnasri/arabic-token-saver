@@ -49,7 +49,7 @@
 </div>
 
 ```
-/plugin marketplace add mohammed544work-ship-it/arabic-token-saver
+/plugin marketplace add M54Alnasri/arabic-token-saver
 /plugin install arabic-token-saver@arabic-token-saver
 ```
 
