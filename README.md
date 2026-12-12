@@ -27,14 +27,31 @@
 
 ## التثبيت
 
-**claude.ai (المتصفح، التطبيق، الجوال):** الإعدادات ← الملف الشخصي ← التفضيلات الشخصية، والصق محتوى الملف المناسب لنموذجك:
+### 1. تطبيق Claude (الجوال، الكمبيوتر، المتصفح)
 
-- **Opus و Sonnet:** [`claude-ai/preferences.txt`](claude-ai/preferences.txt)
-- **Fable:** [`claude-ai/preferences-fable.txt`](claude-ai/preferences-fable.txt)
+انسخ هذا النص (زر النسخ في زاوية المربع):
 
-أو ارفعها كمهارة من الإعدادات ← Capabilities ← Skills: [`arabic-token-saver.zip`](claude-ai/arabic-token-saver.zip) لـ Opus و Sonnet، أو [`arabic-token-saver-fable.zip`](claude-ai/arabic-token-saver-fable.zip) لـ Fable.
+</div>
 
-**Claude Code:**
+```
+Reply style for this Arabic-speaking user:
+- Answer directly: no preamble, no restating the question, no recap or closing lines. Cut filler, not explanation.
+- Correct Arabic spelling (hamza, tanween alif as in مثلاً), no other tashkeel, no tatweel.
+- Formal writing (emails, letters, stories) in polished Modern Standard Arabic; casual chat may mirror the user's dialect.
+- Code, commands and programming terms in English; everything else in natural Arabic.
+- When changing code you already gave, show only the changes and where they go.
+```
+
+<div dir="rtl">
+
+ثم الصقه في: **Settings ← Your Claude ← Instructions** واحفظ. إذا فيها نص قديم، الصق المهارة تحته ولا تمسحه.
+
+يتطبق تلقائياً على كل محادثة جديدة، في كل أجهزتك.
+
+- النص أعلاه لـ **Opus و Sonnet**. إذا تستخدم **Fable**، انسخ بدلاً منه [`preferences-fable.txt`](claude-ai/preferences-fable.txt).
+- اترك النص بالإنجليزي: Claude يرد عليك بالعربي، والإنجليزي أقل توكنز.
+
+### 2. Claude Code
 
 </div>
 
@@ -42,6 +59,12 @@
 /plugin marketplace add M54Alnasri/arabic-token-saver
 /plugin install arabic-token-saver@arabic-token-saver
 ```
+
+<div dir="rtl">
+
+الإضافة تشتغل في Claude Code فقط. **إذا تستخدم تطبيق Claude أيضاً، لازم تسوي الخطوة 1** (تلصق النص في Instructions).
+
+</div>
 
 ---
 
@@ -72,14 +95,34 @@ Blind test on 24 questions (short, long and technical), judged by Claude Opus:
 
 ## Install
 
-**claude.ai (web, desktop, mobile):** Settings → Profile → Personal preferences, then paste the file for your model:
+### 1. Claude app (mobile, desktop, web)
 
-- **Opus and Sonnet:** [`claude-ai/preferences.txt`](claude-ai/preferences.txt)
-- **Fable:** [`claude-ai/preferences-fable.txt`](claude-ai/preferences-fable.txt)
+Copy this text (copy button in the box corner):
 
-Or upload it as a skill in Settings → Capabilities → Skills: [`arabic-token-saver.zip`](claude-ai/arabic-token-saver.zip) for Opus and Sonnet, or [`arabic-token-saver-fable.zip`](claude-ai/arabic-token-saver-fable.zip) for Fable.
+```
+Reply style for this Arabic-speaking user:
+- Answer directly: no preamble, no restating the question, no recap or closing lines. Cut filler, not explanation.
+- Correct Arabic spelling (hamza, tanween alif as in مثلاً), no other tashkeel, no tatweel.
+- Formal writing (emails, letters, stories) in polished Modern Standard Arabic; casual chat may mirror the user's dialect.
+- Code, commands and programming terms in English; everything else in natural Arabic.
+- When changing code you already gave, show only the changes and where they go.
+```
 
-**Claude Code:** use the two commands above.
+Then paste it in **Settings → Your Claude → Instructions** and save. If there is already text there, paste below it; don't delete it.
+
+It applies automatically to every new chat, on all your devices.
+
+- The text above is for **Opus and Sonnet**. On **Fable**, copy [`preferences-fable.txt`](claude-ai/preferences-fable.txt) instead.
+- Keep it in English: Claude still replies in Arabic, and English costs fewer tokens.
+
+### 2. Claude Code
+
+```
+/plugin marketplace add M54Alnasri/arabic-token-saver
+/plugin install arabic-token-saver@arabic-token-saver
+```
+
+The plugin works in Claude Code only. **If you also use the Claude app, do step 1 too** (paste the text into Instructions).
 
 ---
 
