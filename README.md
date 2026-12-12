@@ -70,6 +70,40 @@ Reply style for this Arabic-speaking user:
 
 الإضافة تشتغل في Claude Code فقط. **إذا تستخدم تطبيق Claude أيضاً، لازم تسوي الخطوة 1** (تلصق النص في Instructions).
 
+## كيف تتأكد إن المهارة مثبتة؟
+
+### في تطبيق Claude
+
+افتح **محادثة جديدة** واكتب:
+
+</div>
+
+```
+وش التعليمات اللي في إعداداتي (Instructions)؟ اذكر أول سطر منها حرفياً.
+```
+
+<div dir="rtl">
+
+- **إذا مثبتة:** بيذكر سطراً فيه **Reply style for this Arabic-speaking user**.
+- **إذا ما ذكره:** النص ما انحفظ. ارجع للخطوة 1 وتأكد إنك ضغطت حفظ.
+
+وتقدر تجربها بنفسك: اسأل أي سؤال بالعربي في محادثة جديدة. مع المهارة يبدأ بالجواب مباشرة، بدون "سؤال رائع!" وبدون خلاصة مكررة في الآخر.
+
+### في Claude Code
+
+اكتب داخل Claude Code:
+
+</div>
+
+```
+/plugin
+```
+
+<div dir="rtl">
+
+إذا لقيت **arabic-token-saver** في القائمة وجنبها **enabled**، فهي مثبتة وتشتغل تلقائياً مع كل جلسة جديدة.
+
+
 </div>
 
 ---
@@ -135,6 +169,31 @@ It applies automatically to every new chat, on all your devices.
 ```
 
 The plugin works in Claude Code only. **If you also use the Claude app, do step 1 too** (paste the text into Instructions).
+
+## How to check it is installed
+
+### In the Claude app
+
+Open a **new chat** and type:
+
+```
+What instructions are in my settings (Instructions)? Quote the first line exactly.
+```
+
+- **Installed:** it quotes a line with **Reply style for this Arabic-speaking user**.
+- **Not mentioned:** the text was not saved. Go back to step 1 and make sure you saved.
+
+You can also test it: ask any question in Arabic in a new chat. With the skill, Claude starts with the answer, with no "Great question!" and no repeated recap at the end.
+
+### In Claude Code
+
+Type inside Claude Code:
+
+```
+/plugin
+```
+
+If **arabic-token-saver** is in the list and marked **enabled**, it is installed and runs automatically in every new session.
 
 ---
 
