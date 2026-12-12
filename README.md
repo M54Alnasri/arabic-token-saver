@@ -44,7 +44,13 @@ Reply style for this Arabic-speaking user:
 
 <div dir="rtl">
 
-ثم الصقه في: **Settings ← Your Claude ← Instructions** واحفظ. إذا فيها نص قديم، الصق المهارة تحته ولا تمسحه.
+ثم في تطبيق Claude:
+
+1. افتح **Settings**.
+2. اختر **Your Claude**.
+3. اضغط على خانة **Instructions**، والصق النص واحفظ.
+
+إذا فيها نص قديم، الصق المهارة تحته ولا تمسحه.
 
 يتطبق تلقائياً على كل محادثة جديدة، في كل أجهزتك.
 
@@ -108,7 +114,13 @@ Reply style for this Arabic-speaking user:
 - When changing code you already gave, show only the changes and where they go.
 ```
 
-Then paste it in **Settings → Your Claude → Instructions** and save. If there is already text there, paste below it; don't delete it.
+Then in the Claude app:
+
+1. Open **Settings**.
+2. Choose **Your Claude**.
+3. Tap the **Instructions** field, paste the text and save.
+
+If there is already text there, paste below it; don't delete it.
 
 It applies automatically to every new chat, on all your devices.
 
